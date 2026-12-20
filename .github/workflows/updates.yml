@@ -1,0 +1,22 @@
+name: Update feed
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python update_feed.py
+      - name: Commit perubahan
+        run: |
+          git config user.name "flickers-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add feed.json
+          git diff --cached --quiet || (git commit -m "Update feed" && git push)
