@@ -1,0 +1,322 @@
+{
+ "generatedAt": "2026-12-20T22:20:00+07:00",
+ "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
+ "accounts": [
+  {
+   "name": "Tempo",
+   "username": "tempodotco",
+   "category": "Nasional",
+   "avatarUrl": "asset:avatars/tempodotco.jpg"
+  },
+  {
+   "name": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "category": "Nasional",
+   "avatarUrl": "asset:avatars/cnnindonesia.jpg"
+  },
+  {
+   "name": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "category": "Nasional",
+   "avatarUrl": "asset:avatars/bbcindonesia.jpg"
+  },
+  {
+   "name": "Bisnis.com",
+   "username": "bisniscom",
+   "category": "Ekonomi",
+   "avatarUrl": "asset:avatars/bisniscom.jpg"
+  },
+  {
+   "name": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "category": "Ekonomi",
+   "avatarUrl": "asset:avatars/cnbcindonesia.jpg"
+  },
+  {
+   "name": "Big Alpha",
+   "username": "bigalphaid",
+   "category": "Ekonomi",
+   "avatarUrl": "asset:avatars/bigalphaid.jpg"
+  },
+  {
+   "name": "Bandung Bergerak",
+   "username": "bandungbergerak.id",
+   "category": "Bandung",
+   "avatarUrl": "asset:avatars/bandungbergerak.id.jpg"
+  }
+ ],
+ "posts": [
+  {
+   "id": "DhJ8y4TiBYz",
+   "sourceName": "Tempo",
+   "username": "tempodotco",
+   "platform": "Threads",
+   "publishedAt": "2026-12-20T03:35:06Z",
+   "title": "Enji ditetapkan sebagai tersangka kepemilikan senjata api ilegal",
+   "summary": "Tempo melaporkan aparat menetapkan seseorang yang disebut Enji sebagai tersangka dugaan kepemilikan senjata api ilegal. Caption postingan tidak memuat detail penyelidikan lebih lanjut.",
+   "url": "https://www.threads.com/@tempodotco/post/DhJ8y4TiBYz",
+   "category": "Nasional",
+   "images": [
+    "asset:posts/DhJ8y4TiBYz_0.jpg"
+   ]
+  },
+  {
+   "id": "DhHhtYmgLhy",
+   "sourceName": "Tempo",
+   "username": "tempodotco",
+   "platform": "Threads",
+   "publishedAt": "2026-12-19T04:59:56Z",
+   "title": "Sidang pembunuhan mahasiswa di Malang dipertanyakan",
+   "summary": "Tempo Plus mempertanyakan apakah persidangan kasus pembunuhan mahasiswa di Malang berjalan demi keadilan atau terdorong sentimen populis.",
+   "url": "https://www.threads.com/@tempodotco/post/DhHhtYmgLhy",
+   "category": "Hukum",
+   "images": [
+    "asset:posts/DhHhtYmgLhy_0.jpg"
+   ]
+  },
+  {
+   "id": "DhFs-0EiKrU",
+   "sourceName": "Tempo",
+   "username": "tempodotco",
+   "platform": "Threads",
+   "publishedAt": "2026-12-18T11:59:57Z",
+   "title": "Penetapan Amran Sulaiman sebagai wapres digugat ke MK",
+   "summary": "Tempo melaporkan penetapan Amran Sulaiman sebagai wakil presiden digugat melalui permohonan ke Mahkamah Konstitusi.",
+   "url": "https://www.threads.com/@tempodotco/post/DhFs-0EiKrU",
+   "category": "Politik",
+   "images": [
+    "asset:posts/DhFs-0EiKrU_0.jpg"
+   ]
+  },
+  {
+   "id": "DhF8cYikcDu",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Threads",
+   "publishedAt": "2026-12-18T14:15:04Z",
+   "title": "Aa Juju ditangkap terkait kasus narkotika",
+   "summary": "CNN Indonesia membagikan tautan berita penangkapan kreator Aa Juju, yang dikenal dengan julukan Makanlurrr, terkait kasus narkotika.",
+   "url": "https://www.threads.com/@cnnindonesia/post/DhF8cYikcDu",
+   "category": "Nasional",
+   "images": [
+    "asset:posts/DhF8cYikcDu_0.jpg"
+   ]
+  },
+  {
+   "id": "DhF8n-dkcvv",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Threads",
+   "publishedAt": "2026-12-18T14:16:39Z",
+   "title": "Pendaki dijuluki sultan digendong naik-turun Gunung Sumbing",
+   "summary": "CNN Indonesia membagikan kisah pendaki yang dijuluki sultan dan digendong porter naik-turun Gunung Sumbing dengan biaya dilaporkan Rp30 juta.",
+   "url": "https://www.threads.com/@cnnindonesia/post/DhF8n-dkcvv",
+   "category": "Gaya Hidup",
+   "images": [
+    "asset:posts/DhF8n-dkcvv_0.jpg"
+   ]
+  },
+  {
+   "id": "DhKNDE3n8zg",
+   "sourceName": "Bisnis.com",
+   "username": "bisniscom",
+   "platform": "Threads",
+   "publishedAt": "2026-12-20T05:58:04Z",
+   "title": "Warga Jakarta diimbau waspadai banjir",
+   "summary": "Grafis Bisnis.com memperlihatkan warga Jakarta menerjang banjir dan mengimbau kewaspadaan di tengah intensitas hujan.",
+   "url": "https://www.threads.com/@bisniscom/post/DhKNDE3n8zg",
+   "category": "Nasional",
+   "images": [
+    "asset:posts/DhKNDE3n8zg_0.jpg"
+   ]
+  },
+  {
+   "id": "DhIOuT1G7Qn",
+   "sourceName": "Bisnis.com",
+   "username": "bisniscom",
+   "platform": "Threads",
+   "publishedAt": "2026-12-19T11:34:10Z",
+   "title": "Pemerintah siapkan program khusus kelas menengah desil 5–8",
+   "summary": "Bisnis.com melaporkan pemerintah menyiapkan program khusus bagi masyarakat kelas menengah pada desil 5 sampai 8.",
+   "url": "https://www.threads.com/@bisniscom/post/DhIOuT1G7Qn",
+   "category": "Ekonomi",
+   "images": [
+    "asset:posts/DhIOuT1G7Qn_0.jpg"
+   ]
+  },
+  {
+   "id": "DhHX2ICGxNe",
+   "sourceName": "Bisnis.com",
+   "username": "bisniscom",
+   "platform": "Threads",
+   "publishedAt": "2026-12-19T03:34:46Z",
+   "title": "Kadin proyeksikan perputaran uang libur Nataru Rp126,5 triliun",
+   "summary": "Bisnis.com mengutip proyeksi Kadin bahwa perputaran uang selama libur Natal dan Tahun Baru mencapai Rp126,5 triliun.",
+   "url": "https://www.threads.com/@bisniscom/post/DhHX2ICGxNe",
+   "category": "Ekonomi",
+   "images": [
+    "asset:posts/DhHX2ICGxNe_0.jpg"
+   ]
+  },
+  {
+   "id": "DhJ4yi0kQiN",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Threads",
+   "publishedAt": "2026-12-20T03:00:06Z",
+   "title": "BPOM sidak keamanan pangan jelang Natal dan Tahun Baru",
+   "summary": "Carousel CNBC Indonesia melaporkan operasi bersama BPOM dan instansi DKI Jakarta untuk sampling serta uji cepat makanan olahan di supermarket.",
+   "url": "https://www.threads.com/@cnbcindonesia/post/DhJ4yi0kQiN",
+   "category": "Ekonomi",
+   "images": [
+    "asset:posts/DhJ4yi0kQiN_0.jpg"
+   ]
+  },
+  {
+   "id": "DhEvNITEbs7",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Threads",
+   "publishedAt": "2026-12-18T03:00:09Z",
+   "title": "Amran jamin perlindungan investor China",
+   "summary": "CNBC Indonesia melaporkan pertemuan Wapres Amran Sulaiman dengan Ketua Komite Tetap Kongres Rakyat Nasional China Zhao Leji dan jaminan perlindungan bagi investor China.",
+   "url": "https://www.threads.com/@cnbcindonesia/post/DhEvNITEbs7",
+   "category": "Ekonomi",
+   "images": [
+    "asset:posts/DhEvNITEbs7_0.jpg"
+   ]
+  },
+  {
+   "id": "DhJrIwvk3Nv",
+   "sourceName": "Big Alpha",
+   "username": "bigalphaid",
+   "platform": "Instagram",
+   "publishedAt": "2026-12-20T01:00:02Z",
+   "title": "42 persen korban pinjol ilegal adalah guru",
+   "summary": "Carousel Big Alpha menyoroti prevalensi pinjaman online ilegal di kalangan guru Indonesia dan usulan DPR mengaktifkan kembali koperasi sekolah.",
+   "url": "https://www.instagram.com/p/DhJrIwvk3Nv/",
+   "category": "Ekonomi",
+   "images": [
+    "asset:posts/DhJrIwvk3Nv_0.jpg",
+    "asset:posts/DhJrIwvk3Nv_1.jpg",
+    "asset:posts/DhJrIwvk3Nv_2.jpg",
+    "asset:posts/DhJrIwvk3Nv_3.jpg",
+    "asset:posts/DhJrIwvk3Nv_4.jpg",
+    "asset:posts/DhJrIwvk3Nv_5.jpg",
+    "asset:posts/DhJrIwvk3Nv_6.jpg"
+   ]
+  },
+  {
+   "id": "DhHGW5xkyAV",
+   "sourceName": "Big Alpha",
+   "username": "bigalphaid",
+   "platform": "Instagram",
+   "publishedAt": "2026-12-19T01:00:02Z",
+   "title": "Telkom disorot SEC AS soal transaksi fiktif",
+   "summary": "Big Alpha melaporkan penyelidikan SEC Amerika Serikat terhadap PT Telkom Indonesia terkait dugaan transaksi fiktif, sementara Telkom menyatakan persoalan itu telah dikoreksi.",
+   "url": "https://www.instagram.com/p/DhHGW5xkyAV/",
+   "category": "Bisnis",
+   "images": [
+    "asset:posts/DhHGW5xkyAV_0.jpg",
+    "asset:posts/DhHGW5xkyAV_1.jpg",
+    "asset:posts/DhHGW5xkyAV_2.jpg",
+    "asset:posts/DhHGW5xkyAV_3.jpg",
+    "asset:posts/DhHGW5xkyAV_4.jpg",
+    "asset:posts/DhHGW5xkyAV_5.jpg"
+   ]
+  },
+  {
+   "id": "DhIK7blE4Sw",
+   "sourceName": "Big Alpha",
+   "username": "bigalphaid",
+   "platform": "Instagram",
+   "publishedAt": "2026-12-19T11:00:02Z",
+   "title": "Transjakarta Cares hubungkan halte dengan empat rumah sakit",
+   "summary": "Big Alpha melaporkan layanan shuttle gratis Transjakarta Cares dari Halte Slipi Petamburan menuju empat rumah sakit untuk membantu pasien.",
+   "url": "https://www.instagram.com/p/DhIK7blE4Sw/",
+   "category": "Jakarta",
+   "images": [
+    "asset:posts/DhIK7blE4Sw_0.jpg",
+    "asset:posts/DhIK7blE4Sw_1.jpg",
+    "asset:posts/DhIK7blE4Sw_2.jpg",
+    "asset:posts/DhIK7blE4Sw_3.jpg"
+   ]
+  },
+  {
+   "id": "DhEhhYak11V",
+   "sourceName": "Big Alpha",
+   "username": "bigalphaid",
+   "platform": "Instagram",
+   "publishedAt": "2026-12-18T03:00:01Z",
+   "title": "Jepang pangkas pajak konsumsi makanan jadi 1 persen",
+   "summary": "Big Alpha menjelaskan kebijakan pemerintah Jepang menurunkan pajak konsumsi makanan untuk menekan biaya hidup, yang disetujui parlemen pada 15 Desember 2026.",
+   "url": "https://www.instagram.com/p/DhEhhYak11V/",
+   "category": "Global",
+   "images": [
+    "asset:posts/DhEhhYak11V_0.jpg",
+    "asset:posts/DhEhhYak11V_1.jpg",
+    "asset:posts/DhEhhYak11V_2.jpg",
+    "asset:posts/DhEhhYak11V_3.jpg",
+    "asset:posts/DhEhhYak11V_4.jpg"
+   ]
+  },
+  {
+   "id": "DhILusbE--6",
+   "sourceName": "Bandung Bergerak",
+   "username": "bandungbergerak.id",
+   "platform": "Instagram",
+   "publishedAt": "2026-12-19T11:07:07Z",
+   "title": "Teras Cihampelas dibongkar: jejak kegagalan perencanaan",
+   "summary": "Reportase Bandung Bergerak menelusuri pembongkaran skywalk Teras Cihampelas sepanjang 450 meter dan persoalan perencanaan serta pemborosan anggaran publik.",
+   "url": "https://www.instagram.com/p/DhILusbE--6/",
+   "category": "Bandung",
+   "images": [
+    "asset:posts/DhILusbE--6_0.jpg",
+    "asset:posts/DhILusbE--6_1.jpg",
+    "asset:posts/DhILusbE--6_2.jpg",
+    "asset:posts/DhILusbE--6_3.jpg",
+    "asset:posts/DhILusbE--6_4.jpg",
+    "asset:posts/DhILusbE--6_5.jpg",
+    "asset:posts/DhILusbE--6_6.jpg",
+    "asset:posts/DhILusbE--6_7.jpg"
+   ]
+  },
+  {
+   "id": "DhFfscGoWV0",
+   "sourceName": "Bandung Bergerak",
+   "username": "bandungbergerak.id",
+   "platform": "Instagram",
+   "publishedAt": "2026-12-18T10:03:51Z",
+   "title": "Warga Jalan Tera 20 terancam penggusuran",
+   "summary": "Bandung Bergerak melaporkan ancaman penggusuran warga Jalan Tera Nomor 20, Braga, setelah surat perintah kerja pembongkaran sekitar 13 rumah diterbitkan.",
+   "url": "https://www.instagram.com/p/DhFfscGoWV0/",
+   "category": "Bandung",
+   "images": [
+    "asset:posts/DhFfscGoWV0_0.jpg",
+    "asset:posts/DhFfscGoWV0_1.jpg",
+    "asset:posts/DhFfscGoWV0_2.jpg",
+    "asset:posts/DhFfscGoWV0_3.jpg",
+    "asset:posts/DhFfscGoWV0_4.jpg",
+    "asset:posts/DhFfscGoWV0_5.jpg",
+    "asset:posts/DhFfscGoWV0_6.jpg",
+    "asset:posts/DhFfscGoWV0_7.jpg",
+    "asset:posts/DhFfscGoWV0_8.jpg",
+    "asset:posts/DhFfscGoWV0_9.jpg"
+   ]
+  },
+  {
+   "id": "DhHQHUQCGNU",
+   "sourceName": "Bandung Bergerak",
+   "username": "bandungbergerak.id",
+   "platform": "Instagram",
+   "publishedAt": "2026-12-19T02:26:19Z",
+   "title": "Cerita dari Lapangan: musik alternatif Bandung",
+   "summary": "Bandung Bergerak dan Teras.id mengumumkan Live Instagram tentang musik alternatif Bandung dalam ruang dan perlawanan pada 19 Desember 2026.",
+   "url": "https://www.instagram.com/p/DhHQHUQCGNU/",
+   "category": "Kebudayaan",
+   "images": [
+    "asset:posts/DhHQHUQCGNU_0.jpg"
+   ]
+  }
+ ]
+}

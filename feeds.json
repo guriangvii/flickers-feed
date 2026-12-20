@@ -1,0 +1,12 @@
+{
+  "max_posts": 150,
+  "per_feed": 8,
+  "feeds": [
+    {"name": "Tempo",            "username": "tempodotco",        "category": "Nasional", "url": "https://rss.tempo.co/nasional"},
+    {"name": "CNN Indonesia",    "username": "cnnindonesia",      "category": "Nasional", "url": "https://www.cnnindonesia.com/nasional/rss"},
+    {"name": "BBC News Indonesia","username": "bbcindonesia",     "category": "Global",   "url": "https://feeds.bbci.co.uk/indonesia/rss.xml"},
+    {"name": "Bisnis.com",       "username": "bisniscom",         "category": "Ekonomi",  "url": "https://www.bisnis.com/rss"},
+    {"name": "CNBC Indonesia",   "username": "cnbcindonesia",     "category": "Ekonomi",  "url": "https://www.cnbcindonesia.com/news/rss"},
+    {"name": "Bandung Bergerak", "username": "bandungbergerak.id","category": "Bandung",  "url": "https://bandungbergerak.id/feed"}
+  ]
+}
