@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T17:38:27Z",
+ "generatedAt": "2026-12-21T23:49:18Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,146 @@
   }
  ],
  "posts": [
+  {
+   "id": "d64db6d6f57",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-21T23:40:20Z",
+   "title": "Sidang Vonis Kasus Korupsi Kuota Haji Tambahan Yaqut Digelar Hari Ini",
+   "summary": "Pengadilan Tipikor Jakarta Pusat akan membacakan vonis terhadap empat terdakwa kasus korupsi kuota haji 2023-2024, termasuk eks Menteri Agama Yaqut Cholil.",
+   "url": "https://www.cnnindonesia.com/nasional/20261222062939-12-1441643/sidang-vonis-kasus-korupsi-kuota-haji-tambahan-yaqut-digelar-hari-ini",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/01/yaqut-cholil-qoumas-dituntut-75-tahun-penjara-1796088661168_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "835155fa7f6",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-21T23:30:00Z",
+   "title": "Hakim Terbitkan Surat Penangkapan Mantan Presiden, Kasusnya Ngeri",
+   "summary": "Penyelidikan ledakan Pelabuhan Beirut 2020 memasuki fase baru dengan surat perintah penangkapan untuk mantan Presiden Aoun dan PM Diab.",
+   "url": "https://www.cnbcindonesia.com/news/20261222061952-4-796177/hakim-terbitkan-surat-penangkapan-mantan-presiden-kasusnya-ngeri",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/22/lebanon-port-blast-1797895465351_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "e8020f1abb6",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-21T23:29:48Z",
+   "title": "Berkaca Kasus Gibran, Ketua DPD Usul Wapres Dipilih Presiden atau MPR",
+   "summary": "Ketua DPD RI Sultan Baktiar Najamudin usulkan pemilihan wapres melalui penunjukan presiden atau MPR untuk mencegah konflik politik di masa jabatan.",
+   "url": "https://www.cnnindonesia.com/nasional/20261221195126-32-1441573/berkaca-kasus-gibran-ketua-dpd-usul-wapres-dipilih-presiden-atau-mpr",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/11/01/ketua-dewan-perwakilan-daerah-dpd-ri-sultan-baktiar-najamudin-1793526216845_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "48ee9ae8c26",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-21T23:18:52Z",
+   "title": "Ketua DPD Ungkap Dinamika di Balik Layar Pemilihan Wapres Baru",
+   "summary": "Ketua DPD RI, Sultan Baktiar Najamudin, mengungkapkan dinamika yang terjadi pada saat detik-detik pemilihan wakil presiden baru di MPR beberapa waktu lalu.",
+   "url": "https://www.cnnindonesia.com/nasional/20261221195625-32-1441572/ketua-dpd-ungkap-dinamika-di-balik-layar-pemilihan-wapres-baru",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/11/01/ketua-dewan-perwakilan-daerah-dpd-ri-sultan-baktiar-najamudin-1793526216845_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "5425a4e6dff",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-21T23:05:00Z",
+   "title": "Tambang Emas Ambruk, 30 Orang Lebih Tewas Terkubur",
+   "summary": "Kecelakaan tambang emas di Sudan menewaskan lebih dari 30 orang. Insiden terjadi di Al-Karkara akibat tangga patah.",
+   "url": "https://www.cnbcindonesia.com/news/20261222055437-4-796169/tambang-emas-ambruk-30-orang-lebih-tewas-terkubur",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2018/07/12/a815615b-cc7c-41b4-9cb5-b1c109179702_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "95114c16100",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-21T22:33:28Z",
+   "title": "Malaysia Memanas! Pemerintah Terguncang, Anwar Ibrahim Rombak Kabinet",
+   "summary": "Perdana Menteri Malaysia Anwar Ibrahim menghadapi gejolak politik setelah Barisan Nasional menarik dukungan.",
+   "url": "https://www.cnbcindonesia.com/news/20261222053024-4-796167/malaysia-memanas-pemerintah-terguncang-anwar-ibrahim-rombak-kabinet",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/10/10/perdana-menteri-malaysia-anwar-ibrahim-1791637526292_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "f7da0f41590",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-21T22:00:00Z",
+   "title": "Potret Negeri Dewa-dewi bak Ditimpa \"Kutukan\", Warga Teriak",
+   "summary": "Krisis energi Eropa tekan warga Kato Nevrokopi, Yunani. Biaya pemanas melonjak hingga 6.000 euro, mengancam bantuan pangan dan usaha lokal.",
+   "url": "https://www.cnbcindonesia.com/news/20261221200915-7-796146/potret-negeri-dewa-dewi-bak-ditimpa-kutukan-warga-teriak",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/21/maria-toliou-52-tahun-seorang-pemilik-hotel-menghangatkan-diri-di-dekat-perapian-di-hotelnya-yang-terletak-di-desa-volakas-yun-1797858665436_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "a65b6f32a2e",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-21T21:10:17Z",
+   "title": "Menhan Lantik 16 Pejabat Komite Kebijakan Industri Pertahanan",
+   "summary": "Menteri Pertahanan Sjafrie Sjamsoeddin melantik 16 pejabat Komite Kebijakan Industri Pertahanan di lingkungan Kementerian Pertahanan RI.",
+   "url": "https://www.cnnindonesia.com/nasional/20261221222755-20-1441611/menhan-lantik-16-pejabat-komite-kebijakan-industri-pertahanan",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/01/kunjungi-yonif-tp-sjafrie-ingatkan-prajurit-tni-tak-jadi-pengkhianat-1796099483452_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "838bd824a77",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-21T19:03:20Z",
+   "title": "Bupati Mamuju Tengah Tetapkan Status Siaga Darurat Bencana 16 Hari",
+   "summary": "Bupati Mamuju Tengah menetapkan status siaga darurat bencana hidrometeorologi basah dan cuaca ekstrem selama 16 hari sebagai tindak lanjut dari prediksi BMKG.",
+   "url": "https://www.cnnindonesia.com/nasional/20261221224246-20-1441612/bupati-mamuju-tengah-tetapkan-status-siaga-darurat-bencana-16-hari",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/21/banjir-di-limapuluh-kota-1797839335677_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "32ec56e84e0",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-21T18:10:06Z",
+   "title": "Pengacara Febrie Eks Jampidsus Cecar Polisi soal Asal-usul Emas 74 Kg",
+   "summary": "Pengacara Febrie Adriansyah mencecar saksi polisi perihal asal-usul emas 74 kilogram yang ditemukan di rumah Sentul. Saksi menjawab tidak tahu sumbernya.",
+   "url": "https://www.cnnindonesia.com/nasional/20261221221714-12-1441609/pengacara-febrie-eks-jampidsus-cecar-polisi-soal-asal-usul-emas-74-kg",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/10/07/sidang-dakwaan-febrie-adriansyah-1791366961095_169.jpeg?w=360&q=90"
+   ]
+  },
   {
    "id": "3e01831aa4f",
    "sourceName": "CNN Indonesia",
