@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T22:34:43Z",
+ "generatedAt": "2026-12-21T01:30:24Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,216 @@
   }
  ],
  "posts": [
+  {
+   "id": "0d550a6afe1",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-21T01:10:02Z",
+   "title": "Update Terbaru Erupsi Gunung Merapi, Ini Kata Badan Geologi",
+   "summary": "Badan Geologi memberikan update terbaru mengenai letusan gunung merapi",
+   "url": "https://www.cnbcindonesia.com/news/20261221075133-4-795835/update-terbaru-erupsi-gunung-merapi-ini-kata-badan-geologi",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/19/gunung-merapi-1797687263171_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "0317188a805",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-21T01:05:55Z",
+   "title": "Prabowo Amankan Dua Kesepakatan Dagang Besar, Ini Manfaatnya bagi RI",
+   "summary": "Pemerintahan Prabowo Subianto amankan kesepakatan perdagangan dengan AS dan Uni Eropa, membuka akses pasar dan menarik investasi berkualitas ke Indonesia.",
+   "url": "https://www.cnbcindonesia.com/news/20261221063709-4-795810/prabowo-amankan-dua-kesepakatan-dagang-besar-ini-manfaatnya-bagi-ri",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/18/menko-perekonomian-airlangga-hartarto-dalam-konferensi-pers-secara-daring-mengenai-perkembangan-kebijakan-tarif-as-dan-impleme-1797606013576_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "b2e7cffc8cc",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-21T01:00:00Z",
+   "title": "Jembatan Kebanggaan Putin Dihajar Ukraina 20 Kali, Transportasi Lumpuh",
+   "summary": "Ukraina mengklaim serangan terbaru melumpuhkan Jembatan Krimea, menghentikan jalur transportasi ke wilayah yang diduduki Rusia.",
+   "url": "https://www.cnbcindonesia.com/news/20261221065803-4-795812/jembatan-kebanggaan-putin-dihajar-ukraina-20-kali-transportasi-lumpuh",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/11/19/citra-satelit-memperlihatkan-sebuah-jembatan-di-atas-selat-kerch-krimea-senin-16112026-1795059995191_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "bb8728e59a0",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-21T00:55:16Z",
+   "title": "CPNS 2026 Ditutup Hari Ini 21 Desember, Pelamar Incar 5 Instansi Ini",
+   "summary": "Pendaftaran CPNS 2026 resmi ditutup pada 21 Desember. Hingga saat ini, 2,88 juta pelamar telah memilih formasi, dengan Kementerian Kehutanan teratas.",
+   "url": "https://www.cnbcindonesia.com/news/20261221055816-4-795804/cpns-2026-ditutup-hari-ini-21-desember-pelamar-incar-5-instansi-ini",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2024/10/25/sejumlah-peserta-mengikuti-tes-seleksi-kompetensi-dasar-skd-calon-pegawai-negeri-sipil-cpns-2024-formasi-kementerian-kesehatan-11_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "1383270fa02",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-21T00:47:59Z",
+   "title": "FOTO: Bos Showroom Tewas di Rumah Enji Baskoro hingga Banjir Kepung RI",
+   "summary": "Kasus penembakan hingga bos showroom tewas di rumah anak mantan Kapolri hingga aktor Adly Fairuz terseret kasus kartel narkoba.",
+   "url": "https://www.cnnindonesia.com/nasional/20261220180023-22-1441142/foto-bos-showroom-tewas-di-rumah-enji-baskoro-hingga-banjir-kepung-ri",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/18/puslabfor-olah-tkp-penembakan-di-depok-1797583993411_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "f94023bb248",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-21T00:44:04Z",
+   "title": "Fakta-Fakta Kasus Korupsi Alat Kesehatan Hijrah Adik Gubernur Kaltim",
+   "summary": "Adik Gubernur Kaltim Rudy Mas'ud, Hijrah, ditetapkan Kejagung sebagai tersangka dalam kasus korupsi pengadaan alkes senilai Rp150 miliar.",
+   "url": "https://www.cnnindonesia.com/nasional/20261221061221-12-1441197/fakta-fakta-kasus-korupsi-alat-kesehatan-hijrah-adik-gubernur-kaltim",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2021/07/14/ilustrasi-dokter-alat-medis-2_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "e2df0594289",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-21T00:25:35Z",
+   "title": "Hari Terakhir CPNS 2026, Pelamar Nyaris 3 Juta Orang!",
+   "summary": "Pendaftaran CPNS 2026 memasuki hari terakhir dengan hampir 3 juta pelamar. BKN mengingatkan peserta untuk segera menyelesaikan pendaftaran sebelum batas waktu.",
+   "url": "https://www.cnbcindonesia.com/news/20261221055435-4-795803/hari-terakhir-cpns-2026-pelamar-nyaris-3-juta-orang",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2024/10/25/sejumlah-peserta-mengikuti-tes-seleksi-kompetensi-dasar-skd-calon-pegawai-negeri-sipil-cpns-2024-formasi-kementerian-kesehatan-4_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "cccc6f994f4",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-21T00:23:35Z",
+   "title": "Kematian pengusaha showroom mobil – Mengapa klaim korban menembak diri sendiri diragukan?",
+   "summary": "Kematian pengusaha showroom mobil — Mengapa klaim korban menembak diri sendiri diragukan?",
+   "url": "https://www.bbc.com/indonesia/articles/cmqll35n0v0vo?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e4ad/live/7e1ebc40-fc76-11f1-a601-dfcf3c550564.jpg"
+   ]
+  },
+  {
+   "id": "4c117822ff1",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-21T00:11:01Z",
+   "title": "Deret Perkembangan Fakta Bos Showroom Tewas di Rumah Enji Baskoro",
+   "summary": "Kasus tewasnya bos showroom Steven Stefanus di Depok menyeret Enji Baskoro, putra mantan Kapolri BHD. Stevan ditemukan tewas dengan luka tembak di rumah Enji.",
+   "url": "https://www.cnnindonesia.com/nasional/20261221064655-12-1441209/deret-perkembangan-fakta-bos-showroom-tewas-di-rumah-enji-baskoro",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/18/enji-baskoro-1797584340314_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "f5742c4089c",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-21T00:10:58Z",
+   "title": "Antisipasi Lonjakan Nataru, Polisi Siapkan Buffer Zone dan Skema TBB",
+   "summary": "Polri menyiapkan sejumlah skema rekayasa berupa buffer zone hingga skema Tiba Bongkar Berangkat (TBB) untuk mengantisipasi lonjakan penumpang di pelabuhan.",
+   "url": "https://www.cnnindonesia.com/nasional/20261221065858-20-1441211/antisipasi-lonjakan-nataru-polisi-siapkan-buffer-zone-dan-skema-tbb",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/05/22/antrean-kendaraan-angkutan-barang-di-pelabuhan-ketapang-1779433581997_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "611484078c3",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-21T00:00:00Z",
+   "title": "Kecelakaan Maut Kapal Terbalik di \"Jalur Tengkorak\", 19 Orang Tewas",
+   "summary": "Kecelakaan kapal migran di Lampedusa, Italia, menambah jumlah korban tewas. Lebih dari 1.200 orang hilang di Laut Mediterania tahun ini.",
+   "url": "https://www.cnbcindonesia.com/news/20261221064247-4-795811/kecelakaan-maut-kapal-terbalik-di-jalur-tengkorak-19-orang-tewas",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/08/31/para-penumpang-berdiri-di-atas-kapal-yang-terbalik-di-lepas-pantai-siprus-utara-30-agustus-2026-dalam-gambar-diam-yang-diambil-1788134435146_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "03ec9e43960",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-20T23:55:33Z",
+   "title": "Bappenas Masukkan 60 Proyek dalam Green Book, Pinjaman Capai US$14,7 M",
+   "summary": "Kementerian PPN mencatat rencana pinjaman luar negeri 2026 mencapai US$14,7 miliar. Proyek infrastruktur dan ketahanan pangan jadi prioritas utama.",
+   "url": "https://www.cnbcindonesia.com/news/20261221054533-4-795801/bappenas-masukkan-60-proyek-dalam-green-book-pinjaman-capai-us-147-m",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2025/05/27/gedung-kantor-bappenas-dok-bappedabulelengkabgoid-1748317417961_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "e75c609b4e3",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-20T23:48:58Z",
+   "title": "Sopir Truk Blokade Pelabuhan Gilimanuk",
+   "summary": "Sopir truk memblokade Pelabuhan Gilimanuk, Jembrana, Bali, Minggu (20/12).",
+   "url": "https://www.cnnindonesia.com/nasional/20261221064234-20-1441206/sopir-truk-blokade-pelabuhan-gilimanuk",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/03/18/kemacetan-menuju-pelabuhan-gilimanuk-1773803672929_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "48483404747",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-20T23:40:00Z",
+   "title": "Pemerintah Mulai Cairkan Bansos Digital April 2027, Penerima Bertambah",
+   "summary": "Pemerintah targetkan penyaluran bansos melalui Perlinsos Digital pada kuartal II-2027.",
+   "url": "https://www.cnbcindonesia.com/news/20261221054102-4-795800/pemerintah-mulai-cairkan-bansos-digital-april-2027-penerima-bertambah",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2025/06/02/menteri-sosial-saifullah-yusuf-gus-ipul-dalam-keterangan-pers-menteri-usai-ratas-terkait-stimulus-ekonomi-kantor-presiden-2-ju-1748854898764_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "d96f3be9a20",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-20T23:25:07Z",
+   "title": "Rangkuman Bencana 19-20 Desember: Banjir di Mana-mana",
+   "summary": "BNPB mencatat bencana banjir terjadi di banyak daerah di Indonesia akibat hujan deras pada Sabtu, 19 Desember 2026. Banjir di NTB menewaskan satu balita.",
+   "url": "https://www.cnnindonesia.com/nasional/20261220183649-20-1441155/rangkuman-bencana-19-20-desember-banjir-di-mana-mana",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/20/banjir-di-kawasan-wijaya-timur-jaksel-1797734964407_169.jpeg?w=360&q=90"
+   ]
+  },
   {
    "id": "0455a2f2a8d",
    "sourceName": "CNBC Indonesia",
