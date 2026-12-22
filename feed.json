@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T04:25:56Z",
+ "generatedAt": "2026-12-22T11:58:01Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,272 @@
   }
  ],
  "posts": [
+  {
+   "id": "9ccce43d488",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T11:50:02Z",
+   "title": "Subsidi Energi 2026 Jebol Rp475 Triliun, MPR Beberkan Biang Keroknya",
+   "summary": "Subsidi energi tahun 2026 jebol hingga Rp475 triliun, MPR beberkan alasannya",
+   "url": "https://www.cnbcindonesia.com/news/20261222160003-4-796413/subsidi-energi-2026-jebol-rp475-triliun-mpr-beberkan-biang-keroknya",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/22/wakil-ketua-mpr-eddy-soeparno-dalam-acara-mewujudkan-ketahanan-energi-sebagai-ketahanan-nasional-refleksi-transisi-energi-dan--1797930867721_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "1eae16a29fd",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T11:47:47Z",
+   "title": "Menkeu-Menteri Hukum Kebut Harmonisasi 28 Aturan Jelang 2027",
+   "summary": "Menteri Keuangan Suahasil dan Menteri Hukum Supratman bertemu untuk memperkuat sinergi dalam penyelesaian regulasi mendukung APBN 2026 dan kebijakan 2027.",
+   "url": "https://www.cnbcindonesia.com/news/20261222184059-4-796480/menkeu-menteri-hukum-kebut-harmonisasi-28-aturan-jelang-2027",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/22/menteri-keuangan-menkeu-suahasil-nazara-bersama-menteri-hukum-supratman-andi-agtas-memperkuat-sinergi-antarkementerian-guna-me-1797938854352_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "489ac0b91b5",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T11:47:13Z",
+   "title": "Irjen Dedy Murti Resmi Dipecat Terkait Kasus Makar",
+   "summary": "Komisi Kode Etik Profesi Polri memecat eks staf Listyo Sigit Prabowo, Irjen Dedy Murti, terkait kasus makar.",
+   "url": "https://www.cnnindonesia.com/nasional/20261222182343-12-1441985/irjen-dedy-murti-resmi-dipecat-terkait-kasus-makar",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/16/irjen-pol-dedy-murti-haryadi-1797407477393_169.png?w=360&q=90"
+   ]
+  },
+  {
+   "id": "d422ffbb528",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T11:42:49Z",
+   "title": "Prabowo: Pasal 33 UUD 45 Sempat Mau Dihapus, Dipertahankan 5 Ekonom",
+   "summary": "Presiden Prabowo mengungkapkan bahwa Pasal 33 UUD 1945 hampir dihapus dalam amandemen, namun dipertahankan oleh lima ahli ekonomi.",
+   "url": "https://www.cnnindonesia.com/nasional/20261221195133-32-1441569/prabowo-pasal-33-uud-45-sempat-mau-dihapus-dipertahankan-5-ekonom",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/22/prabowo-subianto-hadiri-penyerahan-uang-hasil-penertiban-kawasan-hutan-oleh-satgas-pkh-1797939226663_169.png?w=360&q=90"
+   ]
+  },
+  {
+   "id": "73666f5f52a",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T11:40:29Z",
+   "title": "Video: Penyerahan Duit Denda RP 23,9 Triliun, Prabowo Puji Satgas PKH",
+   "summary": "Saksikan Penyerahan Duit Denda RP 23,9 Triliun, Prabowo Puji Satgas PKH",
+   "url": "https://www.cnbcindonesia.com/news/20261222175927-8-796454/video-penyerahan-duit-denda-rp-239-triliun-prabowo-puji-satgas-pkh",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/22/saksikan-penyerahan-duit-denda-rp-239-triliun-prabowo-puji-satgas-pkh-1797937449051_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "6de762b6d78",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T11:40:04Z",
+   "title": "Dalam 5 Tahun, Emisi Karbon di RI Naik 30% Menjadi 822 Juta Ton CO2",
+   "summary": "Emisi karbon di Indonesia melejit 30% jadi 822 juta ton CO2",
+   "url": "https://www.cnbcindonesia.com/news/20261222162227-4-796419/dalam-5-tahun-emisi-karbon-di-ri-naik-30-menjadi-822-juta-ton-co2",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/06/20/proses-unloading-batu-bara-sebagai-bahan-bakar-pltu-suralaya-untuk-menghasilkan-listrik-1781963982979_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "7342c1bbbf9",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T11:37:43Z",
+   "title": "Penampakan Gunungan Uang Rp 23,9 T Diserahkan Kejagung ke Negara",
+   "summary": "Kejagung serahkan uang rampasan dan denda penyalahgunaan kawasan hutan senilai Rp23,97 triliun kepada negara, disaksikan Presiden Prabowo.",
+   "url": "https://www.cnbcindonesia.com/news/20261222170637-7-796452/penampakan-gunungan-uang-rp-239-t-diserahkan-kejagung-ke-negara",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/22/tumpukan-uang-sebanyak-rp-2397-triliun-hasil-denda-administratif-penyalahgunaan-kawasan-hutan-yang-akan-diserahkan-oleh-satuan-1797936351540_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "85cc500c038",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T11:36:59Z",
+   "title": "Mantap! Rumah Tani Nusantara Pasok 7 Ton Cabai Rawit Merah ke Manado",
+   "summary": "Rumah Tani Nusantara kirim 7 ton cabai rawit merah ke Manado untuk stabilisasi harga pangan menjelang Natal dan Tahun Baru, berkolaborasi dengan BI dan Bapanas.",
+   "url": "https://www.cnbcindonesia.com/news/20261222183326-4-796469/mantap-rumah-tani-nusantara-pasok-7-ton-cabai-rawit-merah-ke-manado",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/22/rumah-tani-nusantara-1797939395341_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "753a1aa68d0",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T11:35:22Z",
+   "title": "Kejagung Geledah Rumah Gubernur Kaltim Rudy Mas'ud di Jakarta",
+   "summary": "Penyidik Jampidsus Kejaksaan Agung menggeledah rumah Gubernur Kaltim, Rudy Mas'ud, di Jakarta Selatan dan menyita barang bukti kasus dugaan korupsi.",
+   "url": "https://www.cnnindonesia.com/nasional/20261222182716-12-1441987/kejagung-geledah-rumah-gubernur-kaltim-rudy-masud-di-jakarta",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/20/konpers-kasus-dugaan-korupsi-alkes-kaltim-1797748469334_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "130727fe1c8",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T11:30:04Z",
+   "title": "OJK Terbitkan Aturan Operasi Bursa Mineral - Harga Minyak Dunia Naik",
+   "summary": "OJK Terbitkan Aturan Baru Jelang Operasi Bursa Mineral 4 Januari - Harga Minyak Dunia Naik",
+   "url": "https://www.cnbcindonesia.com/news/20261222163703-8-796426/ojk-terbitkan-aturan-operasi-bursa-mineral--harga-minyak-dunia-naik",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/22/ojk-terbitkan-aturan-baru-jelang-operasi-bursa-mineral-4-januari-harga-minyak-dunia-naik-1797932364973_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "e67da0758e0",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T11:28:32Z",
+   "title": "Putusan MK: Impor Komoditas Pertanian dan Pangan Bersifat Pelengkap",
+   "summary": "MK menegaskan impor pangan bersifat pelengkap untuk mengisi celah pasokan apabila produksi dalam negeri dan cadangan pangan nasional tidak mencukupi penyediaan.",
+   "url": "https://www.cnnindonesia.com/nasional/20261222143344-12-1441850/putusan-mk-impor-komoditas-pertanian-dan-pangan-bersifat-pelengkap",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2025/02/24/sidang-putusan-akhir-40-perkara-sengketa-pilkada-2024-di-mk-1740390920251_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "42b03f680fd",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T11:27:08Z",
+   "title": "Eks Menag Yaqut Cholil Qoumas Divonis 6 Tahun Penjara, KPK Buka Suara",
+   "summary": "Mantan Menteri Agama Yaqut Cholil Qoumas divonis enam tahun penjara oleh Pengadilan Tipikor Jakarta. Ini kata KPK.",
+   "url": "https://www.cnbcindonesia.com/news/20261222182426-4-796464/eks-menag-yaqut-cholil-qoumas-divonis-6-tahun-penjara-kpk-buka-suara",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/03/12/mantan-menteri-agama-yaqut-cholil-qoumas-berjalan-menuju-mobil-tahanan-di-gedung-merah-putih-kpk-jakarta-kamis-1232026-1773317742134_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "391ad976820",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T11:18:28Z",
+   "title": "Prabowo Kembali Sentil Geng Listyo: Belum Jabat Dia Mau Turunin Saya",
+   "summary": "Presiden Prabowo mengungkapkan kekecewaannya terkait penyadapan yang melibatkan mantan Kapolri Listyo Sigit dan kelompoknya.",
+   "url": "https://www.cnnindonesia.com/nasional/20261222180436-12-1441974/prabowo-kembali-sentil-geng-listyo-belum-jabat-dia-mau-turunin-saya",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/22/prabowo-subianto-hadiri-penyerahan-uang-hasil-penertiban-kawasan-hutan-oleh-satgas-pkh-1797939226785_169.png?w=360&q=90"
+   ]
+  },
+  {
+   "id": "83cf41a75f0",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T11:11:40Z",
+   "title": "Yaqut Banding Usai Divonis 6 Tahun Penjara Kasus Korupsi Haji",
+   "summary": "Mantan Menag Yaqut Cholil Qoumas akan banding atas vonis 6 tahun penjara dan denda Rp300 juta dalam kasus korupsi kuota haji 2023-2024.",
+   "url": "https://www.cnnindonesia.com/nasional/20261222155546-12-1441901/yaqut-banding-usai-divonis-6-tahun-penjara-kasus-korupsi-haji",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/22/sidang-putusan-yaqut-1797929779443_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "95bd4cca256",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T11:08:01Z",
+   "title": "Cuaca Buruk, 2 Pesawat Alihkan Pendaratan di Bandara Hasanuddin",
+   "summary": "Dua pesawat Batik Air dan Lion Air dialihkan pendaratan akibat cuaca buruk di Makassar. Keduanya mendarat kembali setelah kondisi membaik.",
+   "url": "https://www.cnnindonesia.com/nasional/20261222174707-20-1441967/cuaca-buruk-2-pesawat-alihkan-pendaratan-di-bandara-hasanuddin",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/01/17/ilustrasi-pesawat-atr-atr-72-1768647771999_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "b6c17efcc18",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T11:02:25Z",
+   "title": "YLBHI Desak TNI Kembali ke Barak: Jangan Lagi Urus MBG hingga Kopdes",
+   "summary": "YLBHI mendesak TNI mematuhi putusan MK soal UU TNI. Artinya, TNI tak boleh terlibat urusan sipil mulai dari MBG, Kopdes, hingga Satgas PKH.",
+   "url": "https://www.cnnindonesia.com/nasional/20261222174958-12-1441970/ylbhi-usai-putusan-mk-tni-tak-boleh-lagi-urus-mbg-hingga-kopdes",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2025/09/26/panglima-tni-resmikan-sppg-tni-perkuat-program-makan-bergizigratis-bagi-anak-bangsa-1758884874255_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "71cb753e144",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T09:34:26Z",
+   "title": "'Mau seperti apa kondisinya, saya ikhlaskan' – Duka Desa Situsaeur setelah puluhan warganya jadi korban kecelakaan KM Virgo",
+   "summary": "Dari ratusan korban KM Virgo Transport 8 yang tenggelam di Laut Jawa, sembilan orang berasal dari sebuah desa di Kabupaten Garut, bernama Desa Situsaeur.",
+   "url": "https://www.bbc.com/indonesia/articles/c6vggelnjn00o?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/65f9/live/0e94d3b0-fd33-11f1-bbf3-2f61110603a9.jpg"
+   ]
+  },
+  {
+   "id": "9673bc7ad54",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T07:06:26Z",
+   "title": "MK batasi kemudahan Proyek Strategis Nasional, tegaskan hak warga dan perlindungan lingkungan",
+   "summary": "MK antara lain menegaskan bahwa penetapan suatu proyek sebagai PSN tidak menghilangkan kewajiban pemerintah untuk melindungi lahan pertanian pangan berkelanjutan, menjaga ketahanan dan kedaulatan pangan, serta memperhatikan hak-hak…",
+   "url": "https://www.bbc.com/indonesia/articles/crvggdn58jlvo?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4379/live/a7819bb0-fdd0-11f1-83aa-1be806eb3ef7.jpg"
+   ]
+  },
+  {
+   "id": "123c1d246f2",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T05:23:31Z",
+   "title": "Serangan Israel di Gaza tewaskan tujuh orang, setelah Eisenkot bertemu dengan Board of Peace untuk bahas penghentian perang",
+   "summary": "Militer Israel mengatakan mereka menargetkan pejuang Hamas dalam serangan tersebut, salah satunya menewaskan seorang anak yang berlindung di gedung kantor PBB yang tertutup.",
+   "url": "https://www.bbc.com/indonesia/articles/c68770gqj49wo?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg"
+   ]
+  },
   {
    "id": "1a3f24abd52",
    "sourceName": "CNBC Indonesia",
