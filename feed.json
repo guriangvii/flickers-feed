@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T11:58:01Z",
+ "generatedAt": "2026-12-22T19:06:47Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,244 @@
   }
  ],
  "posts": [
+  {
+   "id": "3ee923a7a33",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T18:10:34Z",
+   "title": "Komisi I DPR: Indonesia Harus Segera Punya UU Kecerdasan Buatan",
+   "summary": "Anggota Komisi I DPR berharap RUU Kecerdasan Buatan bisa segera dibahas dan disahkan. RUU ini hanya masuk Prolegnas jangka menengah sampai 2029.",
+   "url": "https://www.cnnindonesia.com/nasional/20261222215633-32-1442061/komisi-i-dpr-indonesia-harus-segera-punya-uu-kecerdasan-buatan",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/11/14/ilustrasi-ai-1794651561876_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "9b2d6d023c3",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T17:17:05Z",
+   "title": "Eks Kapolresta Banda Aceh Segera Disidang Kasus Narkoba",
+   "summary": "Eks Kapolresta Banda Aceh Kombes Andi Kirana dan eks Kasat Narkoba AKP Muhammad Jabir segera diadili atas kasus dugaan penyalahgunaan narkoba.",
+   "url": "https://www.cnnindonesia.com/nasional/20261222224604-12-1442064/eks-kapolresta-banda-aceh-segera-disidang-kasus-narkoba",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2015/07/24/0676200f-0af8-4c87-a754-bff6467e55d7_169.jpg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "7f40b625744",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T16:33:40Z",
+   "title": "Gus Alex Divonis 6 Tahun Penjara di Kasus Korupsi Kuota Haji",
+   "summary": "Mantan staf Yaqut Cholil Qoumas, Ishfah Abidal Azis, dihukum dengan pidana 6 tahun penjara dalam kasus korupsi kuota haji tambahan tahun 2023-2024.",
+   "url": "https://www.cnnindonesia.com/nasional/20261222232411-12-1442067/gus-alex-divonis-6-tahun-penjara-di-kasus-korupsi-kuota-haji",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/11/20/sidang-pemeriksaan-terdakwa-ishfah-abidal-azis-1795175221952_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "52a5bc9cad4",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T16:15:34Z",
+   "title": "Polisi Tangkap 20 WNI Tersangka Judol yang Beroperasi di Malaysia",
+   "summary": "Polisi memproses hukum 20 WNI yang diduga terlibat kasus dugaan judi online internasional yang beroperasi di Kuching, Malaysia.",
+   "url": "https://www.cnnindonesia.com/nasional/20261222213926-12-1442055/polisi-tangkap-20-wni-tersangka-judol-yang-beroperasi-di-malaysia",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2024/10/14/ilustrasi-judi-online_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "541f388ad21",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T16:11:44Z",
+   "title": "PLN Berhasil Pulihkan Pasokan Listrik Usai Gardu Sentul Terbakar",
+   "summary": "PT PLN menyebut berhasil memulihkan pasokan listrik di sejumlah wilayah terdampak gangguan trafo mobile di Gardu Induk (GI) Sentul, Selasa malam.",
+   "url": "https://www.cnnindonesia.com/nasional/20261222230543-20-1442066/pln-berhasil-pulihkan-pasokan-listrik-usai-gardu-sentul-terbakar",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2024/03/30/ilustrasi-ledakan-3_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "5fda5ccaf97",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T15:13:27Z",
+   "title": "Sidang Kasus Silva Digelar Maraton, Putusan Dijadwalkan 7 Januari 2027",
+   "summary": "Persidangan perkara kematian Silva Nur Intania Putri digelar secara maraton. Pembacaan putusan dijadwalkan pada 7 Januari 2027.",
+   "url": "https://www.cnnindonesia.com/nasional/20261222204902-12-1442042/sidang-kasus-silva-digelar-maraton-putusan-dijadwalkan-7-januari-2027",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/22/alasan-pn-surabaya-sempat-larang-ibu-korban-silva-masuk-ruang-sidang-1797934637231_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "34127f4ecfe",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T15:00:00Z",
+   "title": "China Dibayangi Kutukan Jepang, Ekonomi Terancam Mandek Puluhan Tahun",
+   "summary": "Ekonomi China menghadapi stagnasi seperti Jepang, dengan imbal hasil obligasi terendah dan lemahnya konsumsi.",
+   "url": "https://www.cnbcindonesia.com/news/20261222191837-4-796501/china-dibayangi-kutukan-jepang-ekonomi-terancam-mandek-puluhan-tahun",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/08/18/china-zhu-rongjireax-1787016320848_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "57a1799aab4",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T14:57:19Z",
+   "title": "Kasatgas PRR Dorong Percepatan Huntap Usai BNPB Salurkan Rp350 ke BPBD",
+   "summary": "BNPB salurkan Rp350 miliar untuk bangun 5.000 rumah rusak berat di Aceh, Sumut, dan Sumbar, Kasatgas PRR minta pemda awasi penggunaan dana.",
+   "url": "https://www.cnnindonesia.com/nasional/20261222212518-25-1442051/kasatgas-prr-dorong-percepatan-huntap-usai-bnpb-salurkan-rp350-ke-bpbd",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/22/mendagri-tito-karnavian-1797949505872_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "45cd964bac5",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T14:50:00Z",
+   "title": "Cerita Negara Krisis Dolar, Warga Didukung Cari Emas di Kolam Lumpur",
+   "summary": "Program Pembelian Emas Bank Sentral Malawi yang dibentuk 2021 membeli sekitar 2.005 kilogram emas dari penambang rakyat antara Maret hingga November tahun ini.",
+   "url": "https://www.cnbcindonesia.com/news/20261222184015-4-796479/cerita-negara-krisis-dolar-warga-didukung-cari-emas-di-kolam-lumpur",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/22/malawi-mining-1797940748159_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "9f4647804f2",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T14:40:00Z",
+   "title": "Anwar Ibrahim Mundur dari Posisi Menkeu Malaysia, Tunjuk Sosok Baru",
+   "summary": "PM Anwar Ibrahim menunjuk Johan Mahmood Merican sebagai Menteri Keuangan baru. Sebelumnya ia menduduki posisi tersebut.",
+   "url": "https://www.cnbcindonesia.com/news/20261222190245-4-796497/anwar-ibrahim-mundur-dari-posisi-menkeu-malaysia-tunjuk-sosok-baru",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/10/10/perdana-menteri-malaysia-anwar-ibrahim-1791637526292_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "c42db0c8ff0",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T14:35:09Z",
+   "title": "Dana Penanggulangan Bencana di Salurkan, Kasatgas PRR Tekankan Hal Ini",
+   "summary": "BNPB salurkan Rp350 miliar untuk pembangunan 5.000 rumah rusak berat di Aceh, Sumut, dan Sumbar. Menteri Tito mendorong percepatan pelaksanaan.",
+   "url": "https://www.cnbcindonesia.com/news/20261222211618-4-796543/dana-penanggulangan-bencana-di-salurkan-kasatgas-prr-tekankan-hal-ini",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/22/kemendagri-1797949581405_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "eeb356fc051",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T14:30:00Z",
+   "title": "Nelangsa Inggris Gara-Gara AI, Pajak Rp2.000 T per Tahun Bisa Hilang",
+   "summary": "Perkembangan AI dapat mengancam keuangan Inggris, berpotensi kehilangan pajak hingga £110 miliar (Rp 2.000 triliun) per tahun.",
+   "url": "https://www.cnbcindonesia.com/news/20261222182620-4-796466/nelangsa-inggris-gara-gara-ai-pajak-rp2000-t-per-tahun-bisa-hilang",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/22/christmas-seasonbritain-1797939341738_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "88b17a1e2f8",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T14:20:05Z",
+   "title": "Kantor Bahlil Ngebut Tuntaskan Aturan PLTS 100 GW Sampai Nuklir",
+   "summary": "Kementerian ESDM tengah mendorong regulasi soal percepatan transisi energi, mulai dari Perpres PLTS 100 GWp hingga organisasi nuklir.",
+   "url": "https://www.cnbcindonesia.com/news/20261222185213-4-796492/kantor-bahlil-ngebut-tuntaskan-aturan-plts-100-gw-sampai-nuklir",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/11/14/ilustrasi-plts-terapung-cirata-pendanaan-karbon-dari-kerja-sama-mopa-indonesianorwegia-akan-dimobilisasi-untuk-mendukung-penge-1794630263552_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "72b2a8453cf",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T14:15:56Z",
+   "title": "Gardu di Sentul Terbakar, PLN Alihkan Jalur Listrik secara Bertahap",
+   "summary": "PT PLN bergerak cepat merespons kebakaran yang terjadi di gardu induk di Sentul, Bogor. PLN melakukan pengalihan jalur listrik secara bertahap.",
+   "url": "https://www.cnnindonesia.com/nasional/20261222210308-20-1442048/gardu-di-sentul-terbakar-pln-alihkan-jalur-listrik-secara-bertahap",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2024/03/30/ilustrasi-ledakan-3_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "5a41a4b3fc2",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T14:13:09Z",
+   "title": "Mantap! 45 Jembatan Nasional Terdampak Bencana di Sumatra Telah Pulih",
+   "summary": "Mendagri Tito Karnavian apresiasi Kementerian PU atas pemulihan 45 jembatan nasional pascabencana di Sumatra.",
+   "url": "https://www.cnbcindonesia.com/news/20261222210810-4-796542/mantap-45-jembatan-nasional-terdampak-bencana-di-sumatra-telah-pulih",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/22/kemendagri-1797948817517_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "eb87dc96e10",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T14:04:54Z",
+   "title": "Mendagri Tandatangani SKB 14 Aksi Pencegahan Korupsi",
+   "summary": "Mendagri Tito Karnavian tandatangani SKB 14 Aksi Pencegahan Korupsi 2027-2028. Fokus pada pencegahan dan pengawasan untuk kurangi praktik korupsi.",
+   "url": "https://www.cnbcindonesia.com/news/20261222210123-4-796541/mendagri-tandatangani-skb-14-aksi-pencegahan-korupsi",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/22/kemendagri-1797948271969_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "2c82c748f5a",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-22T14:03:17Z",
+   "title": "Persidangan pembunuhan Silva mulai digelar, sang ibu minta keadilan – 'Dia anak perempuan saya satu-satunya'",
+   "summary": "Pelaku penganiayaan yang menewaskan murid SMAN 7 Malang menjalani persidangan. Para pelaku didakwa dengan pasal berlapis, termasuk pembunuhan berencana. Pihak keluarga memendam kecewa.",
+   "url": "https://www.bbc.com/indonesia/articles/cmn55zy1leq1o?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9525/live/85c91b30-fe0f-11f1-946f-6352b676968a.jpg"
+   ]
+  },
   {
    "id": "9ccce43d488",
    "sourceName": "CNBC Indonesia",
@@ -1924,189 +2162,6 @@
    "images": [
     "asset:posts/DhF8n-dkcvv_0.jpg"
    ]
-  },
-  {
-   "id": "DhF8cYikcDu",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Threads",
-   "publishedAt": "2026-12-18T14:15:04Z",
-   "title": "Aa Juju ditangkap terkait kasus narkotika",
-   "summary": "CNN Indonesia membagikan tautan berita penangkapan kreator Aa Juju, yang dikenal dengan julukan Makanlurrr, terkait kasus narkotika.",
-   "url": "https://www.threads.com/@cnnindonesia/post/DhF8cYikcDu",
-   "category": "Nasional",
-   "images": [
-    "asset:posts/DhF8cYikcDu_0.jpg"
-   ]
-  },
-  {
-   "id": "897ea444627",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-18T14:10:02Z",
-   "title": "Polisi tetapkan 10 tersangka dugaan makar terhadap Presiden Prabowo",
-   "summary": "Bareskrim Polri menetapkan Kombes Pol Ferli Hidayat (FH) sebagai tersangka baru dalam kasus dugaan makar terhadap Presiden Prabowo Subianto yang telah menyeret sejumlah perwira tinggi kepolisian. Dengan demikian, total terdapat 10…",
-   "url": "https://www.bbc.com/indonesia/articles/cr868zy1l516o?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a4c7/live/18a2b010-f924-11f1-a177-cdd300155b36.jpg"
-   ]
-  },
-  {
-   "id": "DhFs-0EiKrU",
-   "sourceName": "Tempo",
-   "username": "tempodotco",
-   "platform": "Threads",
-   "publishedAt": "2026-12-18T11:59:57Z",
-   "title": "Penetapan Amran Sulaiman sebagai wapres digugat ke MK",
-   "summary": "Tempo melaporkan penetapan Amran Sulaiman sebagai wakil presiden digugat melalui permohonan ke Mahkamah Konstitusi.",
-   "url": "https://www.threads.com/@tempodotco/post/DhFs-0EiKrU",
-   "category": "Politik",
-   "images": [
-    "asset:posts/DhFs-0EiKrU_0.jpg"
-   ]
-  },
-  {
-   "id": "a343e11f1b0",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-18T10:09:42Z",
-   "title": "Gugatan terhadap Presiden Prabowo terkait banjir Sumatra tidak diterima – 'Ini jalur terakhir bagi masyarakat untuk mencari keadilan, tapi pupus'",
-   "summary": "Dua gugatan warga negara atau Citizen Lawsuit terhadap Presiden Prabowo dan jajarannya terkait bencana banjir dan longsor di Aceh, Sumatra Utara, dan Sumatra Barat kandas. Pengadilan Tata Usaha Negara (PTUN) Jakarta memutus dua gugatan…",
-   "url": "https://www.bbc.com/indonesia/articles/cxr5gg9813yjo?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a2d0/live/f673bf60-fac8-11f1-ae35-e9a3296410f4.jpg"
-   ]
-  },
-  {
-   "id": "DhFfscGoWV0",
-   "sourceName": "Bandung Bergerak",
-   "username": "bandungbergerak.id",
-   "platform": "Instagram",
-   "publishedAt": "2026-12-18T10:03:51Z",
-   "title": "Warga Jalan Tera 20 terancam penggusuran",
-   "summary": "Bandung Bergerak melaporkan ancaman penggusuran warga Jalan Tera Nomor 20, Braga, setelah surat perintah kerja pembongkaran sekitar 13 rumah diterbitkan.",
-   "url": "https://www.instagram.com/p/DhFfscGoWV0/",
-   "category": "Bandung",
-   "images": [
-    "asset:posts/DhFfscGoWV0_0.jpg",
-    "asset:posts/DhFfscGoWV0_1.jpg",
-    "asset:posts/DhFfscGoWV0_2.jpg",
-    "asset:posts/DhFfscGoWV0_3.jpg",
-    "asset:posts/DhFfscGoWV0_4.jpg",
-    "asset:posts/DhFfscGoWV0_5.jpg",
-    "asset:posts/DhFfscGoWV0_6.jpg",
-    "asset:posts/DhFfscGoWV0_7.jpg",
-    "asset:posts/DhFfscGoWV0_8.jpg",
-    "asset:posts/DhFfscGoWV0_9.jpg"
-   ]
-  },
-  {
-   "id": "DhEvNITEbs7",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Threads",
-   "publishedAt": "2026-12-18T03:00:09Z",
-   "title": "Amran jamin perlindungan investor China",
-   "summary": "CNBC Indonesia melaporkan pertemuan Wapres Amran Sulaiman dengan Ketua Komite Tetap Kongres Rakyat Nasional China Zhao Leji dan jaminan perlindungan bagi investor China.",
-   "url": "https://www.threads.com/@cnbcindonesia/post/DhEvNITEbs7",
-   "category": "Ekonomi",
-   "images": [
-    "asset:posts/DhEvNITEbs7_0.jpg"
-   ]
-  },
-  {
-   "id": "DhEhhYak11V",
-   "sourceName": "Big Alpha",
-   "username": "bigalphaid",
-   "platform": "Instagram",
-   "publishedAt": "2026-12-18T03:00:01Z",
-   "title": "Jepang pangkas pajak konsumsi makanan jadi 1 persen",
-   "summary": "Big Alpha menjelaskan kebijakan pemerintah Jepang menurunkan pajak konsumsi makanan untuk menekan biaya hidup, yang disetujui parlemen pada 15 Desember 2026.",
-   "url": "https://www.instagram.com/p/DhEhhYak11V/",
-   "category": "Global",
-   "images": [
-    "asset:posts/DhEhhYak11V_0.jpg",
-    "asset:posts/DhEhhYak11V_1.jpg",
-    "asset:posts/DhEhhYak11V_2.jpg",
-    "asset:posts/DhEhhYak11V_3.jpg",
-    "asset:posts/DhEhhYak11V_4.jpg"
-   ]
-  },
-  {
-   "id": "e953a421f5c",
-   "sourceName": "Tempo",
-   "username": "tempodotco",
-   "platform": "Web",
-   "publishedAt": "2026-12-14T02:25:07Z",
-   "title": "Wali Kota Banda Aceh Illiza Sa'aduddin Djamal Raih Penghargaan STAR-CF Awards 2026",
-   "summary": "Wali Kota Banda Aceh Illiza Sa'aduddin Djamal meraih STAR-CF Awards 2026 atas penguatan tata kelola BLUD dan BUMD.",
-   "url": "https://nasional.tempo.co/read/2125598/wali-kota-banda-aceh-illiza-saaduddin-djamal-raih-penghargaan-star-cf-awards-2026",
-   "category": "Nasional",
-   "images": []
-  },
-  {
-   "id": "364d6655f13",
-   "sourceName": "Tempo",
-   "username": "tempodotco",
-   "platform": "Web",
-   "publishedAt": "2026-12-13T07:01:43Z",
-   "title": "Pemkab Kotabaru Gelar Semiloka Kajian Komunitas Adat Terpencil",
-   "summary": "Pemkab Kotabaru menggelar Semiloka Kajian KAT untuk mendorong pemberdayaan masyarakat adat Desa Limbur yang berbasis kearifan lokal.",
-   "url": "https://nasional.tempo.co/read/2125565/pemkab-kotabaru-gelar-semiloka-kajian-komunitas-adat-terpencil",
-   "category": "Nasional",
-   "images": []
-  },
-  {
-   "id": "70b3de626d8",
-   "sourceName": "Tempo",
-   "username": "tempodotco",
-   "platform": "Web",
-   "publishedAt": "2026-12-10T12:30:26Z",
-   "title": "FKKA Perjuangkan Dana Otsus Aceh, Dorong Pemerataan Pembangunan Kabupaten dan Kota",
-   "summary": "FKKA memperjuangkan Dana Otsus Aceh tanpa batas waktu serta mendorong pembagian anggaran yang adil dan pemerataan pembangunan daerah",
-   "url": "https://nasional.tempo.co/read/2125407/fkka-perjuangkan-dana-otsus-aceh-dorong-pemerataan-pembangunan-kabupaten-dan-kota",
-   "category": "Nasional",
-   "images": []
-  },
-  {
-   "id": "5204d4b4add",
-   "sourceName": "Tempo",
-   "username": "tempodotco",
-   "platform": "Web",
-   "publishedAt": "2026-12-10T12:21:36Z",
-   "title": "Padang Panjang Raih Penghargaan Parahita Ekapraya 2026 Kategori Utama",
-   "summary": "Padang Panjang meraih Penghargaan Parahita Ekapraya 2026 kategori Utama atas komitmen mewujudkan kesetaraan gender dalam pembangunan",
-   "url": "https://nasional.tempo.co/read/2125405/padang-panjang-raih-penghargaan-parahita-ekapraya-2026-kategori-utama",
-   "category": "Nasional",
-   "images": []
-  },
-  {
-   "id": "437a6265c69",
-   "sourceName": "Tempo",
-   "username": "tempodotco",
-   "platform": "Web",
-   "publishedAt": "2026-12-10T11:57:37Z",
-   "title": "Pemkab Klungkung Raih Penghargaan dari Ditjen Pemasyarakatan",
-   "summary": "Pemkab Klungkung meraih penghargaan dari Ditjen Pemasyarakatan RI atas dukungannya terhadap pembinaan dan pemberdayaan warga binaan.",
-   "url": "https://nasional.tempo.co/read/2125400/pemkab-klungkung-raih-penghargaan-dari-ditjen-pemasyarakatan",
-   "category": "Nasional",
-   "images": []
-  },
-  {
-   "id": "f421e879578",
-   "sourceName": "Tempo",
-   "username": "tempodotco",
-   "platform": "Web",
-   "publishedAt": "2026-12-10T11:33:36Z",
-   "title": "Bupati Satria dan Forkopimda Klungkung Perkuat Sinergi Antisipasi Kerawanan",
-   "summary": "Bupati Klungkung I Made Satria bersama Forkopimda memperkuat koordinasi guna mengantisipasi kerawanan menjelang Natal dan Tahun Baru",
-   "url": "https://nasional.tempo.co/read/2125395/bupati-satria-dan-forkopimda-klungkung-perkuat-sinergi-antisipasi-kerawanan",
-   "category": "Nasional",
-   "images": []
   }
  ]
 }
