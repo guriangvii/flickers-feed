@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T17:49:54Z",
+ "generatedAt": "2026-12-23T22:19:12Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,34 @@
   }
  ],
  "posts": [
+  {
+   "id": "ca54a4edb43",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-23T20:30:36Z",
+   "title": "996 Personel TNI-Polri Disiagakan Amankan Nataru di Papua Barat Daya",
+   "summary": "Ratusan personel Polri dan TNI disiagakan untuk mengamankan perayaan Natal dan Tahun Baru di Papua Barat Daya.",
+   "url": "https://www.cnnindonesia.com/nasional/20261223225336-20-1442507/996-personel-tni-polri-disiagakan-amankan-nataru-di-papua-barat-daya",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/11/05/pengamanan-sidang-tudingan-ijasah-palsu-jokowi-1793849126183_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "11c014e63f0",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-23T19:30:09Z",
+   "title": "Bakom Bantah Narasi Jadikan Kementerian sebagai Buzzer Pemerintah",
+   "summary": "Bakom membantah narasi yang menyebut kementerian dijadikan buzzer pemerintah. Deputi Bidang Kemitraan dan Hubungan Media menegaskan hal itu menjadi tugas Bakom.",
+   "url": "https://www.cnnindonesia.com/nasional/20261223221208-20-1442503/bakom-bantah-narasi-jadikan-kementerian-sebagai-buzzer-pemerintah",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2019/08/25/d00a8e6f-d611-46cf-b731-00652913d802_169.jpeg?w=360&q=90"
+   ]
+  },
   {
    "id": "e64b839cc37",
    "sourceName": "CNBC Indonesia",
@@ -2116,34 +2144,6 @@
    "category": "Ekonomi",
    "images": [
     "https://awsimages.detik.net.id/visual/2026/09/10/sejumlah-warga-membeli-kebutuhan-di-koperasi-desakelurahan-merah-putih-kdmp-di-kecamatan-susukan-banjarnegara-jawa-tengah-kami-1789015059514_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "656ec298085",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T07:38:34Z",
-   "title": "3 Kombes Jadi Saksi Sidang Pemerasan-TPPU Eks Jampidsus Febrie",
-   "summary": "Jaksa menghadirkan empat saksi, 3 di antaranya polisi dalam sidang dugaan pemerasan dan TPPU yang melibatkan mantan Jaksa Agung Muda, Febrie Adriansyah.",
-   "url": "https://www.cnnindonesia.com/nasional/20261221141307-12-1441408/3-kombes-jadi-saksi-sidang-pemerasan-tppu-eks-jampidsus-febrie",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/11/02/cerita-ferry-boboho-diminta-febrie-peras-rp50-miliar-dari-tan-kian-di-kasus-jiwasraya-1793605121474_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "f229c195b67",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T07:35:00Z",
-   "title": "Potret Longsor Dipicu Hujan Deras, Sedikitnya 21 Orang Tewas",
-   "summary": "Bencana tanah longsor melanda Distrik Ascension, Huancavelica, Peru, dan menewaskan sedikitnya 21 orang.",
-   "url": "https://www.cnbcindonesia.com/news/20261221104156-7-795914/potret-longsor-dipicu-hujan-deras-sedikitnya-21-orang-tewas",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/21/peru-mudslide-aftermath-1797824276621_169.jpeg?w=1200&q=90"
    ]
   }
  ]
