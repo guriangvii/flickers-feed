@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T10:58:54Z",
+ "generatedAt": "2026-12-23T17:49:54Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,244 @@
   }
  ],
  "posts": [
+  {
+   "id": "e64b839cc37",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-23T15:37:30Z",
+   "title": "Singapura Siaga Tinggi, Pengusaha Diminta Bertindak Cepat",
+   "summary": "Singapura tingkatkan status ke siaga tinggi.",
+   "url": "https://www.cnbcindonesia.com/news/20261223222501-4-796956/singapura-siaga-tinggi-pengusaha-diminta-bertindak-cepat",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/23/singapore-lifestyle-1798040018978_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "8268ceecf5b",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-23T15:10:00Z",
+   "title": "Drama Pemakzulan Selesai, Komedian Sah Jadi Wapres Tetangga RI",
+   "summary": "Kongres Filipina setujui Vicente Sotto sebagai wakil presiden menggantikan Sara Duterte yang dicopot melalui proses pemakzulan.",
+   "url": "https://www.cnbcindonesia.com/news/20261223170636-7-796883/drama-pemakzulan-selesai-komedian-sah-jadi-wapres-tetangga-ri",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/23/philippines-politicsvicepresident-1798012345302_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "71d458988b1",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-23T15:00:50Z",
+   "title": "Polisi Tegaskan Steven Akhiri Hidup dengan Tembakkan Pistol ke Pelipis",
+   "summary": "Polisi memastikan bos showroom Steven Stefanus meninggal karena mengakhiri hidup dengan menembakkan senjata api ke bagian pelipis kepala.",
+   "url": "https://www.cnnindonesia.com/nasional/20261223212740-12-1442501/polisi-tegaskan-steven-akhiri-hidup-dengan-tembakkan-pistol-ke-pelipis",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/20/hbh-ditahan-dalam-kasus-senjata-api-ilegal-penyelidikan-kematian-ss-dilakukan-secara-intensif-1797749046050_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "7a248a46ddb",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-23T15:00:00Z",
+   "title": "Ini Ramalan Baba Vanga 2027: Putin Mundur, Superhuman dan Emas Jatuh",
+   "summary": "Peramal Baba Vanga ramalkan gejolak ekonomi, konflik politik, dan penyakit misterius pada 2027. Prediksi ini terus diperbincangkan",
+   "url": "https://www.cnbcindonesia.com/news/20261223133415-4-796754/ini-ramalan-baba-vanga-2027-putin-mundur-superhuman-emas-jatuh",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2022/11/05/peramal-buta-baba-vanga-reutersdimitar-dilkofffile_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "4a2e71eac11",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-23T14:53:20Z",
+   "title": "Pantau SPBU, Komut Pertamina Pastikan Keandalan Layanan Selama Nataru",
+   "summary": "Mochamad Iriawan, Komisaris Utama Pertamina, kunjungi SPBU di Jawa Barat untuk memastikan ketersediaan BBM dan kualitas pelayanan menjelang Nataru 2026/2027.",
+   "url": "https://www.cnbcindonesia.com/news/20261223214954-4-796955/pantau-spbu-komut-pertamina-pastikan-keandalan-layanan-selama-nataru",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/23/pertamina-1798037587852_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "cbb80d3584e",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-23T14:50:00Z",
+   "title": "Tesla Digugat Gegara Kecelakaan Fatal Autopilot, Ini Kronologinya",
+   "summary": "Keluarga dokter yang tewas dalam kecelakaan gugat Tesla, menuduh fitur Autopilot gagal berfungsi. Kasus ini menambah daftar tuntutan",
+   "url": "https://www.cnbcindonesia.com/news/20261223161432-4-796854/tesla-digugat-gegara-kecelakaan-fatal-autopilot-ini-kronologinya",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/09/04/sebuah-pemandangan-dari-drone-memperlihatkan-tesla-cybercab-berwarna-emas-berjejer-di-sebuah-tempat-parkir-di-san-diego-califo-1788528381917_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "d885dc31e6e",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-23T14:40:17Z",
+   "title": "PN Batam Buka Suara soal Permohonan Suntik Mati 3 Warga",
+   "summary": "PN Kota Batam buka suara menjelaskan permohonan suntik mati yang diajukan oleh tiga warga. Persidangan masih bergulir.",
+   "url": "https://www.cnnindonesia.com/nasional/20261223205833-12-1442499/pn-batam-buka-suara-soal-permohonan-suntik-mati-3-warga",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/23/tiga-warga-ajukan-suntik-mati-ke-pn-batam-1798026928119_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "1f955e78939",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-23T14:40:00Z",
+   "title": "Babi Bikin Pening Filipina, 6 Wilayah Status Karantina dan Lockdown",
+   "summary": "Enam wilayah di Gattaran, Filipina, kini dalam status karantina dan lockdown.",
+   "url": "https://www.cnbcindonesia.com/news/20261223122000-4-796721/babi-bikin-pening-filipina-6-wilayah-status-karantina-lockdown",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2024/07/04/ilustrasi-babi-merah-freepik_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "e536c2989ef",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-23T14:30:00Z",
+   "title": "AS VS Kuba Makin Panas! Sinyal Baru Perang Bisa Pecah di Amerika",
+   "summary": "Militer AS menggelar latihan di Karibia dekat Kuba, meningkatkan ketegangan dengan Havana. Latihan ini fokus pada operasi maritim dan ancaman narko-teroris.",
+   "url": "https://www.cnbcindonesia.com/news/20261223095422-4-796635/as-vs-kuba-makin-panas-sinyal-baru-perang-bisa-pecah-di-amerika",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/11/18/kapal-induk-as-theodore-roosevelt-dan-george-washington-berlayar-di-lokasi-yang-disebut-sebagai-laut-arab-dalam-tangkapan-laya-1795003296032_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "15e0abc19d1",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-23T14:22:40Z",
+   "title": "Polisi: pengusaha showroom tewas 'diakibatkan oleh tindakan almarhum sendiri' – Apa yang diketahui sejauh ini?",
+   "summary": "Penetapan Enji sebagai tersangka merupakan bagian dari rangkaian penyidikan yang dilakukan setelah polisi menemukan senjata api di lokasi kematian bos showroom mobil, Stevan Stefanus (26), di rumah Enji, Depok, Jawa Barat.",
+   "url": "https://www.bbc.com/indonesia/articles/cmj6lll0rk07o?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eb08/live/80b55ef0-fee2-11f1-9964-5fae67907ab3.jpg"
+   ]
+  },
+  {
+   "id": "c5ade5fa823",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-23T14:15:20Z",
+   "title": "Daftar 10 Saksi Sidang Kasus Silva Hari Ini: Ibu Kandung hingga 5 ABH",
+   "summary": "Ibu dan kakak kandung Silva beserta lima anak berhadapan dengan hukum menjadi saksi dalam persidangan di PN Surabaya hari ini.",
+   "url": "https://www.cnnindonesia.com/nasional/20261223203748-12-1442487/daftar-10-saksi-sidang-kasus-silva-hari-ini-ibu-kandung-hingga-5-abh",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/23/keluarga-silva-soroti-baju-abu-abu-hijab-hingga-sandal-kembar-terdakwa-1798014171336_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "cc97c2c3469",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-23T14:10:01Z",
+   "title": "RI Butuh Tambahan 4 Juta Ton Minyak Sawit Buat B50 Tahun 2027",
+   "summary": "Menko Airlangga menyatakan Indonesia butuh tambahan 4 juta ton minyak sawit untuk B50 di tahun 2027",
+   "url": "https://www.cnbcindonesia.com/news/20261223192641-4-796931/ri-butuh-tambahan-4-juta-ton-minyak-sawit-buat-b50-tahun-2027",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/07/09/presiden-ri-prabowo-subianto-resmi-meluncurkan-mandatori-biodiesel-b50-yakni-bahan-bakar-minyak-jenis-solar-yang-dicampur-baha-1783599161058_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "2c84aebf757",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-23T13:47:53Z",
+   "title": "Polisi Sebut Steven Tanya ChatGPT: Apa Tembak Pistol di Pelipis Sakit?",
+   "summary": "Polisi ungkap kronologi kematian Steven Stefanus di rumah Enji Baskoro. Temuan digital menunjukkan interaksi terkait penembakan sebelum kejadian.",
+   "url": "https://www.cnnindonesia.com/nasional/20261223203726-12-1442486/polisi-sebut-steven-tanya-chatgpt-apa-tembak-pistol-di-pelipis-sakit",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/21/kasus-bos-showroom-tewas-yang-seret-enji-1797827111824_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "88bb5507bc0",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-23T13:38:32Z",
+   "title": "Polisi Sebut Bos Showroom Steven Dominan Gunakan Tangan Kanan",
+   "summary": "Polisi mengungkap bahwa Steven Stefanus, bos showroom mobil yang tewas, dominan menggunakan tangan kanan. Hal tersebut membantah isu Steven kidal.",
+   "url": "https://www.cnnindonesia.com/nasional/20261223201211-12-1442485/polisi-sebut-bos-showroom-steven-dominan-gunakan-tangan-kanan",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/21/kasus-tewasnya-bos-showroom-di-rumah-enji-1797828882918_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "9e3427d1242",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-23T13:20:38Z",
+   "title": "Polisi Terapkan One Way Jakarta Arah Puncak Bogor Besok Pagi",
+   "summary": "Polisi akan menerapkan sistem satu arah dari Jakarta ke Puncak pada 24 Desember untuk mengantisipasi lonjakan kendaraan saat libur Natal 2026.",
+   "url": "https://www.cnnindonesia.com/nasional/20261223185809-20-1442467/polisi-terapkan-one-way-jakarta-arah-puncak-bogor-besok-pagi",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2023/12/23/kepadatan-kendaraan-saaat-libur-panjang-natal-di-puncak-bogor_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "d9c4f664792",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-23T13:02:08Z",
+   "title": "Polisi Beber Detik-detik Steven Bos Showroom Tewas di Rumah Enji",
+   "summary": "Polda Metro Jaya ungkap temuan baru kematian pengusaha Steven Stefanus. Jejak digital menunjukkan aktivitas mencurigakan sebelum suara letusan terdengar.",
+   "url": "https://www.cnnindonesia.com/nasional/20261223191242-12-1442481/polisi-beber-detik-detik-steven-bos-showroom-tewas-di-rumah-enji",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/21/tersangka-enji-dihadirkan-dalam-kasus-kematian-ss-1797829235952_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "336eedda758",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-23T12:26:56Z",
+   "title": "Lelah Hidup Miskin, Tiga Warga Batam Ajukan Suntik Mati Ke Pengadilan",
+   "summary": "Tiga warga Kota Batam mengajukan permohonan euthanasia atau suntik mati ke pengadilan. Perkaranya sedang bergulir.",
+   "url": "https://www.cnnindonesia.com/nasional/20261223191223-12-1442469/lelah-hidup-miskin-tiga-warga-batam-ajukan-suntik-mati-ke-pengadilan",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/23/tiga-warga-ajukan-suntik-mati-ke-pn-batam-1798026928119_169.jpeg?w=360&q=90"
+   ]
+  },
   {
    "id": "ac183c58595",
    "sourceName": "CNBC Indonesia",
@@ -1906,244 +2144,6 @@
    "category": "Ekonomi",
    "images": [
     "https://awsimages.detik.net.id/visual/2026/12/21/peru-mudslide-aftermath-1797824276621_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "06c5814f095",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T07:30:00Z",
-   "title": "2 Menteri Prabowo Bikin Rencana Bangun Papua Sampai Pabrik Bermunculan",
-   "summary": "Wapres Amran mengungkapkan rencana pengembangan industri sagu di Papua untuk meningkatkan kesejahteraan masyarakat dan nilai tambah ekonomi.",
-   "url": "https://www.cnbcindonesia.com/news/20261221124050-4-795963/2-menteri-prabowo-bikin-rencana-bangun-papua-sampai-pabrik-bermunculan",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/21/wakil-presiden-ri-andi-amran-sulaiman-1797831740348_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "b9187b82a8d",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T07:26:16Z",
-   "title": "Paspampres Resmi Bentuk Grup E dan Batalyon Zeni Paspampres",
-   "summary": "Pasukan Pengamanan Presiden (Paspampres) membentuk Grup E dan Batalyon Zeni Paspampres.",
-   "url": "https://www.cnnindonesia.com/nasional/20261221141727-20-1441410/paspampres-resmi-bentuk-grup-e-dan-batalyon-zeni-paspampres",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2023/08/08/paspampres-unjuk-gigi-di-depan-panglima-tni-2_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "54a095055c4",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T07:25:02Z",
-   "title": "Raja Nikel Arif Kurniawan Tersangka TPPU Tak di RI, Kabur Lewat Batam",
-   "summary": "Dirjen Imigrasi Hendarsam Marantoko ungkap tersangka TPPU si Raja Nikel Arif Kurniawan kabur lewat Batam",
-   "url": "https://www.cnbcindonesia.com/news/20261221140702-4-795999/raja-nikel-arif-kurniawan-tersangka-tppu-tak-di-ri-kabur-lewat-batam",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/06/30/ilustrasi-penangkapan-1782797813481_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "a93e3fb597e",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T07:24:00Z",
-   "title": "Bareskrim Polri Sita 370,8 Ton Narkoba Senilai Rp 58,16 T Selama 2026",
-   "summary": "Bareskrim Polri ungkap kasus narkoba besar, menyita 370,8 ton barang bukti senilai Rp 58,16 triliun dan membongkar 4 jaringan Indonesia-Malaysia.",
-   "url": "https://www.cnbcindonesia.com/news/20261221142135-4-796005/bareskrim-polri-sita-3708-ton-narkoba-senilai-rp-5816-t-selama-2026",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/11/26/presiden-prabowo-subianto-didampingi-kapolri-suyudi-ario-seto-meninjau-barang-bukti-jelang-pemusnahan-narkoba-6017-ton-senilai-1795678176293_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "f8a486d5610",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T07:22:05Z",
-   "title": "Riza Chalid Masih Buron, Dirjen Imigrasi Ungkap Kabar Terbarunya",
-   "summary": "Dirjen Imigrasi Hendarsam Marantoko ungkap Muhammad Riza Chalid tak berada di Indonesia",
-   "url": "https://www.cnbcindonesia.com/news/20261221141839-4-796003/riza-chalid-masih-buron-dirjen-imigrasi-ungkap-kabar-terbarunya",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/21/direktur-jenderal-imigrasi-hendarsam-marantoko-di-kantor-direktorat-jendral-imigrasi-jakarta-senin-2112-cnbc-indonesiaemir-yan-1797827732026_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "e38358b250c",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T07:21:50Z",
-   "title": "Ketua KPU Afifuddin dan Anggota Idham Holik Dipecat soal Ijazah Gibran",
-   "summary": "DKPP memutuskan dua anggota KPU, termasuk Ketua Afifuddin, diberhentikan karena melanggar etik terkait pencalonan Gibran sebagai Wakil Presiden 2024.",
-   "url": "https://www.cnnindonesia.com/nasional/20261221141243-32-1441409/ketua-kpu-afifuddin-dan-anggota-idham-holik-dipecat-soal-ijazah-gibran",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2024/03/28/kpu-minta-mk-tolak-gugatan-hasil-pilpres-1_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "2ef640e60e7",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T07:20:17Z",
-   "title": "Bupati Serang Ingin Jalan Anyer-Panarukan Jadi Urat Nadi Ekonomi Jawa",
-   "summary": "Bupati Serang Ratu Rachmatuzakiyah menegaskan Jalan Raya Anyer-Panarukan sebagai urat nadi ekonomi. Festival Anyer-Panarukan mendorong potensi daerah.",
-   "url": "https://www.cnnindonesia.com/nasional/20261221140720-20-1441400/bupati-serang-ingin-jalan-anyer-panarukan-jadi-urat-nadi-ekonomi-jawa",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/16/bupati-serang-ratu-rachmatuzakiyah-1797427687430_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "b73fe67bbad",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T07:08:59Z",
-   "title": "Kapolres Jembrana Mediasi Sopir Truk yang Blokade Pelabuhan Gilimanuk",
-   "summary": "Kapolres Jembrana mediasi sopir truk yang memblokade Pelabuhan Gilimanuk untuk mencari solusi atas penutupan layanan tiket kendaraan golongan Vb dan VIb.",
-   "url": "https://www.cnnindonesia.com/nasional/20261221134929-12-1441378/kapolres-jembrana-mediasi-sopir-truk-yang-blokade-pelabuhan-gilimanuk",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/21/kapolres-jembrana-akbp-cheery-sm-simamora-menemui-dan-berdialog-dengan-sejumlah-sopir-truk-yang-memblokade-akses-jalan-di-kawa-1797834466479_169.png?w=360&q=90"
-   ]
-  },
-  {
-   "id": "220a7d59152",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T07:01:10Z",
-   "title": "Enji Dibawa ke TKP Kematian Steven, Polisi Sebut Ada Beda Keterangan",
-   "summary": "Kapolda Metro Jaya Komjen Dadang Hartanto mengakui terdapat perbedaan keterangan yang disampaikan Enji saat menggelar prarekonstruksi kematian Steven.",
-   "url": "https://www.cnnindonesia.com/nasional/20261221133704-12-1441364/enji-dibawa-ke-tkp-kematian-steven-polisi-sebut-ada-beda-keterangan",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/21/tersangka-enji-dihadirkan-dalam-kasus-kematian-ss-1797829236272_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "70c441261e1",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T03:47:40Z",
-   "title": "Aksi peretasan meningkat drastis selama dua bulan terakhir – Apa yang terjadi?",
-   "summary": "Terjadi peningkatan pesat aksi peretasan selama dua bulan terakhir, yang menargetkan berbagai layanan dan merek besar.",
-   "url": "https://www.bbc.com/indonesia/articles/cmwy0y94edplo?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg"
-   ]
-  },
-  {
-   "id": "0d550a6afe1",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T01:10:02Z",
-   "title": "Update Terbaru Erupsi Gunung Merapi, Ini Kata Badan Geologi",
-   "summary": "Badan Geologi memberikan update terbaru mengenai letusan gunung merapi",
-   "url": "https://www.cnbcindonesia.com/news/20261221075133-4-795835/update-terbaru-erupsi-gunung-merapi-ini-kata-badan-geologi",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/19/gunung-merapi-1797687263171_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "0317188a805",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T01:05:55Z",
-   "title": "Prabowo Amankan Dua Kesepakatan Dagang Besar, Ini Manfaatnya bagi RI",
-   "summary": "Pemerintahan Prabowo Subianto amankan kesepakatan perdagangan dengan AS dan Uni Eropa, membuka akses pasar dan menarik investasi berkualitas ke Indonesia.",
-   "url": "https://www.cnbcindonesia.com/news/20261221063709-4-795810/prabowo-amankan-dua-kesepakatan-dagang-besar-ini-manfaatnya-bagi-ri",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/18/menko-perekonomian-airlangga-hartarto-dalam-konferensi-pers-secara-daring-mengenai-perkembangan-kebijakan-tarif-as-dan-impleme-1797606013576_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "b2e7cffc8cc",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T01:00:00Z",
-   "title": "Jembatan Kebanggaan Putin Dihajar Ukraina 20 Kali, Transportasi Lumpuh",
-   "summary": "Ukraina mengklaim serangan terbaru melumpuhkan Jembatan Krimea, menghentikan jalur transportasi ke wilayah yang diduduki Rusia.",
-   "url": "https://www.cnbcindonesia.com/news/20261221065803-4-795812/jembatan-kebanggaan-putin-dihajar-ukraina-20-kali-transportasi-lumpuh",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/11/19/citra-satelit-memperlihatkan-sebuah-jembatan-di-atas-selat-kerch-krimea-senin-16112026-1795059995191_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "bb8728e59a0",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T00:55:16Z",
-   "title": "CPNS 2026 Ditutup Hari Ini 21 Desember, Pelamar Incar 5 Instansi Ini",
-   "summary": "Pendaftaran CPNS 2026 resmi ditutup pada 21 Desember. Hingga saat ini, 2,88 juta pelamar telah memilih formasi, dengan Kementerian Kehutanan teratas.",
-   "url": "https://www.cnbcindonesia.com/news/20261221055816-4-795804/cpns-2026-ditutup-hari-ini-21-desember-pelamar-incar-5-instansi-ini",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2024/10/25/sejumlah-peserta-mengikuti-tes-seleksi-kompetensi-dasar-skd-calon-pegawai-negeri-sipil-cpns-2024-formasi-kementerian-kesehatan-11_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "1383270fa02",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T00:47:59Z",
-   "title": "FOTO: Bos Showroom Tewas di Rumah Enji Baskoro hingga Banjir Kepung RI",
-   "summary": "Kasus penembakan hingga bos showroom tewas di rumah anak mantan Kapolri hingga aktor Adly Fairuz terseret kasus kartel narkoba.",
-   "url": "https://www.cnnindonesia.com/nasional/20261220180023-22-1441142/foto-bos-showroom-tewas-di-rumah-enji-baskoro-hingga-banjir-kepung-ri",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/18/puslabfor-olah-tkp-penembakan-di-depok-1797583993411_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "f94023bb248",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T00:44:04Z",
-   "title": "Fakta-Fakta Kasus Korupsi Alat Kesehatan Hijrah Adik Gubernur Kaltim",
-   "summary": "Adik Gubernur Kaltim Rudy Mas'ud, Hijrah, ditetapkan Kejagung sebagai tersangka dalam kasus korupsi pengadaan alkes senilai Rp150 miliar.",
-   "url": "https://www.cnnindonesia.com/nasional/20261221061221-12-1441197/fakta-fakta-kasus-korupsi-alat-kesehatan-hijrah-adik-gubernur-kaltim",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2021/07/14/ilustrasi-dokter-alat-medis-2_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "e2df0594289",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T00:25:35Z",
-   "title": "Hari Terakhir CPNS 2026, Pelamar Nyaris 3 Juta Orang!",
-   "summary": "Pendaftaran CPNS 2026 memasuki hari terakhir dengan hampir 3 juta pelamar. BKN mengingatkan peserta untuk segera menyelesaikan pendaftaran sebelum batas waktu.",
-   "url": "https://www.cnbcindonesia.com/news/20261221055435-4-795803/hari-terakhir-cpns-2026-pelamar-nyaris-3-juta-orang",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2024/10/25/sejumlah-peserta-mengikuti-tes-seleksi-kompetensi-dasar-skd-calon-pegawai-negeri-sipil-cpns-2024-formasi-kementerian-kesehatan-4_169.jpeg?w=1200&q=90"
    ]
   }
  ]
