@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T22:19:12Z",
+ "generatedAt": "2026-12-24T02:48:18Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,230 @@
   }
  ],
  "posts": [
+  {
+   "id": "f24a8223971",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T02:30:00Z",
+   "title": "Pabrik Kimia Meledak, Getaran Terasa Puluhan Kilometer-5 Orang Hilang",
+   "summary": "Ledakan hebat mengguncang pabrik kimia di utara China, menyebabkan lima orang hilang dan sejumlah warga terluka. Penyebab ledakan masih diselidiki.",
+   "url": "https://www.cnbcindonesia.com/news/20261224091603-4-796979/pabrik-kimia-meledak-getaran-terasa-puluhan-kilometer-5-orang-hilang",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/08/24/ilustrasi-ledakan-1787574890128_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "86e81a7002e",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T02:20:40Z",
+   "title": "'Tugas' Tambahan Damkar Indramayu: Ambil Rapor dan Jadi Wali Siswa",
+   "summary": "Petugas pemadam kebakaran Indramayu mendampingi siswa mengambil rapor. Tindakan ini viral, menunjukkan kepedulian mereka di luar tugas utama.",
+   "url": "https://www.cnnindonesia.com/nasional/20261224080939-20-1442542/tugas-tambahan-damkar-indramayu-ambil-rapor-dan-jadi-wali-siswa",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2019/02/26/3b7e5a0e-92a2-4e72-a353-ab8a285adc47_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "1baff9fc702",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T02:00:12Z",
+   "title": "BP Batam Respons 3 Warga Ajukan Suntik Mati ke Pengadilan",
+   "summary": "BP Batam merespons permohonan euthanasia tiga warga kampung Aceh. Mereka mengajukan permohonan akibat masalah ekonomi dan ancaman penggusuran.",
+   "url": "https://www.cnnindonesia.com/nasional/20261224074838-12-1442541/bp-batam-respons-3-warga-ajukan-suntik-mati-ke-pengadilan",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/24/bp-batam-buka-suara-1798073802133_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "907fb0aa312",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T01:59:46Z",
+   "title": "Muncul Asap di Kabin, Pelita Air Tujuan Jakarta Kembali ke Surabaya",
+   "summary": "Pesawat Pelita Air IP213 tujuan Surabaya-Jakarta mengalami insiden asap akibat perangkat berbasis baterai. Semua penumpang selamat setelah kembali ke bandara.",
+   "url": "https://www.cnnindonesia.com/nasional/20261224085446-20-1442547/muncul-asap-di-kabin-pelita-air-tujuan-jakarta-kembali-ke-surabaya",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2022/04/13/pesawat-airbus-320-pelita-air-service-6_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "27a4a805592",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T01:45:00Z",
+   "title": "Badai Petir Hantam Depok, Warga Tewas dan Rumah Terbakar",
+   "summary": "sambaran listrik dari langit juga menghancurkan rumah, membakar pepohonan, hingga membuat warga kehilangan mata pencaharian.",
+   "url": "https://www.cnbcindonesia.com/news/20261221105525-4-795925/badai-petir-hantam-depok-warga-tewas-rumah-terbakar",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/08/25/ilustrasi-petir-pexels-1787639702752_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "34317ef2249",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T01:30:00Z",
+   "title": "Eks \"Ketua Kabinet\" Ngaku Ditawari Rp5,9 M per Bulan Demi Sahkan UU",
+   "summary": "Lembaga antikorupsi Senegal menyelidiki dugaan penyuapan terhadap Ousmane Sonko, yang menolak tawaran uang untuk mendukung UU saat jadi perdana menteri.",
+   "url": "https://www.cnbcindonesia.com/news/20261224075538-4-796973/eks-ketua-kabinet-ngaku-ditawari-rp59-m-per-bulan-demi-sahkan-uu",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/22/senegal-politicssonko-1797931672832_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "49561519059",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T01:28:35Z",
+   "title": "Libur Nataru 2026, Tol MBZ Arah Cikampek Macet Sejak Kamis Pagi",
+   "summary": "Kemacetan panjang terjadi di Tol MBZ arah Cikampek pada Kamis pagi, akibat penanganan kecelakaan. Laporan menyebutkan kendaraan tidak bergerak sejak 06.17 WIB.",
+   "url": "https://www.cnnindonesia.com/nasional/20261224082501-20-1442544/libur-nataru-2026-tol-mbz-arah-cikampek-macet-sejak-kamis-pagi",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2023/04/20/suasana-kemacetan-parah-di-jalan-layang-mbz-arah-cikampek_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "e147052861e",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T00:50:00Z",
+   "title": "Pemkot Batam Ungkap Latar Belakang 3 Warga Ajukan Suntik Mati",
+   "summary": "Walikota Batam Amsakar Achmad mengunjungi warga yang mengajukan permohonan euthanasia. Mereka menghadapi masalah ekonomi dan sengketa lahan.",
+   "url": "https://www.cnnindonesia.com/nasional/20261224071924-12-1442537/pemkot-batam-ungkap-latar-belakang-3-warga-ajukan-suntik-mati",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/24/walkot-batam-kunjungi-rumah-3-warga-1798072085373_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "f72fbbd9e87",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T00:45:00Z",
+   "title": "Raksasa Nuklir Asia Tembak Rudal ke Tetangga, 12 Warga Tewas",
+   "summary": "Serangan udara Pakistan di Afghanistan menewaskan 12 warga sipil, sementara Islamabad mengklaim menargetkan militan.",
+   "url": "https://www.cnbcindonesia.com/news/20261223161706-4-796857/raksasa-nuklir-asia-tembak-rudal-ke-tetangga-12-warga-tewas",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/23/afghanistan-pakistanstrike-1798041144125_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "23432f22f4a",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T00:20:16Z",
+   "title": "Polisi Bantah 3 Warga Batam Ajukan Suntik Mati ke Pengadilan",
+   "summary": "Polda Kepri membantah tiga warga Batam mengajukan permohonan euthanasia. Penyelidikan dilakukan setelah klarifikasi ke tiga warga tersebut.",
+   "url": "https://www.cnnindonesia.com/nasional/20261224065916-12-1442534/polisi-bantah-3-warga-batam-ajukan-suntik-mati-ke-pengadilan",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/23/tiga-warga-ajukan-suntik-mati-ke-pn-batam-1798026928119_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "f9fdacf60bf",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T00:02:38Z",
+   "title": "Rusia dan Ukraina sepakat gencatan senjata selama Natal – 'Yang kami butuhkan bukan jeda sementara, tapi berakhirnya perang'",
+   "summary": "Gencatan senjata antara Ukraina dan Rusia selama dua hari dalam rangka Natal mulai berlaku, setelah serangkaian serangan Rusia dalam 24 jam terakhir menewaskan sedikitnya 16 orang dan melukai banyak lainnya, ungkap otoritas Ukraina.",
+   "url": "https://www.bbc.com/indonesia/articles/cqm22zvkd21vo?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6d66/live/b5ab7210-ff29-11f1-871c-55ca9bec1c4d.jpg"
+   ]
+  },
+  {
+   "id": "7f24c3364fd",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T00:00:18Z",
+   "title": "Utang Pemerintah Indonesia Tembus Rp10.000 Triliun",
+   "summary": "Utang pemerintah pusat Indonesia tembus Rp10.000 triliun pada 2026, dengan rasio terhadap PDB 41,26%.",
+   "url": "https://www.cnbcindonesia.com/news/20261223164333-4-796878/utang-pemerintah-indonesia-tembus-rp10000-triliun",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/06/22/6-cara-keluar-dari-utang-berbunga-tinggi-menurut-pakar-keuangan-1782120697096_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "3c3d424aea8",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-23T23:45:00Z",
+   "title": "Resmi, Tarif Listrik 13 Golongan Pelanggan PLN per 24 Desember 2026",
+   "summary": "PT PLN memastikan tarif listrik untuk 13 golongan pelanggan nonsubsidi tetap sama pada kuartal IV-2026, tanpa kenaikan atau penurunan.",
+   "url": "https://www.cnbcindonesia.com/news/20261224063506-4-796967/resmi-tarif-listrik-13-golongan-pelanggan-pln-per-24-desember-2026",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2024/12/17/ilustrasi-pelanggan-rumah-tangga-sedang-melakukan-pengisian-token-listrik-di-rumahnya-dok-pln_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "5093b133851",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-23T23:33:28Z",
+   "title": "Tok! AS-China Sepakat Tahan Tarif, Perang Dagang Ditunda 6 Bulan",
+   "summary": "AS dan China sepakat perpanjang gencatan senjata dagang selama enam bulan, meredakan ketegangan. Trump sebut hubungan baik dengan Xi kunci kesepakatan ini.",
+   "url": "https://www.cnbcindonesia.com/news/20261224063014-4-796965/tok-as-china-sepakat-tahan-tarif-perang-dagang-ditunda-6-bulan",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/16/g20-summit-1797401840628_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "7b9c40211e0",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-23T23:16:15Z",
+   "title": "Hujan Deras Picu Longsor di Wilayah Ini, Sedikitnya 54 Tewas-60 Hilang",
+   "summary": "Bencana longsor di selatan Peru menewaskan 54 orang dan 60 masih hilang. Cuaca ekstrem akibat El Nino memicu kerugian ekonomi dan kebutuhan energi meningkat.",
+   "url": "https://www.cnbcindonesia.com/news/20261224061148-4-796964/hujan-deras-picu-longsor-di-wilayah-ini-sedikitnya-54-tewas-60-hilang",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/21/peru-mudslide-aftermath-1797824276559_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "8fdf1ee80a4",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-23T23:10:14Z",
+   "title": "Polisi Sebut Bos Showroom Steven Positif Narkoba Etomidate",
+   "summary": "Polisi mengungkapkan bos showroom Steven yang meninggal diduga bunuh diri di rumah Enji di Depok, positif mengonsumsi narkoba.",
+   "url": "https://www.cnnindonesia.com/nasional/20261223224013-12-1442506/polisi-sebut-bos-showroom-steven-positif-narkoba-etomidate",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/23/kasus-pembunuhan-steven-bos-showroom-1798029433199_169.jpeg?w=360&q=90"
+   ]
+  },
   {
    "id": "ca54a4edb43",
    "sourceName": "CNN Indonesia",
@@ -1920,230 +2144,6 @@
    "category": "Ekonomi",
    "images": [
     "https://awsimages.detik.net.id/visual/2026/12/21/global-economyai-jobs-1797854681626_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "7bff132a789",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T14:20:21Z",
-   "title": "Tapioka Mahal, Zulhas: Harga Bakal Normal 1-2 Bulan Lagi",
-   "summary": "Menteri Koordinator Bidang Pangan Zulkifli Hasan buka suara mengenai mahalnya harga tepung tapioka.",
-   "url": "https://www.cnbcindonesia.com/news/20261221205720-4-796157/tapioka-mahal-zulhas-harga-bakal-normal-1-2-bulan-lagi",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/18/ilustrasi-tepung-tapioko-cnbc-indonesiamuhammad-sabki-1797568412857_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "88be43b7a81",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T14:19:04Z",
-   "title": "Mendagri Minta Kepala Daerah Antisipasi Bencana Hidrometeorologi",
-   "summary": "Mendagri Tito Karnavian minta kepala daerah tetap di wilayahnya selama Nataru 2026-2027 untuk tanggap bencana. Kesiapsiagaan dan mitigasi jadi prioritas.",
-   "url": "https://www.cnbcindonesia.com/news/20261221211247-4-796164/mendagri-minta-kepala-daerah-antisipasi-bencana-hidrometeorologi",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/21/kemendagri-1797862700960_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "f446e3fff13",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T14:10:05Z",
-   "title": "RI Mau Bangun Cadangan BBM Nasional Sampai 30 Hari",
-   "summary": "Indonesia tengah mempersiapkan rencana pembangunan Cadangan Penyangga Energi (CPE) nasional hingga kapasitas 30 hari setara impor.",
-   "url": "https://www.cnbcindonesia.com/news/20261221204110-4-796155/ri-mau-bangun-cadangan-bbm-nasional-sampai-30-hari",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2019/07/25/f635133f-3f0f-43c6-907b-62acb2f654f0_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "5651e4867db",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T13:51:21Z",
-   "title": "Cerita Petugas Karantina Menjaga Gerbang Hayati, Ada Ujian Integritas",
-   "summary": "Petugas karantina di Pelabuhan Bakauheni berjuang hadapi penyelundupan hewan dan flora. Mereka menghadapi ujian integritas dan strategi pengawasan yang ketat.",
-   "url": "https://www.cnnindonesia.com/nasional/20261221204529-25-1441590/cerita-petugas-karantina-menjaga-gerbang-hayati-ada-ujian-integritas",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/21/bnr-barantin-1797861026073_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "96665f445a3",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T13:49:58Z",
-   "title": "Detik-detik Penangkapan Artis Jonathan Frizzy Terkait Narkoba",
-   "summary": "Polisi kembali menangkap artis Jonathan Frizzy di Jakarta Selatan terkait kasus narkoba.",
-   "url": "https://www.cnnindonesia.com/nasional/20261221203339-12-1441583/detik-detik-penangkapan-artis-jonathan-frizzy-terkait-narkoba",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2025/10/23/jonathan-frizzy-1761160527707_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "57e60c41d65",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T13:42:56Z",
-   "title": "DKPP: Pasal 'Gibran Banget' Tidak Melalui Konsultasi",
-   "summary": "DKPP RI mengungkap pelanggaran etik dalam pemilu terkait aturan ijazah capres. Sanksi dijatuhkan kepada anggota KPU dan rehabilitasi nama baik Bawaslu.",
-   "url": "https://www.cnnindonesia.com/nasional/20261221200535-32-1441577/dkpp-pasal-gibran-banget-tidak-melalui-konsultasi",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/21/dkpp-ungkap-peran-idham-kholik-sebagai-inisiator-pasal-gibran-banget-1797841309128_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "7a6846fc2e7",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T13:35:43Z",
-   "title": "H-4 Natal 2026, Pelabuhan Ciwandan Terpantau Lengang",
-   "summary": "Aktivitas penyeberangan di Pelabuhan Ciwandan pada H-4 menjelang Natal 2026 terpantau sepi.",
-   "url": "https://www.cnnindonesia.com/nasional/20261221192851-20-1441560/h-4-natal-2026-pelabuhan-ciwandan-terpantau-lengang",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/21/jelang-natal-2026-pelabuhan-ciwandan-terpantau-sepi-dari-antrean-1797850435979_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "81f49be876c",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T13:25:16Z",
-   "title": "Profil Idham dan Afif yang Dipecat DKPP RI Gara-Gara Ijazah Gibran",
-   "summary": "DKPP RI menjatuhkan sanksi pemberhentian kepada Ketua dan Anggota KPU, Idham Holik dan Mochammad Afifuddin, terkait pelanggaran etik pencalonan Gibran.",
-   "url": "https://www.cnnindonesia.com/nasional/20261221190641-20-1441554/profil-idham-dan-afif-yang-dipecat-dkpp-ri-gara-gara-ijazah-gibran",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/21/dkpp-ungkap-peran-idham-kholik-sebagai-inisiator-pasal-gibran-banget-1797841309358_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "7d2e071b0d2",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T13:02:57Z",
-   "title": "Ketua DPD Usul Indonesia Punya Lebih 3 Wapres Demi Keadilan Daerah",
-   "summary": "Ketua DPD, Sultan Baktiar Najamudin, kembali mengusulkan agar Indonesia memiliki lebih dari tiga wakil presiden untuk mengurangi biaya politik yang mahal.",
-   "url": "https://www.cnnindonesia.com/nasional/20261221144443-32-1441433/ketua-dpd-usul-indonesia-punya-lebih-3-wapres-demi-keadilan-daerah",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2024/10/02/pemilihan-ketua-dpd-ri-2024-2029_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "8476c31e28b",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T09:16:17Z",
-   "title": "Legenda tuak di Tanah Batak – Cerita perempuan, leluhur, dan tradisi yang bertahan berabad-abad",
-   "summary": "Dalam satu cerita rakyat, tuak disebut berasal dari pohon aren, jelmaan perempuan muda yang berkorban pada orang tuanya. Cerita ini begitu melekat membuat sebagian orang Batak mempertahankan tuak sebagai bagian dari ritus budaya.",
-   "url": "https://www.bbc.com/indonesia/articles/cx21yxyey6eo?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/29dd/live/b7ecf6b0-6ea7-11f1-8546-8f19e4fe30f4.jpg"
-   ]
-  },
-  {
-   "id": "6f4504f24c4",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T08:05:05Z",
-   "title": "DKPP copot Ketua KPU terkait pelanggaran etik syarat pencalonan Gibran di Pemilu 2024",
-   "summary": "Empat anggota KPU lainnya, yakni Yulianto Sudrajat, Parsadaan Harahap, August Mellaz, dan Betty Epsilon Idroos, masing-masing dijatuhi sanksi peringatan keras.",
-   "url": "https://www.bbc.com/indonesia/articles/c6y884p8z1pyo?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5989/live/ba93e4a0-fd0e-11f1-83aa-1be806eb3ef7.jpg"
-   ]
-  },
-  {
-   "id": "feb0b776fdc",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T07:49:35Z",
-   "title": "Aksi Massa Papua Kembali Digelar di Depan Kantor PBB di Jakarta",
-   "summary": "Mahasiswa Papua kembali demo di depan Kantor PBB Jakarta. Polisi menjaga situasi, perwakilan PBB di Indonesia pun sudah bersuara.",
-   "url": "https://www.cnnindonesia.com/nasional/20261221141946-20-1441417/aksi-massa-papua-kembali-digelar-di-depan-kantor-pbb-di-jakarta",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/11/13-massa-aksi-papua-di-kantor-pbb-alami-luka-luka-1796983025453_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "4108ac5aaef",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T07:47:35Z",
-   "title": "DKPP Berhentikan Ketua KPU Mochammad Afifuddin, Kasus Ijazah Gibran",
-   "summary": "DKPP juga memecat Anggota KPU Idham Holik.",
-   "url": "https://www.cnbcindonesia.com/news/20261221144408-4-796011/dkpp-berhentikan-ketua-kpu-mochammad-afifuddin-kasus-ijazah-gibran",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2024/07/04/mochammad-afifuddin-kpu_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "389541bcf06",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T07:47:29Z",
-   "title": "164 Anggota KKB Ditangkap Sepanjang 2026, 28 Markas Diambil Alih",
-   "summary": "Mabes Polri menyebut total ada 164 anggota Kelompok Kriminal Bersenjata (KKB) yang ditangkap sepanjang tahun 2026.",
-   "url": "https://www.cnnindonesia.com/nasional/20261221143002-12-1441418/164-anggota-kkb-ditangkap-sepanjang-2026-28-markas-diambil-alih",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/10/13/satgas-cartenz-tangkap-2-anggota-kkb-pelaku-pembunuhan-warga-sipil-di-yahukimo-1791886802123_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "894b7ed1263",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T07:40:43Z",
-   "title": "Video: Ribuan Warga Israel Demo Tolak Pemerintah Baru",
-   "summary": "Ribuan Warga Israel Demo Tolak Pemerintah Baru",
-   "url": "https://www.cnbcindonesia.com/news/20261221114546-8-795944/video-ribuan-warga-israel-demo-tolak-pemerintah-baru",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/21/ribuan-warga-israel-demo-tolak-pemerintah-baru-1797837968709_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "3bce5a7a519",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T07:40:14Z",
-   "title": "Peserta Seleksi Kopdes CPNS 2026 Dapat Bonus Nilai, Ini Hitungannya",
-   "summary": "Pemerintah memberikan tambahan nilai 10% bagi peserta seleksi CPNS 2026 dari Koperasi Merah Putih dan Kampung Nelayan, dengan syarat nilai TPK minimal 120.",
-   "url": "https://www.cnbcindonesia.com/news/20261221115612-4-795947/peserta-seleksi-kopdes-cpns-2026-dapat-bonus-nilai-ini-hitungannya",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/09/10/sejumlah-warga-membeli-kebutuhan-di-koperasi-desakelurahan-merah-putih-kdmp-di-kecamatan-susukan-banjarnegara-jawa-tengah-kami-1789015059514_169.jpeg?w=1200&q=90"
    ]
   }
  ]
