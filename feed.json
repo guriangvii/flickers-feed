@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T09:31:13Z",
+ "generatedAt": "2026-12-24T16:50:24Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,244 @@
   }
  ],
  "posts": [
+  {
+   "id": "58cd19bf806",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T16:30:17Z",
+   "title": "Menko Polkam, Panglima TNI-Kapolri Pastikan Natal Berjalan Lancar",
+   "summary": "Dudung Abdurachman bersama Panglima TNI dan Kapolri mengunjungi Gereja Immanuel untuk memastikan ibadah Natal berlangsung aman dan nyaman.",
+   "url": "https://www.cnnindonesia.com/nasional/20261224222313-20-1442776/menko-polkam-panglima-tni-kapolri-pastikan-natal-berjalan-lancar",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/24/pramono-harap-natal-berjalan-aman-dan-nyaman-1798104916016_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "d8ef7292b94",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T16:00:37Z",
+   "title": "KPK Fasilitasi 9 Tahanan Rayakan Natal di Rutan",
+   "summary": "KPK memfasilitasi sembilan dari 57 tahanan untuk merayakan ibadah Natal 2026 di Rumah Tahanan Negara (Rutan) Gedung Merah Putih KPK, Jakarta pada Jumat (25/12).",
+   "url": "https://www.cnnindonesia.com/nasional/20261224182955-12-1442745/kpk-fasilitasi-9-tahanan-rayakan-natal-di-rutan",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/23/serasa-di-eropa-salju-turun-di-bundaran-hi-bikin-perayaan-natal-makin-meriah-1797999100785_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "3997f9a27dd",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T15:20:15Z",
+   "title": "Polisi Bongkar Kebun Ganja di Perumahan Bandung Barat, 29 Pohon Disita",
+   "summary": "Polisi menyita 29 pohon ganja setinggi lebih dari 2 meter dari sebuah rumah di kawasan Kota Baru Parahyangan, Bandung Barat.",
+   "url": "https://www.cnnindonesia.com/nasional/20261224215213-12-1442773/polisi-bongkar-kebun-ganja-di-perumahan-bandung-barat-29-pohon-disita",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2025/12/19/ungkap-hasil-kebun-ganja-di-jombang-1766110705481_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "6f112471979",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T15:10:00Z",
+   "title": "Prabowo Kumpulkan Menteri di Hambalang, Bahas Ekonomi dan Agenda 2027",
+   "summary": "Presiden Prabowo menggelar rapat bersama sejumlah menteri di Hambalang untuk membahas kondisi ekonomi nasional dan rencana kerja pemerintah di 2027.",
+   "url": "https://www.cnnindonesia.com/nasional/20261224214700-32-1442772/prabowo-kumpulkan-menteri-di-hambalang-bahas-ekonomi-dan-agenda-2027",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/10/13/presiden-ri-prabowo-subianto-1791843716660_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "2d2aeb814c3",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T15:10:00Z",
+   "title": "Penampakan Natal di Negara Muslim, Pakistan sampai Arab",
+   "summary": "Suasana Natal 2026 semarak di Palestina, Dubai, Kazakhstan hingga Pakistan.",
+   "url": "https://www.cnbcindonesia.com/news/20261224185352-7-797069/penampakan-natal-di-negara-muslim-pakistan-sampai-arab",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/21/pemandangan-umum-pohon-natal-yang-dihias-serta-hotel-burj-al-arab-selama-perayaan-musim-natal-di-madinat-jumeirah-dubai-uni-em-1797862022258_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "c2bf0a038a7",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T15:00:06Z",
+   "title": "Api di Pesawat Pelita Air Diduga Berasal dari Baterai Lithium",
+   "summary": "Pelita Air menduga asap dan indikasi api di kabin pesawat rute Surabaya-Jakarta berasal dari perangkat elektronik berbaterai lithium.",
+   "url": "https://www.cnnindonesia.com/nasional/20261224164342-20-1442705/api-di-pesawat-pelita-air-diduga-berasal-dari-baterai-lithium",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/10/29/pelita-air-gandeng-dua-perusahaan-global-untuk-perawatan-mesin-16-pesawat-airbus-a320-1793281107104_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "3744e47470f",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T15:00:00Z",
+   "title": "35 Negara Siaga Darurat, Minta Warga Timbun Makanan, Obat dan Uang Tunai",
+   "summary": "Puluhan negara menyerukan kesiapsiagaan menghadapi keadaan darurat, dari ancaman perang hingga serangan siber. Warga diminta siapkan kebutuhan pokok.",
+   "url": "https://www.cnbcindonesia.com/news/20261224155240-4-797047/35-negara-siaga-darurat-minta-warga-timbun-makanan-obat-uang-tunai",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2024/07/03/seorang-wanita-membeli-barang-di-supermarket-menjelang-datangnya-badai-beryl-di-cancun-meksiko-2-juli-2024_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "3bc1035f5ac",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T14:50:00Z",
+   "title": "Petaka Bisa Ancam Vietnam, Ada Krisis Mau Datang",
+   "summary": "Vietnam mengumumkan potensi kekurangan listrik 4,7 GW pada Agustus 2027. Permintaan listrik diperkirakan meningkat, sementara debit air PLTA menurun.",
+   "url": "https://www.cnbcindonesia.com/news/20261224194104-4-797082/petaka-bisa-ancam-vietnam-ada-krisis-mau-datang",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/24/vietnam-us-history-anniversary-1798116677370_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "2e59c39a729",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T14:40:02Z",
+   "title": "Rest Area Tol Cipularang Arah Bandung Padat, Buka Tutup Diterapkan",
+   "summary": "Kepadatan parkir di Rest Area KM 88A Tol Cipularang arah Bandung membuat petugas menerapkan sistem buka-tutup akses.",
+   "url": "https://www.cnnindonesia.com/nasional/20261224211154-20-1442769/rest-area-tol-cipularang-arah-bandung-padat-buka-tutup-diterapkan",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/24/kepadatan-arus-mudik-nataru-di-tol-jakarta-cikampek-1798098046362_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "7f99af1b974",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T14:40:00Z",
+   "title": "Eks Wali Kota Dipecat, Dituduh Korupsi hingga Baca Buku Terlarang",
+   "summary": "Pemerintah China memecat mantan (eks) wali kota Chongqing, Hu Henghua, dari keanggotaan Partai Komunis sekaligus mencopot seluruh jabatan pemerintahannya.",
+   "url": "https://www.cnbcindonesia.com/news/20261224195538-4-797090/eks-wali-kota-dipecat-dituduh-korupsi-hingga-baca-buku-terlarang",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/08/18/china-zhu-rongjireax-1787016320848_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "adcd837dddd",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T14:30:00Z",
+   "title": "China Pertimbangkan Larangan Total Ekspor Logam Tanah Jarang",
+   "summary": "China mempertimbangkan larangan total ekspor logam tanah jarang sebagai respons terhadap kebijakan AS.",
+   "url": "https://www.cnbcindonesia.com/news/20261224200255-4-797092/china-pertimbangkan-larangan-total-ekspor-logam-tanah-jarang",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/07/22/ebuah-monumen-berbentuk-struktur-molekul-bergaya-berdiri-di-depan-gedung-kantor-china-northern-rare-earth-group-di-baotou-pusa-1784710269297_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "3f15465af89",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T14:25:00Z",
+   "title": "Prabowo Ucapkan Selamat Natal 2026, Beri Pesan Ini",
+   "summary": "Presiden Prabowo Subianto mengucapkan Selamat Natal 2026, mengajak masyarakat mempererat toleransi dan persatuan bangsa di tengah keberagaman.",
+   "url": "https://www.cnbcindonesia.com/news/20261224211610-4-797118/prabowo-ucapkan-selamat-natal-2026-beri-pesan-ini",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/24/presiden-prabowo-subianto-saat-mengucapkan-selamat-natal-tahun-2026-kepada-seluruh-umat-kristiani-di-indonesia-1798119379559_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "f1968348e79",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T14:20:32Z",
+   "title": "Jelang Nataru, Polisi Temukan Amunisi Aktif di Bandara Tanjungpinang",
+   "summary": "Polisi menemukan satu butir amunisi aktif kaliber 5,6 milimeter dalam pemeriksaan barang bawaan penumpang di Bandara RHF Tanjungpinang.",
+   "url": "https://www.cnnindonesia.com/nasional/20261224205732-12-1442767/jelang-nataru-polisi-temukan-amunisi-aktif-di-bandara-tanjungpinang",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/07/thumbnail-video-1796650591715_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "edda243eec7",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T14:20:00Z",
+   "title": "Ledakan Dahsyat Guncang Pabrik Kimia, 1.000 Warga Dievakuasi",
+   "summary": "Ledakan besar mengguncang pabrik kimia di Shanxi, China, menyebabkan lima orang hilang dan lebih dari 1.000 warga dievakuasi. Penyebab masih diselidiki.",
+   "url": "https://www.cnbcindonesia.com/news/20261224201614-4-797106/ledakan-dahsyat-guncang-pabrik-kimia-1000-warga-dievakuasi",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/11/10/ledakan-pabrik-besi-dan-baja-1794275877260_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "ba063d117c6",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T14:10:23Z",
+   "title": "Mudik Nataru, Kapolri Tinjau Ketapang-Kabasarnas di Gilimanuk",
+   "summary": "Kapolri Suyudi Ario Seto meninjau Pelabuhan Ketapang saat inspeksi pelayanan masa libur Nataru. Sementara itu Kabasarnas di Pelabuhan Gilimanuk.",
+   "url": "https://www.cnnindonesia.com/nasional/20261224205047-20-1442765/mudik-nataru-kapolri-tinjau-ketapang-kabasarnas-di-gilimanuk",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/14/rakor-lintas-sektoral-kesiapan-pelayanan-nataru-1797251502365_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "e356cc7bbbf",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T14:00:40Z",
+   "title": "Prabowo Pecat Kepala BGN Dadan Hindayana Gegara Korupsi Program MBG",
+   "summary": "Prabowo juga memecat dua wakil kepala BGN, yaitu Sony Sonjaya dan Lodewyk Pusung.",
+   "url": "https://www.cnbcindonesia.com/news/20261224152838-4-797043/prabowo-pecat-kepala-bgn-dadan-hindayana-gegara-korupsi-program-mbg",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/06/05/mantan-kepala-badan-gizi-nasional-dadan-hindayana-duduk-di-dalam-mobil-tahanan-setelah-ditangkap-oleh-kejaksaan-agung-atas-tud-1780629269134_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "c6e987527c5",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T12:19:16Z",
+   "title": "Gua yang diyakini sebagai tempat kelahiran Yesus dipugar setelah 600 tahun",
+   "summary": "Pekerjaan restorasi di salah satu situs tersuci dalam agama Kristen diperkirakan selesai pada pertengahan 2027.",
+   "url": "https://www.bbc.com/indonesia/articles/cr5yyx01xepjo?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/10c4/live/afd181a0-fd75-11f1-bba7-8df62552dfa9.jpg"
+   ]
+  },
   {
    "id": "48a6e1c1595",
    "sourceName": "CNBC Indonesia",
@@ -1900,244 +2138,6 @@
    "category": "Nasional",
    "images": [
     "https://akcdn.detik.net.id/visual/2025/09/26/panglima-tni-resmikan-sppg-tni-perkuat-program-makan-bergizigratis-bagi-anak-bangsa-1758884874255_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "71cb753e144",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T09:34:26Z",
-   "title": "'Mau seperti apa kondisinya, saya ikhlaskan' – Duka Desa Situsaeur setelah puluhan warganya jadi korban kecelakaan KM Virgo",
-   "summary": "Dari ratusan korban KM Virgo Transport 8 yang tenggelam di Laut Jawa, sembilan orang berasal dari sebuah desa di Kabupaten Garut, bernama Desa Situsaeur.",
-   "url": "https://www.bbc.com/indonesia/articles/c6vggelnjn00o?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/65f9/live/0e94d3b0-fd33-11f1-bbf3-2f61110603a9.jpg"
-   ]
-  },
-  {
-   "id": "9673bc7ad54",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T07:06:26Z",
-   "title": "MK batasi kemudahan Proyek Strategis Nasional, tegaskan hak warga dan perlindungan lingkungan",
-   "summary": "MK antara lain menegaskan bahwa penetapan suatu proyek sebagai PSN tidak menghilangkan kewajiban pemerintah untuk melindungi lahan pertanian pangan berkelanjutan, menjaga ketahanan dan kedaulatan pangan, serta memperhatikan hak-hak…",
-   "url": "https://www.bbc.com/indonesia/articles/crvggdn58jlvo?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4379/live/a7819bb0-fdd0-11f1-83aa-1be806eb3ef7.jpg"
-   ]
-  },
-  {
-   "id": "123c1d246f2",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T05:23:31Z",
-   "title": "Serangan Israel di Gaza tewaskan tujuh orang, setelah Eisenkot bertemu dengan Board of Peace untuk bahas penghentian perang",
-   "summary": "Militer Israel mengatakan mereka menargetkan pejuang Hamas dalam serangan tersebut, salah satunya menewaskan seorang anak yang berlindung di gedung kantor PBB yang tertutup.",
-   "url": "https://www.bbc.com/indonesia/articles/c68770gqj49wo?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg"
-   ]
-  },
-  {
-   "id": "1a3f24abd52",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T04:20:45Z",
-   "title": "Video: RI-Hong Kong Resmi Terapkan Transaksi Mata Uang Lokal",
-   "summary": "BI dan Hong Kong Monetary Authority resmi menerapkan kerangka kerja transaksi mata uang lokal atau LCT.",
-   "url": "https://www.cnbcindonesia.com/news/20261222084804-8-796205/video-ri-hong-kong-resmi-terapkan-transaksi-mata-uang-lokal",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/22/ri-hong-kong-resmi-terapkan-transaksi-mata-uang-lokal-1797911316477_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "abc11a98134",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T04:20:03Z",
-   "title": "14 Entitas Pertamina Bakal Dirampingkan Lagi Akhir Bulan Ini",
-   "summary": "Danantara Indonesia mendorong perampingan lanjukan entitas Pertamina",
-   "url": "https://www.cnbcindonesia.com/news/20261222105527-4-796264/14-entitas-pertamina-bakal-dirampingkan-lagi-akhir-bulan-ini",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/06/24/gedung-pt-pertamina-persero-1782303026647_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "cdeee15b7f8",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T04:11:25Z",
-   "title": "TikTok Mau Pungut Pajak Afiliator 0,5%, DJP Beri Klarifikasi",
-   "summary": "DJP klarifikasi bahwa komisi afiliasi di TikTok tidak dikenakan PPh Pasal 22. Namun, tetap dikenakan pajak sesuai ketentuan perpajakan yang berlaku.",
-   "url": "https://www.cnbcindonesia.com/news/20261222091727-4-796219/tiktok-mau-pungut-pajak-afiliator-05-djp-beri-klarifikasi",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/11/02/ilustrasi-pajak-dok-pixabay-1793604459237_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "26d04836b87",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T04:10:55Z",
-   "title": "Video: RI Targetkan Cadangan Penyangga Energi 30 Hari pada 2035",
-   "summary": "Pemerintah tengah menyiapkan pembangunan cadangan penyangga energi nasional dengan target kapasitas 30 hari setara impor pada 2035",
-   "url": "https://www.cnbcindonesia.com/news/20261222084638-8-796204/video-ri-targetkan-cadangan-penyangga-energi-30-hari-pada-2035",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/22/ri-targetkan-cadangan-penyangga-energi-30-hari-pada-2035-1797911245190_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "0ce1457ef76",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T04:09:03Z",
-   "title": "Pramono Resmikan JPO Ciracas Jaktim, Punya Lift dan Ramah Disabilitas",
-   "summary": "JPO Ciracas bertujuan meningkatkan keselamatan dan mobilitas pejalan kaki melalui fasilitas publik yang ramah bagi warga, termasuk penyandang disabilitas.",
-   "url": "https://www.cnnindonesia.com/nasional/20261222104228-25-1441720/pramono-resmikan-jpo-ciracas-jaktim-punya-lift-dan-ramah-disabilitas",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/22/pemprov-dki-1797911910633_169.png?w=360&q=90"
-   ]
-  },
-  {
-   "id": "dafa83299ae",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T04:05:31Z",
-   "title": "Mendagri Hadiri Rakor Papua, Pastikan Tenaga Kerja OAP Diprioritaskan",
-   "summary": "Pemerintah percepat pembangunan Papua dengan fokus pada penyerapan tenaga kerja Orang Asli Papua. Upaya ini bertujuan meningkatkan kesejahteraan masyarakat",
-   "url": "https://www.cnbcindonesia.com/news/20261222105540-4-796263/mendagri-hadiri-rakor-papua-pastikan-tenaga-kerja-oap-diprioritaskan",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/22/dok-kementerian-dalam-negeri-1797912205515_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "885ad098363",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T04:00:37Z",
-   "title": "Yaqut Sebut Nama Tuhan Sebelum Sidang Vonis Kasus Korupsi Kuota Haji",
-   "summary": "Para pendukung Yaqut melantunkan salawat saat terdakwa korupsi kuota haji itu masuk ke ruang sidang untuk mendengarkan putusan hakim.",
-   "url": "https://www.cnnindonesia.com/nasional/20261222104944-12-1441723/yaqut-sebut-nama-tuhan-sebelum-sidang-vonis-kasus-korupsi-kuota-haji",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/01/yaqut-cholil-qoumas-dituntut-75-tahun-penjara-1796088661168_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "105e023ecbc",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T04:00:12Z",
-   "title": "Video: Prabowo Bahas Arah Kebijakan Ekonomi 2027",
-   "summary": "Presiden Prabowo Subianto menggelar rapat bersama tim ekonomi dan otoritas sektor keuangan di Hambalang, Bogor, pada hari kemarin.",
-   "url": "https://www.cnbcindonesia.com/news/20261222084459-8-796203/video-prabowo-bahas-arah-kebijakan-ekonomi-2027",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/22/prabowo-bahas-arah-kebijakan-ekonomi-2027-1797911188428_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "98d8ea07636",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T04:00:00Z",
-   "title": "Tol Baru Ini Resmi Dibuka Gratis, ke Kota Yogyakarta Bebas Macet",
-   "summary": "Dua jalur fungsional tol ini resmi dibuka gratis. Perjalanan menuju Kota Yogyakarta bebas macet.",
-   "url": "https://www.cnbcindonesia.com/news/20261222104625-4-796259/tol-baru-ini-resmi-dibuka-gratis-ke-kota-yogyakarta-bebas-macet",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/22/jalur-fungsional-jalan-tol-jogja-solo-1797910927257_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "11c9982f7c8",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T03:58:58Z",
-   "title": "Eks Menag Yaqut Cholil Qoumas divonis hari ini – Apa yang diketahui sejauh ini?",
-   "summary": "Menag Yaqut Cholil Qoumas divonis hari ini, menambah daftar panjang kasus korupsi yang pernah terjadi di Kementerian Agama. Mengapa lembaga agama tidak benar-benar kebal korupsi?",
-   "url": "https://www.bbc.com/indonesia/articles/crjee30xxxwvo?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f769/live/f464e9e0-fdb8-11f1-8746-d5eb850fe69a.jpg"
-   ]
-  },
-  {
-   "id": "7de1d87929d",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T03:54:35Z",
-   "title": "Ada PT DSI, Mendag Pastikan Hak Ekspor Batu Bara Cs 2026 Tak Lenyap!",
-   "summary": "Menteri Perdagangan Budi Santoso menegaskan hak ekspor batu bara, CPO dan Ferroalloy yang belum terpakai di 2026 tak hilang",
-   "url": "https://www.cnbcindonesia.com/news/20261222104425-4-796258/ada-pt-dsi-mendag-pastikan-hak-ekspor-batu-bara-cs-2026-tak-lenyap",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/22/menteri-perdagangan-ri-budi-santoso-1797908146510_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "bd3d94d0ea9",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T03:52:28Z",
-   "title": "Pendaki Asal Jakarta Tergelincir di Gunung Raung",
-   "summary": "Seorang pendaki tergelincir dan terjebak di Gunung Raung akibat kelelahan. Tim SAR segera dikerahkan untuk evakuasi.",
-   "url": "https://www.cnnindonesia.com/nasional/20261222104054-20-1441718/pendaki-asal-jakarta-tergelincir-di-gunung-raung",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2021/01/29/aktivitas-gunung-raung-3_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "39484c5190f",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T03:37:56Z",
-   "title": "Sidang Kasus Pembunuhan Silva Dibuka Tertutup",
-   "summary": "Sidang kasus pembunuhan Silva Nur Intania Putri di PN Surabaya dibuka secara tertutup.",
-   "url": "https://www.cnnindonesia.com/nasional/20261222103234-12-1441713/sidang-kasus-pembunuhan-silva-dibuka-tertutup",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/22/4-terdakwa-pembunuhan-silva-digelandang-sidang-digelar-tertutup-1797910304882_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "8b1cf5e57f9",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T03:30:16Z",
-   "title": "Idham Holik Buka Suara Usai Dipecat dari KPU Buntut Pasal Gibran",
-   "summary": "Eks komisioner KPU Idham Holik membantah perintah untuk memasukkan norma pencalonan Gibran sebagai cawapres. Ia menilai putusan DKPP tidak adil.",
-   "url": "https://www.cnnindonesia.com/nasional/20261222100402-32-1441704/idham-bantah-perintahkan-susupkan-pasal-gibran-banget-di-pkpu",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2023/03/08/komisioner-kpu-ri-idham-holik-1_169.jpeg?w=360&q=90"
    ]
   }
  ]
