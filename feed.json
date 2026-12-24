@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T02:48:18Z",
+ "generatedAt": "2026-12-24T09:31:13Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,294 @@
   }
  ],
  "posts": [
+  {
+   "id": "48a6e1c1595",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T09:10:00Z",
+   "title": "Pria Lempar Dua Bayi Kembar dari Lantai 3 Apartemen, Pelaku Dikeroyok",
+   "summary": "Dua bayi kembar berusia tiga bulan kritis setelah diduga dilempar dari apartemen di Paris. Pelaku, mantan pasangan ibu, dihajar warga.",
+   "url": "https://www.cnbcindonesia.com/news/20261224095758-4-796986/pria-lempar-dua-bayi-kembar-dari-lantai-3-apartemen-pelaku-dikeroyok",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/24/france-crime-assault-1798081228707_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "da3e95b6e75",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T09:05:00Z",
+   "title": "Video: AI Tak Terbendung, Dunia Berlomba Menjaga Kendali",
+   "summary": "AI Tak Terbendung, Dunia Berlomba Menjaga Kendali",
+   "url": "https://www.cnbcindonesia.com/news/20261223110547-8-796683/video-ai-tak-terbendung-dunia-berlomba-menjaga-kendali",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/23/ai-tak-terbendung-dunia-berlomba-menjaga-kendali-1798010309642_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "5752243b9db",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T08:56:01Z",
+   "title": "Manjakan Pemudik, Pertamina Lubricants Hadirkan Selasar Fastron",
+   "summary": "Pemudik di jalur Trans Jawa dapat memanfaatkan Selasar Fastron untuk istirahat, pemeriksaan oli gratis, dan konsultasi mekanik selama libur Nataru.",
+   "url": "https://www.cnbcindonesia.com/news/20261224155117-4-797046/manjakan-pemudik-pertamina-lubricants-hadirkan-selasar-fastron",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/24/pertamina-lubricants-1798102781257_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "85ecebdf6d2",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T08:50:01Z",
+   "title": "FOTO: Puncak Arus Mudik Nataru di Tol Jakarta Cikampek",
+   "summary": "Korlantas memberlakukan rekayasa lalin contraflow satu lajur dari KM 47 hingga KM 65 Tol Jakarta-Cikampek untuk mengurai kepadatan kendaraan pada H-1 Natal 2026",
+   "url": "https://www.cnnindonesia.com/nasional/20261224145220-22-1442665/foto-puncak-arus-mudik-nataru-di-tol-jakarta-cikampek",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/24/korlantas-berlakukan-contraflow-di-tol-jakarta-cikampek-1798098046792_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "e7785fb80e3",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T08:36:48Z",
+   "title": "Kapolda Metro Ungkap 59 Personel Dipecat Sepanjang 2026",
+   "summary": "Kapolda Metro Jaya Komjen Dadang Hartanto menyebu 59 orang anggota disanksi Pemberhentian Tidak Dengan Hormat (PTDH) sepanjang 2026.",
+   "url": "https://www.cnnindonesia.com/nasional/20261224152605-12-1442686/kapolda-metro-ungkap-59-personel-dipecat-sepanjang-2026",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/11/18/kapolda-metro-minta-jajarannya-cepat-respons-aduan-dan-laporan-warga-1794991018645_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "fc9c0887393",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T08:30:11Z",
+   "title": "Polisi Pastikan Papua Barat Daya Kondusif Jelang Natal",
+   "summary": "Polda Papua Barat Daya memastikan kondisi di Distrik Sorong Timur kondusif pasca kerusuhan. Kapolda menjelaskan penyebab dan langkah mitigasi yang diambil.",
+   "url": "https://www.cnnindonesia.com/nasional/20261224134011-12-1442638/polisi-pastikan-papua-barat-daya-kondusif-jelang-natal",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/04/kapolda-papua-barat-daya-brigjen-hengki-haryadi-1796378537947_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "2e5290ba9c8",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T08:20:39Z",
+   "title": "Polda Metro Tangani 15.424 Penipuan dan 10.307 Pencurian Selama 2026",
+   "summary": "Kapolda Metro Jaya, Komjen Dadang Hartanto, menyebut total 104.911 perkara pidana ditangani institusinya selama 2026, naik sekitar 30 persen dari 2025.",
+   "url": "https://www.cnnindonesia.com/nasional/20261224114403-12-1442601/polda-metro-tangani-15424-penipuan-10307-pencurian-selama-2026",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2018/05/02/baae8619-e0b2-41ef-a156-d189acdfe06f_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "ff85aea110a",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T08:20:10Z",
+   "title": "PLN dan Badan Bank Tanah Teken MoU untuk Proyek Ketenagalistrikan",
+   "summary": "PT PLN dan Badan Bank Tanah tandatangani MoU untuk identifikasi pemanfaatan tanah. Kerja sama ini mendukung pengembangan infrastruktur ketenagalistrikan.",
+   "url": "https://www.cnbcindonesia.com/news/20261224151538-4-797041/pln-badan-bank-tanah-teken-mou-untuk-proyek-ketenagalistrikan",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/24/pln-1798100371015_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "45f3cd39636",
+   "sourceName": "Tempo",
+   "username": "tempodotco",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T08:15:57Z",
+   "title": "Inovasi Layanan COD Emas ANTAM Raih Lima Penghargaan Internasional",
+   "summary": "Layanan COD Emas ANTAM meraih lima penghargaan internasional dari MarkPlus berkat inovasi transaksi emas lewat pembayaran di tempat.",
+   "url": "https://nasional.tempo.co/read/2126300/inovasi-layanan-cod-emas-antam-raih-lima-penghargaan-internasional",
+   "category": "Nasional",
+   "images": []
+  },
+  {
+   "id": "cf743456da0",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T08:12:37Z",
+   "title": "Respons Keluarga Silva, Pengacara Akui CAN dkk Tak Minta Maaf Langsung",
+   "summary": "Setelah dibantah kerabat korban Silva siswi Malang, pengacara dari PHH Peradi Surabaya mengaku terdakwa CAN dkk belum minta maaf langsung ke pihak keluarga.",
+   "url": "https://www.cnnindonesia.com/nasional/20261224134702-12-1442641/respons-keluarga-silva-pengacara-akui-can-dkk-tak-minta-maaf-langsung",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/23/sidang-lanjutan-kasus-perundungan-dan-pembunuhan-silva-1798014429001_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "782438ad85e",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T08:10:00Z",
+   "title": "Peringatan Darurat Cuaca Panas Mendidih, Warga Diminta Bersiap",
+   "summary": "Kota Rio de Janeiro menetapkan status cuaca panas tertinggi dengan suhu di atas 44°C. Simak selengkapnya!",
+   "url": "https://www.cnbcindonesia.com/news/20261224111144-4-797003/peringatan-darurat-cuaca-panas-mendidih-warga-diminta-bersiap",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2025/02/20/tukang-cukur-renato-rodrigues-41-membawa-galon-kosong-untuk-mengambil-air-setelah-kehabisan-air-di-rumah-di-tengah-gelombang-p-1740013407785_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "404b11dd3e2",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T08:05:45Z",
+   "title": "Video: Pramono Anung dan 3 Capaian Jakarta 2026 Sambut Transformasi 2027",
+   "summary": "Pramono Anung dan 3 Capaian Jakarta 2026: Keberagaman, Transportasi dan Penyelesaian Persoalan Masa Lalu",
+   "url": "https://www.cnbcindonesia.com/news/20261222151804-8-796391/video-pramono-anung-3-capaian-jakarta-2026-sambut-transformasi-2027",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/22/pramono-anung-3-capaian-jakarta-2026-keberagaman-transportasi-penyelesaian-persoalan-masa-lalu-1797931978258_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "67fc0232df2",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T08:03:04Z",
+   "title": "Video: Sambut Konser BTS, Jakarta Siapkan 19 Lokasi Parkir",
+   "summary": "Konser World Tour 'Arirang' BTS dijadwalkan berlangsung di Stadion Utama Gelora Bung Karno, Jakarta, pada 26, 27, dan 29 Desember 2026.",
+   "url": "https://www.cnbcindonesia.com/news/20261224143151-8-797036/video-sambut-konser-bts-jakarta-siapkan-19-lokasi-parkir",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/24/sambut-konser-bts-jakarta-siapkan-19-lokasi-parkir-1798098860016_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "5e020700ed8",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T07:55:02Z",
+   "title": "Video: Agar Giat Menanam Cabai - Bawang Cs, Petani Butuh Akses Modal",
+   "summary": "Bikin Petani Makin Giat Menanam Cabai Cs, Petani Butuh Akses Modal Perbankan dan Lepas Dari Cengkraman Tengkulak",
+   "url": "https://www.cnbcindonesia.com/news/20261214111139-8-793905/video-agar-giat-menanam-cabai--bawang-cs-petani-butuh-akses-modal",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/14/bikin-petani-makin-giat-menanam-cabai-cs-petani-butuh-akses-modal-perbankan-lepas-dari-cengkraman-tengkulak-1797221883800_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "1b938aabdb2",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T07:31:37Z",
+   "title": "Kasus Narkoba di Polda Metro Naik, Obat Berbahaya-Etomidate Melesat",
+   "summary": "Polda Metro Jaya mencatat kenaikan kasus narkotika di sepanjang 2026 meningkat hingga 8.028 perkara.",
+   "url": "https://www.cnnindonesia.com/nasional/20261224142558-12-1442652/kasus-narkoba-di-polda-metro-naik-obat-berbahaya-etomidate-melesat",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2018/05/02/baae8619-e0b2-41ef-a156-d189acdfe06f_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "fdfbb08eb72",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T07:20:39Z",
+   "title": "KPK Ungkap LHKPN 27 Pejabat Negara Terindikasi Korupsi",
+   "summary": "KPK menemukan indikasi korupsi dari 27 LHKPN, termasuk lonjakan harta tak wajar Rp37 miliar. Penyelidikan sedang berlangsung untuk klarifikasi lebih lanjut.",
+   "url": "https://www.cnnindonesia.com/nasional/20261224132016-12-1442634/kpk-ungkap-lhkpn-27-pejabat-negara-terindikasi-korupsi",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2025/11/20/penyerahan-800-miliar-aset-rampasan-1763626710019_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "4977af540b6",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T07:06:00Z",
+   "title": "Gubernur Kaltim Rudy Mas'ud Minta Diperiksa Kejagung 6 Januari",
+   "summary": "Gubernur Kaltim Rudy Mas'ud meminta penjadwalan ulang pemeriksaan terkait dugaan korupsi alat kesehatan, mengacu pada edaran Kemendagri selama Nataru.",
+   "url": "https://www.cnnindonesia.com/nasional/20261224140146-12-1442645/gubernur-kaltim-rudy-masud-minta-diperiksa-kejagung-6-januari",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/04/23/thumbnail-video-1776930017019_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "5a66a593935",
+   "sourceName": "Tempo",
+   "username": "tempodotco",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T05:06:38Z",
+   "title": "Dari Pulau Obi ke Bangku Kuliah: Meniti Asa di Tanah Rantau",
+   "summary": "Sebanyak 120 mahasiswa asal Pulau Obi menerima Beasiswa Harita Gemilang pada 2026. Jumlah tersebut dua kali lipat dari jumlah penerima saat program ini dimulai pada 2024.",
+   "url": "https://nasional.tempo.co/read/2126289/dari-pulau-obi-ke-bangku-kuliah-meniti-asa-di-tanah-rantau",
+   "category": "Nasional",
+   "images": []
+  },
+  {
+   "id": "e65b58c8ebc",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T04:47:16Z",
+   "title": "Suku yang tak pernah kontak dunia luar tiba-tiba muncul di hutan Amazon, apa yang sesungguhnya telah terjadi?",
+   "summary": "Kemunculan suku terisolir di Brasil telah memicu pertanyaan tentang kebijakan negara.",
+   "url": "https://www.bbc.com/indonesia/articles/ckgeey45nwxxo?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0939/live/9b31b1d0-ff5e-11f1-8de5-2ba8ee922aa0.jpg"
+   ]
+  },
+  {
+   "id": "d600878deef",
+   "sourceName": "Tempo",
+   "username": "tempodotco",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T04:16:24Z",
+   "title": "Jangan Tunggu Bocor: Lindungi Bangunan dengan Waterproofing yang Tepat",
+   "summary": "Kenali tanda-tanda kebocoran di dinding dan dak beton serta pilih solusi waterproofing Consol sesuai kondisi dan kebutuhan bangunan.",
+   "url": "https://nasional.tempo.co/read/2126286/jangan-tunggu-bocor-lindungi-bangunan-dengan-waterproofing-yang-tepat",
+   "category": "Nasional",
+   "images": []
+  },
+  {
+   "id": "73626647aa6",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-24T02:58:52Z",
+   "title": "Mengapa ayam goreng, kue stroberi, dan kencan menjadi tradisi Natal di Jepang?",
+   "summary": "Jepang punya cara tersendiri merayakan Natal, dengan gemerlap lampu, kue, dan tak jarang kencan romantis.",
+   "url": "https://www.bbc.com/indonesia/articles/cqx228mr7md4o?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b3f4/live/e3ca0550-ff45-11f1-ac07-ff50ed1b5171.jpg"
+   ]
+  },
   {
    "id": "f24a8223971",
    "sourceName": "CNBC Indonesia",
@@ -1850,300 +2138,6 @@
    "category": "Nasional",
    "images": [
     "https://akcdn.detik.net.id/visual/2023/03/08/komisioner-kpu-ri-idham-holik-1_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "8e126672ef4",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T03:29:08Z",
-   "title": "4 Tersangka Kasus Silva Malang Dihadirkan Langsung ke Sidang Perdana",
-   "summary": "Persidangan perdana empat tersangka pembunuhan Silva di PN Surabaya dimulai. Pengawalan ketat dilakukan, keluarga korban hadir menunggu di ruang sidang.",
-   "url": "https://www.cnnindonesia.com/nasional/20261222101010-12-1441703/4-tersangka-kasus-silva-malang-dihadirkan-langsung-ke-sidang-perdana",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/18/sidang-perdana-4-terdakwa-pembunuh-silva-digelar-22-desember-2026-di-surabaya-1797582453235_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "203052a7dd1",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T03:21:39Z",
-   "title": "Tito Apresiasi Kemenag Pulihkan Rumah Ibadah Pascabencana Sumatra",
-   "summary": "Sejak terjadi bencana, Kemenag disebut telah memulihkan rumah ibadah dan sekolah keagamaan menggunakan anggaran reguler, sebelum anggaran tambahan turun.",
-   "url": "https://www.cnnindonesia.com/nasional/20261222101506-25-1441705/tito-apresiasi-kemenag-pulihkan-rumah-ibadah-pascabencana-sumatra",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/22/kemendagri-1797906371415_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "04e7caf30e4",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T03:11:32Z",
-   "title": "Aturan Libur Nataru di Bandung, Larangan Petasan hingga Parkir Liar",
-   "summary": "Pemerintah Kota Bandung siapkan pengamanan libur Natal dan Tahun Baru. Larangan petasan dan penanganan parkir liar jadi fokus utama untuk kenyamanan masyarakat.",
-   "url": "https://www.cnnindonesia.com/nasional/20261222095302-20-1441696/aturan-libur-nataru-di-bandung-larangan-petasan-hingga-parkir-liar",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2018/01/01/f028e451-a40c-4314-8978-6d6ef11738d8_169.jpg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "00460fe6dbc",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T01:03:09Z",
-   "title": "Amran Sulaiman di antara Jhonlin, Prabowo, dan konflik berkepanjangan di Tanah Papua",
-   "summary": "Terpilihnya Amran Sulaiman dalam mendampingi kepemimpinan Presiden Prabowo Subianto memunculkan pertanyaan sejauh mana kebijakan-kebijakan dari Jakarta akan menyelesaikan berbagai persoalan di Papua.",
-   "url": "https://www.bbc.com/indonesia/articles/c3ly7ynd4qdko?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d096/live/d722af70-fbab-11f1-b462-6bbda1ac84cb.jpg"
-   ]
-  },
-  {
-   "id": "d64db6d6f57",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T23:40:20Z",
-   "title": "Sidang Vonis Kasus Korupsi Kuota Haji Tambahan Yaqut Digelar Hari Ini",
-   "summary": "Pengadilan Tipikor Jakarta Pusat akan membacakan vonis terhadap empat terdakwa kasus korupsi kuota haji 2023-2024, termasuk eks Menteri Agama Yaqut Cholil.",
-   "url": "https://www.cnnindonesia.com/nasional/20261222062939-12-1441643/sidang-vonis-kasus-korupsi-kuota-haji-tambahan-yaqut-digelar-hari-ini",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/01/yaqut-cholil-qoumas-dituntut-75-tahun-penjara-1796088661168_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "835155fa7f6",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T23:30:00Z",
-   "title": "Hakim Terbitkan Surat Penangkapan Mantan Presiden, Kasusnya Ngeri",
-   "summary": "Penyelidikan ledakan Pelabuhan Beirut 2020 memasuki fase baru dengan surat perintah penangkapan untuk mantan Presiden Aoun dan PM Diab.",
-   "url": "https://www.cnbcindonesia.com/news/20261222061952-4-796177/hakim-terbitkan-surat-penangkapan-mantan-presiden-kasusnya-ngeri",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/22/lebanon-port-blast-1797895465351_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "e8020f1abb6",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T23:29:48Z",
-   "title": "Berkaca Kasus Gibran, Ketua DPD Usul Wapres Dipilih Presiden atau MPR",
-   "summary": "Ketua DPD RI Sultan Baktiar Najamudin usulkan pemilihan wapres melalui penunjukan presiden atau MPR untuk mencegah konflik politik di masa jabatan.",
-   "url": "https://www.cnnindonesia.com/nasional/20261221195126-32-1441573/berkaca-kasus-gibran-ketua-dpd-usul-wapres-dipilih-presiden-atau-mpr",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/11/01/ketua-dewan-perwakilan-daerah-dpd-ri-sultan-baktiar-najamudin-1793526216845_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "48ee9ae8c26",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T23:18:52Z",
-   "title": "Ketua DPD Ungkap Dinamika di Balik Layar Pemilihan Wapres Baru",
-   "summary": "Ketua DPD RI, Sultan Baktiar Najamudin, mengungkapkan dinamika yang terjadi pada saat detik-detik pemilihan wakil presiden baru di MPR beberapa waktu lalu.",
-   "url": "https://www.cnnindonesia.com/nasional/20261221195625-32-1441572/ketua-dpd-ungkap-dinamika-di-balik-layar-pemilihan-wapres-baru",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/11/01/ketua-dewan-perwakilan-daerah-dpd-ri-sultan-baktiar-najamudin-1793526216845_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "5425a4e6dff",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T23:05:00Z",
-   "title": "Tambang Emas Ambruk, 30 Orang Lebih Tewas Terkubur",
-   "summary": "Kecelakaan tambang emas di Sudan menewaskan lebih dari 30 orang. Insiden terjadi di Al-Karkara akibat tangga patah.",
-   "url": "https://www.cnbcindonesia.com/news/20261222055437-4-796169/tambang-emas-ambruk-30-orang-lebih-tewas-terkubur",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2018/07/12/a815615b-cc7c-41b4-9cb5-b1c109179702_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "95114c16100",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T22:33:28Z",
-   "title": "Malaysia Memanas! Pemerintah Terguncang, Anwar Ibrahim Rombak Kabinet",
-   "summary": "Perdana Menteri Malaysia Anwar Ibrahim menghadapi gejolak politik setelah Barisan Nasional menarik dukungan.",
-   "url": "https://www.cnbcindonesia.com/news/20261222053024-4-796167/malaysia-memanas-pemerintah-terguncang-anwar-ibrahim-rombak-kabinet",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/10/10/perdana-menteri-malaysia-anwar-ibrahim-1791637526292_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "f7da0f41590",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T22:00:00Z",
-   "title": "Potret Negeri Dewa-dewi bak Ditimpa \"Kutukan\", Warga Teriak",
-   "summary": "Krisis energi Eropa tekan warga Kato Nevrokopi, Yunani. Biaya pemanas melonjak hingga 6.000 euro, mengancam bantuan pangan dan usaha lokal.",
-   "url": "https://www.cnbcindonesia.com/news/20261221200915-7-796146/potret-negeri-dewa-dewi-bak-ditimpa-kutukan-warga-teriak",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/21/maria-toliou-52-tahun-seorang-pemilik-hotel-menghangatkan-diri-di-dekat-perapian-di-hotelnya-yang-terletak-di-desa-volakas-yun-1797858665436_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "a65b6f32a2e",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T21:10:17Z",
-   "title": "Menhan Lantik 16 Pejabat Komite Kebijakan Industri Pertahanan",
-   "summary": "Menteri Pertahanan Sjafrie Sjamsoeddin melantik 16 pejabat Komite Kebijakan Industri Pertahanan di lingkungan Kementerian Pertahanan RI.",
-   "url": "https://www.cnnindonesia.com/nasional/20261221222755-20-1441611/menhan-lantik-16-pejabat-komite-kebijakan-industri-pertahanan",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/01/kunjungi-yonif-tp-sjafrie-ingatkan-prajurit-tni-tak-jadi-pengkhianat-1796099483452_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "838bd824a77",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T19:03:20Z",
-   "title": "Bupati Mamuju Tengah Tetapkan Status Siaga Darurat Bencana 16 Hari",
-   "summary": "Bupati Mamuju Tengah menetapkan status siaga darurat bencana hidrometeorologi basah dan cuaca ekstrem selama 16 hari sebagai tindak lanjut dari prediksi BMKG.",
-   "url": "https://www.cnnindonesia.com/nasional/20261221224246-20-1441612/bupati-mamuju-tengah-tetapkan-status-siaga-darurat-bencana-16-hari",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/21/banjir-di-limapuluh-kota-1797839335677_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "32ec56e84e0",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T18:10:06Z",
-   "title": "Pengacara Febrie Eks Jampidsus Cecar Polisi soal Asal-usul Emas 74 Kg",
-   "summary": "Pengacara Febrie Adriansyah mencecar saksi polisi perihal asal-usul emas 74 kilogram yang ditemukan di rumah Sentul. Saksi menjawab tidak tahu sumbernya.",
-   "url": "https://www.cnnindonesia.com/nasional/20261221221714-12-1441609/pengacara-febrie-eks-jampidsus-cecar-polisi-soal-asal-usul-emas-74-kg",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/10/07/sidang-dakwaan-febrie-adriansyah-1791366961095_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "3e01831aa4f",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T15:47:17Z",
-   "title": "Polisi: Aa Juju Ketagihan Sabu Sepulang Liburan dari Thailand",
-   "summary": "Polisi menyebut konten kreator Aa Juju pertama kali mengonsumsi narkotika saat sedang berlibur ke Thailand. Polisi menyebut Aa Juju ketagihan.",
-   "url": "https://www.cnnindonesia.com/nasional/20261221214424-12-1441605/polisi-aa-juju-ketagihan-sabu-sepulang-liburan-dari-thailand",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2015/07/24/0676200f-0af8-4c87-a754-bff6467e55d7_169.jpg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "996116a5ace",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T15:05:11Z",
-   "title": "Prabowo Beri Arahan ke Jaksa Agung Soal Satgas PKH, Ini Bocorannya",
-   "summary": "Presiden Prabowo Subianto menerima Jaksa Agung ST Burhanuddin di Hambalang, Kabupaten Bogor, Jawa Barat, Senin (21/12/2026).",
-   "url": "https://www.cnbcindonesia.com/news/20261221215954-4-796165/prabowo-beri-arahan-ke-jaksa-agung-soal-satgas-pkh-ini-bocorannya",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/21/presiden-prabowo-subianto-menggelar-rapat-terbatas-dengan-beberapa-menteri-dan-kepala-lembaga-di-kediamannya-di-hambalang-kabu-1797857215160_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "39f394c9b39",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T15:04:00Z",
-   "title": "Sidang Eks Jampidsus, Saksi Ungkap Pengantaran Valas ke Gedung Bundar",
-   "summary": "Dalam persidangan mantan Jampidsus, dua anggota Polri menjelaskan dugaan pengantaran valas ke gedung bundar Kejaksaan Agung dan temuan emas di rumah Sentul.",
-   "url": "https://www.cnnindonesia.com/nasional/20261221211547-12-1441600/sidang-eks-jampidsus-saksi-ungkap-pengantaran-valas-ke-gedung-bundar",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/21/sidang-eks-jampidsus-saksi-ungkap-proses-geledah-hingga-temukan-koper-berisi-emas-1797859374316_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "f5ecd5742cb",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T15:00:00Z",
-   "title": "Potret Bangladesh Membara, Bak di Ambang \"Perang Saudara\"",
-   "summary": "Bentrokan polisi dan pendukung mantan PM Sheikh Hasina di Bangladesh memanas. Enam orang tewas.",
-   "url": "https://www.cnbcindonesia.com/news/20261221180058-7-796128/potret-bangladesh-membara-bak-di-ambang-perang-saudara",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/21/personel-militer-berjaga-di-pintu-masuk-jembatan-padma-di-sisi-janjira-di-tengah-kebijakan-karantina-wilayah-lockdown-yang-dib-1797850846980_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "665019b6067",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T14:50:00Z",
-   "title": "Anwar Ibrahim Sempat Sebut Upaya Penggulingan Pemerintah, Ini Faktanya",
-   "summary": "PM Malaysia Anwar Ibrahim menghadapi tekanan politik setelah Barisan Nasional menarik dukungan. Gejolak ini mempengaruhi stabilitas pemerintahannya.",
-   "url": "https://www.cnbcindonesia.com/news/20261221183641-4-796138/anwar-ibrahim-sempat-sebut-upaya-penggulingan-pemerintah-ini-faktanya",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2025/02/11/malaysia-turkey-7_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "516100e1631",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T14:40:00Z",
-   "title": "Perang Baru China-AS-Inggris, Kali Ini Berebut \"Nuklir Mini\"",
-   "summary": "Minat terhadap energi nuklir meningkat seiring kebutuhan listrik bersih. Reaktor modular kecil jadi solusi cepat dan efisien. Inggri, China dan AS contohnya.",
-   "url": "https://www.cnbcindonesia.com/news/20261221170059-4-796092/perang-baru-china-as-inggris-kali-ini-berebut-nuklir-mini",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2022/07/05/reaktor-nuklir-1_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "370b69b3db4",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-21T14:30:00Z",
-   "title": "Dulu Jadi Jalan Kaya Raya, Kini AI Buat Anak Muda India Nelangsa",
-   "summary": "Pekerjaan TI terancam oleh AI, dengan penurunan perekrutan pemula dan gaji rendah.",
-   "url": "https://www.cnbcindonesia.com/news/20261221165300-4-796079/dulu-jadi-jalan-kaya-raya-kini-ai-buat-anak-muda-india-nelangsa",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/21/global-economyai-jobs-1797854681626_169.jpeg?w=1200&q=90"
    ]
   }
  ]
