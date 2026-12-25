@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T16:41:31Z",
+ "generatedAt": "2026-12-25T21:40:02Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,48 @@
   }
  ],
  "posts": [
+  {
+   "id": "2797a393dfd",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T20:00:09Z",
+   "title": "Imigrasi Tangkap Pria Korsel Buron Kasus Penipuan Kripto di Senayan",
+   "summary": "Ditjen Imigrasi menangkap pria asal Korea Selatan (Korsel) berinisial LCJ yang merupakan buronan internasional terkait kasus dugaan penipuan kripto.",
+   "url": "https://www.cnnindonesia.com/nasional/20261225203954-12-1443003/imigrasi-tangkap-pria-korsel-buron-kasus-penipuan-kripto-di-senayan",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2023/05/30/ilustrasi-penangkapan-3_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "c8c44a12ebc",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T19:00:25Z",
+   "title": "FOTO: Pelukan Lintas Iman Hangatkan Natal di Dusun Thekelan",
+   "summary": "Hangat Natal di Dusun Thekelan dirayakan oleh berbagai umat beragama.",
+   "url": "https://www.cnnindonesia.com/nasional/20261225131129-22-1442886/foto-pelukan-lintas-iman-hangatkan-natal-di-dusun-thekelan",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/25/pelukan-lintas-iman-hangatkan-natal-di-dusun-thekelan-1798179084207_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "0b2748d9ab7",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T17:30:36Z",
+   "title": "Marinir TNI AL Tak Lagi Pakai PDL Malvinas Mulai Januari 2027",
+   "summary": "Korps Marinir TNI Angkatan Laut (TNI AL) tidak lagi menggunakan pakaian dinas lapangan (PDL) motif Malvinas mulai 1 Januari 2027 mendatang.",
+   "url": "https://www.cnnindonesia.com/nasional/20261225203419-12-1443002/marinir-tni-al-tak-lagi-pakai-pdl-malvinas-mulai-januari-2027",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/09/10/tni-al-lakukan-pencarian-kapal-hilang-di-selat-sunda-1789042748714_169.jpeg?w=360&q=90"
+   ]
+  },
   {
    "id": "3976b3ed99c",
    "sourceName": "CNN Indonesia",
@@ -2094,48 +2136,6 @@
    "category": "Ekonomi",
    "images": [
     "https://awsimages.detik.net.id/visual/2026/12/23/sejumlah-tumpukan-barang-bukti-impor-ilegal-jelang-konferensi-pers-penindakan-impor-ilegal-balpres-tahun-2026-di-aula-merauke--1797993576262_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "31adb996ef1",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T03:13:09Z",
-   "title": "Bea Cukai Ungkap 577 Kasus Impor Balpres Ilegal di 2026, Naik 68%",
-   "summary": "Direktorat Jenderal Bea dan Cukai mencatat 577 penindakan impor ilegal pakaian bekas sepanjang 2026, meningkat 68%. Total 12.200 ton pakaian bekas diamankan.",
-   "url": "https://www.cnbcindonesia.com/news/20261223094327-4-796644/bea-cukai-ungkap-577-kasus-impor-balpres-ilegal-di-2026-naik-68",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/23/menteri-keuangan-suahasil-nazara-dalam-konferensi-pers-penindakan-impor-ilegal-balpres-tahun-2026-di-aula-merauke-kantor-pusat-1797994579344_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "bf7d7979228",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T03:11:00Z",
-   "title": "4.922 Sekolah Terdampak Bencana di Sumatra Kembali Gelar Pembelajaran",
-   "summary": "Ketua Satgas PRR, Tito Karnavian, apresiasi pemulihan 4.922 sekolah pascabencana di Aceh dan Sumatera. Kemendikdasmen siap bangun sekolah baru di lokasi aman.",
-   "url": "https://www.cnbcindonesia.com/news/20261223100357-4-796643/4922-sekolah-terdampak-bencana-di-sumatra-kembali-gelar-pembelajaran",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/23/tito-karnavian-1797995396240_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "008a66979c5",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T03:10:00Z",
-   "title": "Potret Pertemuan Perdana Trump dan PM Baru Israel Pengganti Netanyahu",
-   "summary": "Presiden AS Donald Trump untuk pertama kalinya bertemu dengan Perdana Menteri Israel yang baru, Gadi Eisenkot, pada Selasa (22/12/2026) di Florida.",
-   "url": "https://www.cnbcindonesia.com/news/20261223090015-7-796606/potret-pertemuan-perdana-trump-pm-baru-israel-pengganti-netanyahu",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/23/usa-trump-1797990068730_169.jpeg?w=1200&q=90"
    ]
   }
  ]
