@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T02:11:55Z",
+ "generatedAt": "2026-12-25T09:11:31Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,284 @@
   }
  ],
  "posts": [
+  {
+   "id": "17f126cd40d",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T09:06:12Z",
+   "title": "Supermoon terakhir dan terbesar pada 2026 menerangi langit malam di Indonesia dan berbagai penjuru dunia",
+   "summary": "Cold Moon yang muncul pada Desember menjadi fenomena supermoon terbesar sepanjang 2026, sekaligus yang terbesar sejak 2018.",
+   "url": "https://www.bbc.com/indonesia/articles/c6m22zm8rp3yo?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2f37/live/d5fc6970-0041-11f2-bdcb-a74d3c7679f2.jpg"
+   ]
+  },
+  {
+   "id": "893dbc49826",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T09:00:50Z",
+   "title": "Pantauan Udara Arus Mudik Nataru di Hari Natal",
+   "summary": "Contraflow tidak lagi diberlakukan di Tol Jakarta-Cikampek pada Jumat (25/12).",
+   "url": "https://www.cnnindonesia.com/nasional/20261225135048-24-1442895/pantauan-udara-arus-mudik-nataru-di-hari-natal",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/25/thumbnail-video-1798181599604_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "0f4e1700352",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T08:53:22Z",
+   "title": "1,22 Juta Kendaraan Tinggalkan Jakarta hingga H-1 Natal",
+   "summary": "PT Jasa Marga (Persero) Tbk mencatat 1.229.252 kendaraan keluar Jakarta melalui jalan tol pada periode H-7 sampai H-1 Natal 2026.",
+   "url": "https://www.cnnindonesia.com/nasional/20261225153147-20-1442933/122-juta-kendaraan-tinggalkan-jakarta-hingga-h-1-natal",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/24/kepadatan-arus-mudik-nataru-di-tol-jakarta-cikampek-1798098046362_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "25e5a6b6cf7",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T08:40:48Z",
+   "title": "Natal Katedral Makassar, Umat Diajak Jadi Terang di Tengah Kegelapan",
+   "summary": "Perayaan Natal di Gereja Katedral Makassar berlangsung khidmat dengan tema \"Membawa Terang dalam Kegelapan\". Kapolda memastikan keamanan ibadah.",
+   "url": "https://www.cnnindonesia.com/nasional/20261225140347-20-1442901/natal-katedral-makassar-umat-diajak-jadi-terang-di-tengah-kegelapan",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2022/12/24/misa-natal-di-makassar_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "fe29b08d398",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T08:30:16Z",
+   "title": "WHO Ungkap Temuan Baru Kasus MERS di China, Diduga dari Hewan",
+   "summary": "WHO mengonfirmasi tiga kasus MERS di China, dengan kemiripan genetik tinggi dengan virus unta Kazakhstan. Penyelidikan lebih lanjut sedang dilakukan.",
+   "url": "https://www.cnbcindonesia.com/news/20261225131216-4-797184/who-ungkap-temuan-baru-kasus-mers-di-china-diduga-dari-hewan",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/21/ilustrasi-virus-mers-1797845260359_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "aa1db75c444",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T08:20:28Z",
+   "title": "Waspada Cuaca Ekstrem selama Nataru, Wilayah Ini Paling Terdampak",
+   "summary": "BMKG mengingatkan potensi hujan lebat dan ekstrem di Indonesia selama libur Natal dan Tahun Baru. Waspadai gangguan transportasi darat, laut, dan udara.",
+   "url": "https://www.cnbcindonesia.com/news/20261225123228-4-797178/waspada-cuaca-ekstrem-selama-nataru-wilayah-ini-paling-terdampak",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/09/30/pengendara-sepeda-motor-berteduh-saat-hujan-di-bawa-jalan-tol-pondok-pinang-taman-mini-di-kawasan-fatmawati-jakarta-rabu-30920-1790757930597_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "8658b1de3c5",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T07:56:20Z",
+   "title": "PLN Tinjau Infrastruktur Pengisian Daya Trans Jawa",
+   "summary": "PT PLN meresmikan SPKLU Center di Rest Area KM 379A Tol Semarang-Batang untuk mendukung pengguna kendaraan listrik selama libur Nataru 2026-2027.",
+   "url": "https://www.cnbcindonesia.com/news/20261225145224-4-797198/pln-tinjau-infrastruktur-pengisian-daya-trans-jawa",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/25/pln-1798185370864_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "0e70379f99c",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T07:50:12Z",
+   "title": "Yusril hingga Wawali Batam Minta Polisi Selidik Permohonan Suntik Mati",
+   "summary": "PN Batam membenarkan permohonan euthanasia oleh tiga warga, meski polisi membantah. Wakil Walikota Batam menyesalkan dugaan manipulasi oleh pengacara.",
+   "url": "https://www.cnnindonesia.com/nasional/20261225124223-12-1442877/yusril-hingga-wawali-batam-minta-polisi-selidik-permohonan-suntik-mati",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/25/li-claudia-chandra-1798178446095_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "7237de48057",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T07:50:12Z",
+   "title": "Pelamar CPNS 2026 Tembus 3,57 Juta Orang, Ini Instansi Paling Diminati",
+   "summary": "Minat masyarakat Indonesia untuk menjadi CPNS tinggi, dengan 3,57 juta pelamar. Kementerian Kehutanan jadi yang paling diminati. Pendaftaran segera ditutup.",
+   "url": "https://www.cnbcindonesia.com/news/20261225122912-4-797177/pelamar-cpns-2026-tembus-357-juta-orang-ini-instansi-paling-diminati",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2020/01/27/f3e0f08d-5438-4dbe-a8f4-cb400d28e944_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "026ea91d58d",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T07:45:00Z",
+   "title": "Khotbah Natal Kardinal Suharyo Singgung Berita Bohong hingga Kekuasaan",
+   "summary": "Uskup Agung Jakarta, Kardinal Suharyo, menyoroti bahaya kebohongan dan ambisi kekuasaan dalam khotbah Natal, mengajak umat untuk menjaga martabat dan akhlak.",
+   "url": "https://www.cnnindonesia.com/nasional/20261225143200-20-1442912/khotbah-natal-kardinal-suharyo-singgung-berita-bohong-hingga-kekuasaan",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2025/05/07/uskup-agung-jakarta-kardinal-ignatius-suharyo-1746612479318_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "560174868d0",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T07:30:20Z",
+   "title": "FOTO: Kendaraan Menyemut di Jalur Puncak Bogor Saat Libur Natal",
+   "summary": "Kendaraan memadati jalur wisata Puncak di kawasan Gadog, Kabupaten Bogor, Jawa Barat, saat libur perayaan Natal, Jumat (25/12).",
+   "url": "https://www.cnnindonesia.com/nasional/20261225125127-22-1442878/foto-kendaraan-menyemut-di-jalur-puncak-bogor-saat-libur-natal",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/25/kepadatan-jalur-puncak-bogor-saat-libur-natal-1798177876615_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "baeb8dd9aa5",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T07:30:09Z",
+   "title": "Belanja Pegawai Nyaris Rp400 T, Segini Gaji PNS 2027!",
+   "summary": "Pemerintah tidak menaikkan gaji Aparatur Sipil Negara (ASN), baik Pegawai Negeri Sipil (PNS) maupun Pegawai Pemerintah dengan Perjanjian Kerja (PPPK) pada 2027.",
+   "url": "https://www.cnbcindonesia.com/news/20261225133609-4-797188/belanja-pegawai-nyaris-rp400-t-segini-gaji-pns-2027",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2022/05/13/infografis-gak-perlu-ngantor-pns-bakal-kerja-bak-pegawai-startup_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "29066ea596c",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T07:20:37Z",
+   "title": "Bayar Gaji dan Tunjangan PNS, Pemerintah Siapkan Uang Nyaris Rp400 T",
+   "summary": "Pemerintah telah menetapkan anggaran Rp399,64 triliun untuk belanja pegawai 2027.",
+   "url": "https://www.cnbcindonesia.com/news/20261225130535-4-797183/bayar-gaji-tunjangan-pns-pemerintah-siapkan-uang-nyaris-rp400-t",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2023/06/23/selamat-pns-ini-kebagian-rezeki-nomplok-dari-jokowi_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "eefc0a7eb7e",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T07:02:59Z",
+   "title": "Polri Prediksi Puncak Arus Balik Natal Terjadi Minggu 27 Desember",
+   "summary": "Korlantas Polri memprediksi puncak arus balik Natal 2026 pada 27 Desember, sebab 28 sampai 31 Desember tercatat sebagai hari kerja.",
+   "url": "https://www.cnnindonesia.com/nasional/20261225135741-20-1442898/polri-prediksi-puncak-arus-balik-natal-terjadi-minggu-27-desember",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/25/penerapan-contraflow-menuju-jalur-puncak-bogor-1798177876233_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "adc01c8634e",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T07:00:21Z",
+   "title": "Karhutla di Papua Selatan ancam ketersediaan pangan dan memperburuk masalah air – 'Kami tidak punya harapan untuk mendapatkan makan lagi besok-besok'",
+   "summary": "Berdasarkan pemetaan MapBiomas Fire yang dikoordinasikan Auriga Nusantara bersama sembilan jaringan organisasi masyarakat sipil, luas area terbakar di Papua Selatan mencapai 635.795 hektare sepanjang Januari-November 2026, jauh lebih…",
+   "url": "https://www.bbc.com/indonesia/articles/c54ggmvlvpwdo?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c4f/live/e6384750-0023-11f2-8d99-a56c116f9abb.png"
+   ]
+  },
+  {
+   "id": "8be8071a0e7",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T07:00:00Z",
+   "title": "Andi Amran Dilantik Sebagai Wapres RI, Gantikan Gibran Rakabuming Raka",
+   "summary": "Andi Amran Sulaiman dilantik sebagai Wakil Presiden ke-15 RI. Ia berkomitmen memperkuat kedaulatan pangan dan energi serta penegakan hukum.",
+   "url": "https://www.cnbcindonesia.com/news/20261224180936-4-797065/andi-amran-dilantik-sebagai-wapres-ri-gantikan-gibran-rakabuming-raka",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/11/wakil-presiden-indonesia-yang-baru-terpilih-andi-amran-sulaiman-mengucapkan-sumpah-dalam-upacara-pelantikannya-di-gedung-parle-1796986618031_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "aed0d678e85",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T06:55:18Z",
+   "title": "Libur Natal, Warga Ramai-ramai Naik MRT Berbekal Tarif Rp1",
+   "summary": "Masyarakat Jakarta memanfaatkan tarif khusus Rp1 untuk transportasi publik saat libur Natal. MRT ramai dikunjungi, termasuk penggemar BTS di Blok M.",
+   "url": "https://www.cnnindonesia.com/nasional/20261225134258-20-1442894/libur-natal-warga-ramai-ramai-naik-mrt-berbekal-tarif-rp1",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/25/warga-nikmati-mrt-jakarta-1798181284100_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "21beeef82e2",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T06:40:12Z",
+   "title": "Peringatan BMKG: Waspada Gelombang Tinggi 6 Meter",
+   "summary": "BMKG mengeluarkan peringatan dini gelombang tinggi yang berpotensi terjadi di beberapa wilayah perairan pada 25-28 Desember 2026.",
+   "url": "https://www.cnbcindonesia.com/news/20261225113411-4-797174/peringatan-bmkg-waspada-gelombang-tinggi-6-meter",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2019/03/02/511a7a93-8db1-4c10-8e05-762490c70934_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "e6ae0f5a4e7",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T04:40:48Z",
+   "title": "Paus berdoa demi 'kedamaian Natal' di tengah gencatan senjata Ukraina dan Rusia",
+   "summary": "Paus menyampaikan pernyataan itu di tengah gencatan senjata Natal selama 48 jam antara Rusia dan Ukraina yang sejauh ini tampaknya masih bertahan.",
+   "url": "https://www.bbc.com/indonesia/articles/c6lyydq5el87o?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg"
+   ]
+  },
+  {
+   "id": "aa3713e98ba",
+   "sourceName": "Tempo",
+   "username": "tempodotco",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T02:40:30Z",
+   "title": "Li Claudia Sampaikan Empati kepada Warga Kampung Aceh, Ajak Masyarakat Bersama Jaga Batam",
+   "summary": "Li Claudia menyampaikan empati kepada warga Kampung Aceh dan mengajak masyarakat menjaga keharmonisan serta iklim positif Batam.",
+   "url": "https://nasional.tempo.co/read/2126318/li-claudia-sampaikan-empati-kepada-warga-kampung-aceh-ajak-masyarakat-bersama-jaga-batam",
+   "category": "Nasional",
+   "images": []
+  },
   {
    "id": "cdfc742b595",
    "sourceName": "CNBC Indonesia",
@@ -1858,286 +2136,6 @@
    "category": "Ekonomi",
    "images": [
     "https://awsimages.detik.net.id/visual/2026/12/22/sebuah-gambar-dari-pesawat-nirawak-drone-memperlihatkan-banjir-yang-menggenangi-suatu-permukiman-setelah-sebuah-sungai-meluap--1797931156583_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "5d0527be812",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T21:20:28Z",
-   "title": "Pemerintah Perketat Pengawasan 202 Kawasan Wisata Alam di Libur Nataru",
-   "summary": "Pemerintah perketat pengawasan kawasan wisata alam menjelang libur Nataru 2026-2027.",
-   "url": "https://www.cnnindonesia.com/nasional/20261222203916-20-1442046/pemerintah-perketat-pengawasan-202-kawasan-wisata-alam-di-libur-nataru",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/10/31/agrowisata-di-kawasan-geopark-ngarai-sianok-1793442720257_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "576dac4a994",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T20:15:15Z",
-   "title": "Bos PT YAT Keberatan dengan Dakwaan Jaksa soal Motor Listrik MBG",
-   "summary": "Komisaris Utama PT YAT, Andri Mulyono, keberatan dengan dakwaan jaksa yang tidak konsisten menyoal pengadaan motor listrik untuk program MBG di BGN.",
-   "url": "https://www.cnnindonesia.com/nasional/20261222233715-12-1442069/bos-pt-yat-keberatan-dengan-dakwaan-jaksa-soal-motor-listrik-mbg",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/06/12/kejagung-tahan-komisaris-vendor-motor-listrik-mbg-1781269951259_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "3ee923a7a33",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T18:10:34Z",
-   "title": "Komisi I DPR: Indonesia Harus Segera Punya UU Kecerdasan Buatan",
-   "summary": "Anggota Komisi I DPR berharap RUU Kecerdasan Buatan bisa segera dibahas dan disahkan. RUU ini hanya masuk Prolegnas jangka menengah sampai 2029.",
-   "url": "https://www.cnnindonesia.com/nasional/20261222215633-32-1442061/komisi-i-dpr-indonesia-harus-segera-punya-uu-kecerdasan-buatan",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/11/14/ilustrasi-ai-1794651561876_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "9b2d6d023c3",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T17:17:05Z",
-   "title": "Eks Kapolresta Banda Aceh Segera Disidang Kasus Narkoba",
-   "summary": "Eks Kapolresta Banda Aceh Kombes Andi Kirana dan eks Kasat Narkoba AKP Muhammad Jabir segera diadili atas kasus dugaan penyalahgunaan narkoba.",
-   "url": "https://www.cnnindonesia.com/nasional/20261222224604-12-1442064/eks-kapolresta-banda-aceh-segera-disidang-kasus-narkoba",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2015/07/24/0676200f-0af8-4c87-a754-bff6467e55d7_169.jpg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "7f40b625744",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T16:33:40Z",
-   "title": "Gus Alex Divonis 6 Tahun Penjara di Kasus Korupsi Kuota Haji",
-   "summary": "Mantan staf Yaqut Cholil Qoumas, Ishfah Abidal Azis, dihukum dengan pidana 6 tahun penjara dalam kasus korupsi kuota haji tambahan tahun 2023-2024.",
-   "url": "https://www.cnnindonesia.com/nasional/20261222232411-12-1442067/gus-alex-divonis-6-tahun-penjara-di-kasus-korupsi-kuota-haji",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/11/20/sidang-pemeriksaan-terdakwa-ishfah-abidal-azis-1795175221952_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "52a5bc9cad4",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T16:15:34Z",
-   "title": "Polisi Tangkap 20 WNI Tersangka Judol yang Beroperasi di Malaysia",
-   "summary": "Polisi memproses hukum 20 WNI yang diduga terlibat kasus dugaan judi online internasional yang beroperasi di Kuching, Malaysia.",
-   "url": "https://www.cnnindonesia.com/nasional/20261222213926-12-1442055/polisi-tangkap-20-wni-tersangka-judol-yang-beroperasi-di-malaysia",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2024/10/14/ilustrasi-judi-online_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "541f388ad21",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T16:11:44Z",
-   "title": "PLN Berhasil Pulihkan Pasokan Listrik Usai Gardu Sentul Terbakar",
-   "summary": "PT PLN menyebut berhasil memulihkan pasokan listrik di sejumlah wilayah terdampak gangguan trafo mobile di Gardu Induk (GI) Sentul, Selasa malam.",
-   "url": "https://www.cnnindonesia.com/nasional/20261222230543-20-1442066/pln-berhasil-pulihkan-pasokan-listrik-usai-gardu-sentul-terbakar",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2024/03/30/ilustrasi-ledakan-3_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "5fda5ccaf97",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T15:13:27Z",
-   "title": "Sidang Kasus Silva Digelar Maraton, Putusan Dijadwalkan 7 Januari 2027",
-   "summary": "Persidangan perkara kematian Silva Nur Intania Putri digelar secara maraton. Pembacaan putusan dijadwalkan pada 7 Januari 2027.",
-   "url": "https://www.cnnindonesia.com/nasional/20261222204902-12-1442042/sidang-kasus-silva-digelar-maraton-putusan-dijadwalkan-7-januari-2027",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/22/alasan-pn-surabaya-sempat-larang-ibu-korban-silva-masuk-ruang-sidang-1797934637231_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "34127f4ecfe",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T15:00:00Z",
-   "title": "China Dibayangi Kutukan Jepang, Ekonomi Terancam Mandek Puluhan Tahun",
-   "summary": "Ekonomi China menghadapi stagnasi seperti Jepang, dengan imbal hasil obligasi terendah dan lemahnya konsumsi.",
-   "url": "https://www.cnbcindonesia.com/news/20261222191837-4-796501/china-dibayangi-kutukan-jepang-ekonomi-terancam-mandek-puluhan-tahun",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/08/18/china-zhu-rongjireax-1787016320848_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "57a1799aab4",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T14:57:19Z",
-   "title": "Kasatgas PRR Dorong Percepatan Huntap Usai BNPB Salurkan Rp350 ke BPBD",
-   "summary": "BNPB salurkan Rp350 miliar untuk bangun 5.000 rumah rusak berat di Aceh, Sumut, dan Sumbar, Kasatgas PRR minta pemda awasi penggunaan dana.",
-   "url": "https://www.cnnindonesia.com/nasional/20261222212518-25-1442051/kasatgas-prr-dorong-percepatan-huntap-usai-bnpb-salurkan-rp350-ke-bpbd",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/22/mendagri-tito-karnavian-1797949505872_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "45cd964bac5",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T14:50:00Z",
-   "title": "Cerita Negara Krisis Dolar, Warga Didukung Cari Emas di Kolam Lumpur",
-   "summary": "Program Pembelian Emas Bank Sentral Malawi yang dibentuk 2021 membeli sekitar 2.005 kilogram emas dari penambang rakyat antara Maret hingga November tahun ini.",
-   "url": "https://www.cnbcindonesia.com/news/20261222184015-4-796479/cerita-negara-krisis-dolar-warga-didukung-cari-emas-di-kolam-lumpur",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/22/malawi-mining-1797940748159_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "9f4647804f2",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T14:40:00Z",
-   "title": "Anwar Ibrahim Mundur dari Posisi Menkeu Malaysia, Tunjuk Sosok Baru",
-   "summary": "PM Anwar Ibrahim menunjuk Johan Mahmood Merican sebagai Menteri Keuangan baru. Sebelumnya ia menduduki posisi tersebut.",
-   "url": "https://www.cnbcindonesia.com/news/20261222190245-4-796497/anwar-ibrahim-mundur-dari-posisi-menkeu-malaysia-tunjuk-sosok-baru",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/10/10/perdana-menteri-malaysia-anwar-ibrahim-1791637526292_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "c42db0c8ff0",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T14:35:09Z",
-   "title": "Dana Penanggulangan Bencana di Salurkan, Kasatgas PRR Tekankan Hal Ini",
-   "summary": "BNPB salurkan Rp350 miliar untuk pembangunan 5.000 rumah rusak berat di Aceh, Sumut, dan Sumbar. Menteri Tito mendorong percepatan pelaksanaan.",
-   "url": "https://www.cnbcindonesia.com/news/20261222211618-4-796543/dana-penanggulangan-bencana-di-salurkan-kasatgas-prr-tekankan-hal-ini",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/22/kemendagri-1797949581405_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "eeb356fc051",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T14:30:00Z",
-   "title": "Nelangsa Inggris Gara-Gara AI, Pajak Rp2.000 T per Tahun Bisa Hilang",
-   "summary": "Perkembangan AI dapat mengancam keuangan Inggris, berpotensi kehilangan pajak hingga £110 miliar (Rp 2.000 triliun) per tahun.",
-   "url": "https://www.cnbcindonesia.com/news/20261222182620-4-796466/nelangsa-inggris-gara-gara-ai-pajak-rp2000-t-per-tahun-bisa-hilang",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/22/christmas-seasonbritain-1797939341738_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "88b17a1e2f8",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T14:20:05Z",
-   "title": "Kantor Bahlil Ngebut Tuntaskan Aturan PLTS 100 GW Sampai Nuklir",
-   "summary": "Kementerian ESDM tengah mendorong regulasi soal percepatan transisi energi, mulai dari Perpres PLTS 100 GWp hingga organisasi nuklir.",
-   "url": "https://www.cnbcindonesia.com/news/20261222185213-4-796492/kantor-bahlil-ngebut-tuntaskan-aturan-plts-100-gw-sampai-nuklir",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/11/14/ilustrasi-plts-terapung-cirata-pendanaan-karbon-dari-kerja-sama-mopa-indonesianorwegia-akan-dimobilisasi-untuk-mendukung-penge-1794630263552_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "72b2a8453cf",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T14:15:56Z",
-   "title": "Gardu di Sentul Terbakar, PLN Alihkan Jalur Listrik secara Bertahap",
-   "summary": "PT PLN bergerak cepat merespons kebakaran yang terjadi di gardu induk di Sentul, Bogor. PLN melakukan pengalihan jalur listrik secara bertahap.",
-   "url": "https://www.cnnindonesia.com/nasional/20261222210308-20-1442048/gardu-di-sentul-terbakar-pln-alihkan-jalur-listrik-secara-bertahap",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2024/03/30/ilustrasi-ledakan-3_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "5a41a4b3fc2",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T14:13:09Z",
-   "title": "Mantap! 45 Jembatan Nasional Terdampak Bencana di Sumatra Telah Pulih",
-   "summary": "Mendagri Tito Karnavian apresiasi Kementerian PU atas pemulihan 45 jembatan nasional pascabencana di Sumatra.",
-   "url": "https://www.cnbcindonesia.com/news/20261222210810-4-796542/mantap-45-jembatan-nasional-terdampak-bencana-di-sumatra-telah-pulih",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/22/kemendagri-1797948817517_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "eb87dc96e10",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T14:04:54Z",
-   "title": "Mendagri Tandatangani SKB 14 Aksi Pencegahan Korupsi",
-   "summary": "Mendagri Tito Karnavian tandatangani SKB 14 Aksi Pencegahan Korupsi 2027-2028. Fokus pada pencegahan dan pengawasan untuk kurangi praktik korupsi.",
-   "url": "https://www.cnbcindonesia.com/news/20261222210123-4-796541/mendagri-tandatangani-skb-14-aksi-pencegahan-korupsi",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/22/kemendagri-1797948271969_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "2c82c748f5a",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T14:03:17Z",
-   "title": "Persidangan pembunuhan Silva mulai digelar, sang ibu minta keadilan – 'Dia anak perempuan saya satu-satunya'",
-   "summary": "Pelaku penganiayaan yang menewaskan murid SMAN 7 Malang menjalani persidangan. Para pelaku didakwa dengan pasal berlapis, termasuk pembunuhan berencana. Pihak keluarga memendam kecewa.",
-   "url": "https://www.bbc.com/indonesia/articles/cmn55zy1leq1o?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9525/live/85c91b30-fe0f-11f1-946f-6352b676968a.jpg"
-   ]
-  },
-  {
-   "id": "9ccce43d488",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T11:50:02Z",
-   "title": "Subsidi Energi 2026 Jebol Rp475 Triliun, MPR Beberkan Biang Keroknya",
-   "summary": "Subsidi energi tahun 2026 jebol hingga Rp475 triliun, MPR beberkan alasannya",
-   "url": "https://www.cnbcindonesia.com/news/20261222160003-4-796413/subsidi-energi-2026-jebol-rp475-triliun-mpr-beberkan-biang-keroknya",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/22/wakil-ketua-mpr-eddy-soeparno-dalam-acara-mewujudkan-ketahanan-energi-sebagai-ketahanan-nasional-refleksi-transisi-energi-dan--1797930867721_169.jpeg?w=1200&q=90"
    ]
   }
  ]
