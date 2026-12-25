@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T21:51:00Z",
+ "generatedAt": "2026-12-25T02:11:55Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,174 @@
   }
  ],
  "posts": [
+  {
+   "id": "cdfc742b595",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T02:07:34Z",
+   "title": "KKP Lanjutkan Pelaksanaan Program Kerja Prioritas Nasional di 2027",
+   "summary": "Kementerian Kelautan dan Perikanan melanjutkan program kerja prioritas 2027 untuk ketahanan pangan. Progres signifikan di Kampung Nelayan dan industri garam.",
+   "url": "https://www.cnbcindonesia.com/news/20261225090603-4-797149/kkp-lanjutkan-pelaksanaan-program-kerja-prioritas-nasional-di-2027",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/25/kkp-1798163966665_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "38bd1d973dc",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T02:04:19Z",
+   "title": "Mendagri Tinjau Pengamanan Malam Natal Pastikan Ibadah Aman dan Kondusif",
+   "summary": "Mendagri Tito Karnavian meninjau pengamanan Natal 2026 di Jakarta. Peninjauan ini memastikan ibadah berlangsung aman dan nyaman.",
+   "url": "https://www.cnbcindonesia.com/news/20261225090007-4-797148/mendagri-tinjau-pengamanan-malam-natal-pastikan-ibadah-aman-kondusif",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/25/kemendagri-1798162688616_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "df87dab02e7",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T02:00:00Z",
+   "title": "Ketua Komnas HAM Klarifikasi Video Viral Soal Jangan Bunuh Begal",
+   "summary": "Ketua Komnas HAM Anis Hidayah klarifikasi video tentang begal. Ia menegaskan begal adalah kejahatan dan korban berhak mendapatkan perlindungan hukum.",
+   "url": "https://www.cnnindonesia.com/nasional/20261225081838-12-1442796/ketua-komnas-ham-klarifikasi-video-viral-soal-jangan-bunuh-begal",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2024/09/06/koordinator-subkomisi-pemajuan-ham-komnas-ham-anis-hidayah_169.png?w=360&q=90"
+   ]
+  },
+  {
+   "id": "0f7985bb12c",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T01:55:00Z",
+   "title": "Dana Dikembalikan 100%, Konsumen LRT City Apresiasi Danantara",
+   "summary": "Popy Titi Purnama S menerima pengembalian dana penuh untuk hunian LRT City Ciracas. Ia mengapresiasi BP BUMN dan Danantara Indonesia atas komitmen mereka.",
+   "url": "https://www.cnbcindonesia.com/news/20261225085112-4-797147/dana-dikembalikan-100-konsumen-lrt-city-apresiasi-danantara",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/08/13/kepala-bp-bumn-sekaligus-coo-danantara-dony-oskaria-bersama-manahemen-pt-adhi-karya-persero-tbk-adhi-membahas-perkembangan-dan-1786582916841_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "e04af54eb3f",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T01:35:00Z",
+   "title": "60 Warga Gaza Tewas Usai Eisenkot Pimpin Israel, 38 Wafat Jelang Natal",
+   "summary": "Serangan Israel di Gaza terus berlanjut, menewaskan 60 warga Palestina sejak awal Desember.",
+   "url": "https://www.cnbcindonesia.com/news/20261225080712-4-797140/60-warga-gaza-tewas-usai-eisenkot-pimpin-israel-38-wafat-jelang-natal",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/01/israel-palestiniansgaza-1796130730897_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "6cca341355c",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T01:34:22Z",
+   "title": "Pertamina dan PLN Kerja Sama Kembangkan PLTP Berkapasitas 45 MW",
+   "summary": "PT Pertamina dan PLN sinergi untuk kembangkan dua PLTP berkapasitas total 45 MW. Proyek ini dukung ketahanan energi dan transisi ke energi terbarukan.",
+   "url": "https://www.cnbcindonesia.com/news/20261225083024-4-797143/pertamina-pln-kerja-sama-kembangkan-pltp-berkapasitas-45-mw",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/25/pertamina-1798161751504_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "f34d099120a",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T01:31:14Z",
+   "title": "Pohon Natal karhutla hingga dekorasi sawit di sejumlah gereja – 'Keprihatinan atas kegelapan di sekitar kita'",
+   "summary": "Sejumlah gereja di Indonesia memasang ornamen khas Natal bertema bencana ekologi hingga persoalan sosial. Ini sesuai tema nasional Natal 2026 yaitu 'cahaya terang dalam gelap'. Pimpinan umat Kristen menyebutnya sebagai bentuk ungkapan…",
+   "url": "https://www.bbc.com/indonesia/articles/cmrlln95x4yjo?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/edf5/live/aacc8bc0-ffa3-11f1-83aa-1be806eb3ef7.jpg"
+   ]
+  },
+  {
+   "id": "3cd4c678b06",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T01:30:00Z",
+   "title": "Jakarta Bebas Ganjil Genap Saat Natal dan Tahun Baru, Catat Tanggalnya",
+   "summary": "Pemerintah DKI Jakarta hapus kebijakan ganjil genap selama libur Natal dan Tahun Baru 2026-2027.",
+   "url": "https://www.cnbcindonesia.com/news/20261225044921-4-797123/jakarta-bebas-ganjil-genap-saat-natal-tahun-baru-catat-tanggalnya",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2021/10/22/infografis-pembatasan-lalu-lintas-ganjil-genap-jakarta_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "4b126a710c1",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T01:25:00Z",
+   "title": "Umat Kristiani Palestina Rayakan Natal di Tengah Pembatasan Israel",
+   "summary": "Ratusan warga Palestina rayakan Natal di Betlehem meski dalam kesulitan. Parade musik dan pesan solidaritas untuk Gaza mengisi suasana",
+   "url": "https://www.cnbcindonesia.com/news/20261225081345-4-797142/umat-kristiani-palestina-rayakan-natal-di-tengah-pembatasan-israel",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/24/seorang-pemilik-toko-asal-palestina-menghias-pohon-natal-sembari-berdiri-di-dekat-figur-sinterklas-saat-para-pemilik-toko-di-p-1798113229790_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "d0ad9c4c47a",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T00:30:00Z",
+   "title": "Gencatan Senjata Natal Rusia-Ukraina Memanas, Putin dan Zelensky Ribut",
+   "summary": "Ukraina dan Rusia memulai gencatan senjata Natal, namun saling tuduh pelanggaran. Meski tenang, serangan tetap terjadi.",
+   "url": "https://www.cnbcindonesia.com/news/20261225054026-4-797127/gencatan-senjata-natal-rusia-ukraina-memanas-putin-zelensky-ribut",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2023/02/25/1-tahun-neraka-perang-rusia-ke-ukraina-1_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "573f1cbdc53",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T00:10:33Z",
+   "title": "KPK Gadungan Ditangkap di Madiun, 4 ASN Jadi Korban",
+   "summary": "Penyidik KPK ungkap kasus penipuan \"KPK Gadungan\" di Pemkot Madiun. Empat ASN jadi korban, uang puluhan juta disita. Waspada terhadap penipuan!",
+   "url": "https://www.cnnindonesia.com/nasional/20261225060631-12-1442785/kpk-gadungan-ditangkap-di-madiun-4-asn-jadi-korban",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2020/02/17/be4b69e1-b754-48ab-a590-1a0a6d30d53a_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "cb929de802a",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T00:10:01Z",
+   "title": "Kejagung Mutasi 30 Pejabat Termasuk Kajati-Wakajati Jatim",
+   "summary": "Jaksa Agung Burhanuddin melakukan rotasi 30 pejabat Kejagung, termasuk Kajati Jawa Timur. Mutasi ini untuk penyegaran organisasi dan penegakan hukum.",
+   "url": "https://www.cnnindonesia.com/nasional/20261225065643-12-1442788/kejagung-mutasi-30-pejabat-termasuk-kajati-wakajati-jatim",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2024/06/03/ilustrasi-gedung-kejaksaan-agung-6_169.jpeg?w=360&q=90"
+   ]
+  },
   {
    "id": "af299900cbc",
    "sourceName": "CNN Indonesia",
@@ -1970,174 +2138,6 @@
    "category": "Ekonomi",
    "images": [
     "https://awsimages.detik.net.id/visual/2026/12/22/wakil-ketua-mpr-eddy-soeparno-dalam-acara-mewujudkan-ketahanan-energi-sebagai-ketahanan-nasional-refleksi-transisi-energi-dan--1797930867721_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "1eae16a29fd",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T11:47:47Z",
-   "title": "Menkeu-Menteri Hukum Kebut Harmonisasi 28 Aturan Jelang 2027",
-   "summary": "Menteri Keuangan Suahasil dan Menteri Hukum Supratman bertemu untuk memperkuat sinergi dalam penyelesaian regulasi mendukung APBN 2026 dan kebijakan 2027.",
-   "url": "https://www.cnbcindonesia.com/news/20261222184059-4-796480/menkeu-menteri-hukum-kebut-harmonisasi-28-aturan-jelang-2027",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/22/menteri-keuangan-menkeu-suahasil-nazara-bersama-menteri-hukum-supratman-andi-agtas-memperkuat-sinergi-antarkementerian-guna-me-1797938854352_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "489ac0b91b5",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T11:47:13Z",
-   "title": "Irjen Dedy Murti Resmi Dipecat Terkait Kasus Makar",
-   "summary": "Komisi Kode Etik Profesi Polri memecat eks staf Listyo Sigit Prabowo, Irjen Dedy Murti, terkait kasus makar.",
-   "url": "https://www.cnnindonesia.com/nasional/20261222182343-12-1441985/irjen-dedy-murti-resmi-dipecat-terkait-kasus-makar",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/16/irjen-pol-dedy-murti-haryadi-1797407477393_169.png?w=360&q=90"
-   ]
-  },
-  {
-   "id": "d422ffbb528",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T11:42:49Z",
-   "title": "Prabowo: Pasal 33 UUD 45 Sempat Mau Dihapus, Dipertahankan 5 Ekonom",
-   "summary": "Presiden Prabowo mengungkapkan bahwa Pasal 33 UUD 1945 hampir dihapus dalam amandemen, namun dipertahankan oleh lima ahli ekonomi.",
-   "url": "https://www.cnnindonesia.com/nasional/20261221195133-32-1441569/prabowo-pasal-33-uud-45-sempat-mau-dihapus-dipertahankan-5-ekonom",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/22/prabowo-subianto-hadiri-penyerahan-uang-hasil-penertiban-kawasan-hutan-oleh-satgas-pkh-1797939226663_169.png?w=360&q=90"
-   ]
-  },
-  {
-   "id": "73666f5f52a",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T11:40:29Z",
-   "title": "Video: Penyerahan Duit Denda RP 23,9 Triliun, Prabowo Puji Satgas PKH",
-   "summary": "Saksikan Penyerahan Duit Denda RP 23,9 Triliun, Prabowo Puji Satgas PKH",
-   "url": "https://www.cnbcindonesia.com/news/20261222175927-8-796454/video-penyerahan-duit-denda-rp-239-triliun-prabowo-puji-satgas-pkh",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/22/saksikan-penyerahan-duit-denda-rp-239-triliun-prabowo-puji-satgas-pkh-1797937449051_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "6de762b6d78",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T11:40:04Z",
-   "title": "Dalam 5 Tahun, Emisi Karbon di RI Naik 30% Menjadi 822 Juta Ton CO2",
-   "summary": "Emisi karbon di Indonesia melejit 30% jadi 822 juta ton CO2",
-   "url": "https://www.cnbcindonesia.com/news/20261222162227-4-796419/dalam-5-tahun-emisi-karbon-di-ri-naik-30-menjadi-822-juta-ton-co2",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/06/20/proses-unloading-batu-bara-sebagai-bahan-bakar-pltu-suralaya-untuk-menghasilkan-listrik-1781963982979_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "7342c1bbbf9",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T11:37:43Z",
-   "title": "Penampakan Gunungan Uang Rp 23,9 T Diserahkan Kejagung ke Negara",
-   "summary": "Kejagung serahkan uang rampasan dan denda penyalahgunaan kawasan hutan senilai Rp23,97 triliun kepada negara, disaksikan Presiden Prabowo.",
-   "url": "https://www.cnbcindonesia.com/news/20261222170637-7-796452/penampakan-gunungan-uang-rp-239-t-diserahkan-kejagung-ke-negara",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/22/tumpukan-uang-sebanyak-rp-2397-triliun-hasil-denda-administratif-penyalahgunaan-kawasan-hutan-yang-akan-diserahkan-oleh-satuan-1797936351540_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "85cc500c038",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T11:36:59Z",
-   "title": "Mantap! Rumah Tani Nusantara Pasok 7 Ton Cabai Rawit Merah ke Manado",
-   "summary": "Rumah Tani Nusantara kirim 7 ton cabai rawit merah ke Manado untuk stabilisasi harga pangan menjelang Natal dan Tahun Baru, berkolaborasi dengan BI dan Bapanas.",
-   "url": "https://www.cnbcindonesia.com/news/20261222183326-4-796469/mantap-rumah-tani-nusantara-pasok-7-ton-cabai-rawit-merah-ke-manado",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/22/rumah-tani-nusantara-1797939395341_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "753a1aa68d0",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T11:35:22Z",
-   "title": "Kejagung Geledah Rumah Gubernur Kaltim Rudy Mas'ud di Jakarta",
-   "summary": "Penyidik Jampidsus Kejaksaan Agung menggeledah rumah Gubernur Kaltim, Rudy Mas'ud, di Jakarta Selatan dan menyita barang bukti kasus dugaan korupsi.",
-   "url": "https://www.cnnindonesia.com/nasional/20261222182716-12-1441987/kejagung-geledah-rumah-gubernur-kaltim-rudy-masud-di-jakarta",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/20/konpers-kasus-dugaan-korupsi-alkes-kaltim-1797748469334_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "130727fe1c8",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T11:30:04Z",
-   "title": "OJK Terbitkan Aturan Operasi Bursa Mineral - Harga Minyak Dunia Naik",
-   "summary": "OJK Terbitkan Aturan Baru Jelang Operasi Bursa Mineral 4 Januari - Harga Minyak Dunia Naik",
-   "url": "https://www.cnbcindonesia.com/news/20261222163703-8-796426/ojk-terbitkan-aturan-operasi-bursa-mineral--harga-minyak-dunia-naik",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/22/ojk-terbitkan-aturan-baru-jelang-operasi-bursa-mineral-4-januari-harga-minyak-dunia-naik-1797932364973_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "e67da0758e0",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T11:28:32Z",
-   "title": "Putusan MK: Impor Komoditas Pertanian dan Pangan Bersifat Pelengkap",
-   "summary": "MK menegaskan impor pangan bersifat pelengkap untuk mengisi celah pasokan apabila produksi dalam negeri dan cadangan pangan nasional tidak mencukupi penyediaan.",
-   "url": "https://www.cnnindonesia.com/nasional/20261222143344-12-1441850/putusan-mk-impor-komoditas-pertanian-dan-pangan-bersifat-pelengkap",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2025/02/24/sidang-putusan-akhir-40-perkara-sengketa-pilkada-2024-di-mk-1740390920251_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "42b03f680fd",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T11:27:08Z",
-   "title": "Eks Menag Yaqut Cholil Qoumas Divonis 6 Tahun Penjara, KPK Buka Suara",
-   "summary": "Mantan Menteri Agama Yaqut Cholil Qoumas divonis enam tahun penjara oleh Pengadilan Tipikor Jakarta. Ini kata KPK.",
-   "url": "https://www.cnbcindonesia.com/news/20261222182426-4-796464/eks-menag-yaqut-cholil-qoumas-divonis-6-tahun-penjara-kpk-buka-suara",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/03/12/mantan-menteri-agama-yaqut-cholil-qoumas-berjalan-menuju-mobil-tahanan-di-gedung-merah-putih-kpk-jakarta-kamis-1232026-1773317742134_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "391ad976820",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-22T11:18:28Z",
-   "title": "Prabowo Kembali Sentil Geng Listyo: Belum Jabat Dia Mau Turunin Saya",
-   "summary": "Presiden Prabowo mengungkapkan kekecewaannya terkait penyadapan yang melibatkan mantan Kapolri Listyo Sigit dan kelompoknya.",
-   "url": "https://www.cnnindonesia.com/nasional/20261222180436-12-1441974/prabowo-kembali-sentil-geng-listyo-belum-jabat-dia-mau-turunin-saya",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/22/prabowo-subianto-hadiri-penyerahan-uang-hasil-penertiban-kawasan-hutan-oleh-satgas-pkh-1797939226785_169.png?w=360&q=90"
    ]
   }
  ]
