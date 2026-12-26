@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T01:47:38Z",
+ "generatedAt": "2026-12-26T07:51:17Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,230 @@
   }
  ],
  "posts": [
+  {
+   "id": "bce72b6df2b",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T07:34:25Z",
+   "title": "Penampakan Mobil Tertimbun Longsor di Kawasan Pandan View Sumbar",
+   "summary": "Longsor terjang kawasan wisata Pandan View, Pesisir Selatan. Sebanyak 17 pengunjung selamat, sementara puluhan kendaraan tertimbun longsor.",
+   "url": "https://www.cnbcindonesia.com/news/20261226141042-7-797325/penampakan-mobil-tertimbun-longsor-di-kawasan-pandan-view-sumbar",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/26/tanah-longsor-yang-terjadi-di-kawasan-pandan-view-kabupaten-pesisir-selatan-sumatera-barat-jumat-25122026-1798269032299_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "93d8438ebcf",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T07:24:57Z",
+   "title": "Tarif Integrasi Transportasi Umum DKI Maksimal Rp10 Ribu per 2 Januari",
+   "summary": "Pemprov DKI Jakarta menetapkan tarif baru angkutan umum mulai 2 Januari 2027. Sistem integrasi memudahkan perjalanan dengan tarif maksimal Rp10 ribu.",
+   "url": "https://www.cnnindonesia.com/nasional/20261226141115-20-1443102/tarif-integrasi-transportasi-umum-dki-maksimal-rp10-ribu-per-2-januari",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/26/pemprov-dki-terapkan-tarif-integrasi-angkutan-umum-maksimal-rp10-ribu-mulai-2-januari-2027-1798269418176_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "e9844c3ff8f",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T07:15:01Z",
+   "title": "Makin Panas, Kapal Perang AS Diam-Diam Mendekati Pantai Kuba",
+   "summary": "Kapal perang angkatan laut AS terpantau mendekati pantai Kuba",
+   "url": "https://www.cnbcindonesia.com/news/20261226103742-4-797296/makin-panas-kapal-perang-as-diam-diam-mendekati-pantai-kuba",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/18/cuba-assembly-1797573712574_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "c81176b8749",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T07:10:08Z",
+   "title": "Sugiono Minta Beri Perhatian Khusus ke Kelompok Ini saat Mudik Nataru",
+   "summary": "Menko PMK Sugiono meminta perhatian khusus untuk perempuan, anak, lansia, dan penyandang disabilitas selama arus mudik Nataru 2027.",
+   "url": "https://www.cnnindonesia.com/nasional/20261226123920-20-1443079/sugiono-minta-beri-perhatian-khusus-ke-kelompok-ini-saat-mudik-nataru",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/19/penumpang-padati-stasiun-pasar-senen-untuk-mudik-dan-liburan-nataru-1797655546396_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "573ac61ad0e",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T07:00:18Z",
+   "title": "Pertamina Dukung Energi untuk Mobilitas ARMY Sambut Konser BTS",
+   "summary": "Pertamina memastikan kesiapan pasokan dan layanan energi untuk mendukung kelancaran para ARMY menyambut BTS",
+   "url": "https://www.cnbcindonesia.com/news/20261226135739-4-797323/pertamina-dukung-energi-untuk-mobilitas-army-sambut-konser-bts",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/10/08/pertamina-1791447316978_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "2a015dcf02a",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T07:00:00Z",
+   "title": "RI Tinggalkan Hukum Pidana Warisan Kolonial, KUHP dan KUHAP Baru Berlaku",
+   "summary": "Indonesia memulai era baru hukum pidana pada 2 Januari 2026 dengan KUHP dan KUHAP baru. Mengedepankan keadilan dan perlindungan HAM.",
+   "url": "https://www.cnbcindonesia.com/news/20261226044127-4-797263/ri-tinggalkan-hukum-pidana-warisan-kolonial-kuhp-kuhap-baru-berlaku",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2025/11/24/ilustrasi-simbol-hukum-dan-keadilan-1763972770475_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "44abe5a5eb9",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T06:45:01Z",
+   "title": "Penampakan Danau Salina Brasil Kekeringan, Bumi Sampai Retak-Retak",
+   "summary": "Kekeringan melanda Danau Salina di Braganca, negara bagian Para, Brasil. Kekeringan berkepanjangan mulai mengubah bentang alam Hutan Amazon.",
+   "url": "https://www.cnbcindonesia.com/news/20261225195301-7-797241/penampakan-danau-salina-brasil-kekeringan-bumi-sampai-retak-retak",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/25/kekeringan-melanda-danau-salina-di-braganca-negara-bagian-para-brasil-kamis-24122026-1798202824159_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "145a7434ccf",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T06:40:26Z",
+   "title": "Pelaku Penipuan Tiket Konser BTS Ditangkap, Korban Rugi Rp43 Juta",
+   "summary": "Polisi menangkap perempuan berinisial T atas dugaan penipuan tiket konser BTS. Pelaku menggunakan identitas orang lain untuk menjual tiket secara ilegal.",
+   "url": "https://www.cnnindonesia.com/nasional/20261226123128-12-1443076/pelaku-penipuan-tiket-konser-bts-ditangkap-korban-rugi-rp43-juta",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/25/suasana-jelang-konser-bts-1798183687600_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "f554ddf5e3f",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T06:30:00Z",
+   "title": "Pramono Restui Pesta Kembang Api Malam Tahun Baru 2027, Ini Syaratnya",
+   "summary": "Gubernur DKI Jakarta Pramono Anung merestui pesta kembang api di Malam Tahun Baru 2027",
+   "url": "https://www.cnbcindonesia.com/news/20261226103259-4-797295/pramono-restui-pesta-kembang-api-malam-tahun-baru-2027-ini-syaratnya",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/08/15/warga-merayakan-pertunjukan-kembang-api-selama-perayaan-yang-menandai-pesta-maria-diangkat-ke-surga-di-mosta-malta-jumat-15820-1786784720176_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "f1dca9d9c4a",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T06:15:23Z",
+   "title": "Pendaki Gunung Ponteo'a Sulteng Tewas Usai Tersambar Petir",
+   "summary": "Tim SAR gabungan berhasil mengevakuasi jenazah Sandra (25), pendaki yang tersambar petir di Gunung Ponteo'a. Proses evakuasi selesai setelah korban ditemukan.",
+   "url": "https://www.cnnindonesia.com/nasional/20261226122029-20-1443072/pendaki-gunung-ponteoa-sulteng-tewas-usai-tersambar-petir",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/05/10/tim-sar-evakuasi-jenazah-pendaki-korban-erupsi-gunung-dukono-1778380613740_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "cea39ca28dc",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T06:15:03Z",
+   "title": "Anomali Suhu, Israel 'Terpanggang' Panas Hingga 30 Derajat",
+   "summary": "Tel Aviv Israel terjadi anomali suhu, di mana panas mencapai hingga 30 derajat",
+   "url": "https://www.cnbcindonesia.com/news/20261226102403-4-797294/anomali-suhu-israel-terpanggang-panas-hingga-30-derajat",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/10/28/pemilihan-umum-israel-yang-digelar-di-tengah-situasi-perang-berakhir-tanpa-pemenang-yang-jelas-berdasarkan-hasil-hitung-cepat--1793149639243_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "eb8f680f692",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T06:00:00Z",
+   "title": "Sejarah! 3 \"Admin Bumi\" Duduk Semeja, Dunia Menanti Keputusan Besar",
+   "summary": "Pertemuan bersejarah Trump, Putin, dan Xi di Shenzhen pada November 2026 membahas isu strategis global. Namun, hasilnya belum menghasilkan kesepakatan konkret.",
+   "url": "https://www.cnbcindonesia.com/news/20261226115907-4-797302/sejarah-3-admin-bumi-duduk-semeja-dunia-menanti-keputusan-besar",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/11/19/apec-summit-1795043019388_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "4cd69ca5ea3",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T04:52:47Z",
+   "title": "Kejar Layanan Air Pipa 100 Persen, Pramono Dukung Rencana IPO PAM JAYA",
+   "summary": "Selain jaringan perpipaan, Gubernur DKI juga meminta PAM JAYA menambah fasilitas water station hingga ke Jakbar, Jakut, Jaktim, Jaksel, dan Jakpus.",
+   "url": "https://www.cnnindonesia.com/nasional/20261226113647-25-1443067/kejar-layanan-air-pipa-100-persen-pramono-dukung-rencana-ipo-pam-jaya",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/26/pemprov-dki-1798260067641_169.png?w=360&q=90"
+   ]
+  },
+  {
+   "id": "27ec758f9dd",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T04:35:35Z",
+   "title": "Libur Nataru, Pemprov Banten Perketat Posko dan Wisata Alam",
+   "summary": "Pemprov Banten meningkatkan kewaspadaan terhadap potensi bencana saat masyarakat berlibur ke kawasan wisata alam selama Natal dan Tahun Baru (Nataru) 2026/2027.",
+   "url": "https://www.cnnindonesia.com/nasional/20261226102650-20-1443052/libur-nataru-pemprov-banten-perketat-posko-wisata-alam",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/26/gubernur-banten-andra-soni-1798255868988_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "9a1846cbe4a",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T02:57:26Z",
+   "title": "Rincian Remisi yang Didapat Mario Dandy Hingga Rafael Alun saat Natal",
+   "summary": "Puluhan tahanan di Lembaga Pemasyarakatan (Lapas) Kelas I Sukamiskin, Kota Bandung, mendapat remisi khusus (RK) pada Hari Raya Natal tahun 2026.",
+   "url": "https://www.cnnindonesia.com/nasional/20261226090443-12-1443033/rincian-remisi-yang-didapat-mario-dandy-hingga-rafael-alun-saat-natal",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2023/11/08/istri-dan-anak-perempuan-jadi-saksi-sidang-kasus-korupsi-rafael-alun-7_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "71a7bb4e6aa",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T02:03:17Z",
+   "title": "Suasana Natal 2026 di Indonesia dan dunia – 'Budaya kekuasaan makin liar cermin ambisi manusia ingin seperti Tuhan'",
+   "summary": "Perayaan Natal acap kali menjadi momen perenungan dari gejolak yang ada di dunia dan berbagai negara, termasuk Indonesia.",
+   "url": "https://www.bbc.com/indonesia/articles/ck1wwq724wxqo?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/edcb/live/f68d55a0-00cd-11f2-a61a-570bb1a73286.jpg"
+   ]
+  },
   {
    "id": "59223e9702e",
    "sourceName": "CNN Indonesia",
@@ -1912,230 +2136,6 @@
    "category": "Nasional",
    "images": [
     "https://akcdn.detik.net.id/visual/2026/12/21/kasus-tewasnya-bos-showroom-di-rumah-enji-1797828882918_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "9e3427d1242",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T13:20:38Z",
-   "title": "Polisi Terapkan One Way Jakarta Arah Puncak Bogor Besok Pagi",
-   "summary": "Polisi akan menerapkan sistem satu arah dari Jakarta ke Puncak pada 24 Desember untuk mengantisipasi lonjakan kendaraan saat libur Natal 2026.",
-   "url": "https://www.cnnindonesia.com/nasional/20261223185809-20-1442467/polisi-terapkan-one-way-jakarta-arah-puncak-bogor-besok-pagi",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2023/12/23/kepadatan-kendaraan-saaat-libur-panjang-natal-di-puncak-bogor_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "d9c4f664792",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T13:02:08Z",
-   "title": "Polisi Beber Detik-detik Steven Bos Showroom Tewas di Rumah Enji",
-   "summary": "Polda Metro Jaya ungkap temuan baru kematian pengusaha Steven Stefanus. Jejak digital menunjukkan aktivitas mencurigakan sebelum suara letusan terdengar.",
-   "url": "https://www.cnnindonesia.com/nasional/20261223191242-12-1442481/polisi-beber-detik-detik-steven-bos-showroom-tewas-di-rumah-enji",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/21/tersangka-enji-dihadirkan-dalam-kasus-kematian-ss-1797829235952_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "336eedda758",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T12:26:56Z",
-   "title": "Lelah Hidup Miskin, Tiga Warga Batam Ajukan Suntik Mati Ke Pengadilan",
-   "summary": "Tiga warga Kota Batam mengajukan permohonan euthanasia atau suntik mati ke pengadilan. Perkaranya sedang bergulir.",
-   "url": "https://www.cnnindonesia.com/nasional/20261223191223-12-1442469/lelah-hidup-miskin-tiga-warga-batam-ajukan-suntik-mati-ke-pengadilan",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/23/tiga-warga-ajukan-suntik-mati-ke-pn-batam-1798026928119_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "ac183c58595",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T10:55:36Z",
-   "title": "Prabowo Bicara Soal Banyak 'Orang Jokowi' di Kabinetnya",
-   "summary": "Presiden Prabowo Subianto menanggapi anggapan 'orang Jokowi' dalam Kabinet Merah Putih, menegaskan pemilihan berdasarkan kemampuan, bukan afiliasi politik.",
-   "url": "https://www.cnbcindonesia.com/news/20261223154435-4-796843/prabowo-bicara-soal-banyak-orang-jokowi-di-kabinetnya",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/23/presiden-ri-prabowo-subianto-dalam-akad-massal-71000-unit-kpr-rumah-subsidi-dan-kur-perumahan-1-triliun-rupiah-4265-umkm-tangk-1798006215142_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "5c4eea4a48a",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T10:53:07Z",
-   "title": "Pertamina Pastikan Pasokan Avtur Aman Selama Nataru",
-   "summary": "Pertamina memastikan pasokan avtur aman dan fasilitas operasional siap di Bandara Soekarno-Hatta untuk mendukung penerbangan selama nataru.",
-   "url": "https://www.cnbcindonesia.com/news/20261223174854-4-796901/pertamina-pastikan-pasokan-avtur-aman-selama-nataru",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/12/dok-pertamina-1797072987968_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "34992827851",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T10:50:43Z",
-   "title": "Mendagri Tito Karnavian Ungkap Progres Normalisasi 137 Sungai Pascaben",
-   "summary": "Mendagri Tito Karnavian Ungkap Progres Normalisasi 137 Sungai Pascabencana Sumatra",
-   "url": "https://www.cnbcindonesia.com/news/20261223144659-8-796798/mendagri-tito-karnavian-ungkap-progres-normalisasi-137-sungai-pascaben",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/23/mendagri-tito-karnavian-ungkap-progres-normalisasi-137-sungai-pascabencana-sumatra-1798015468130_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "6cb7455da21",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T10:50:37Z",
-   "title": "KPK Ralat, Total LHKPN Terindikasi Korupsi Jadi 27 Orang",
-   "summary": "KPK meralat jumlah LHKPN terindikasi korupsi dari 23 menjadi 27 laporan. Temuan ini mencakup lonjakan harta tidak wajar pejabat daerah hingga Rp189 miliar.",
-   "url": "https://www.cnnindonesia.com/nasional/20261223171954-12-1442418/kpk-ralat-total-lhkpn-terindikasi-korupsi-jadi-27-orang",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/23/ilustrasi-lhkpn-1798021729154_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "283be29b9ed",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T10:50:24Z",
-   "title": "20 Negara Terbaik Untuk Tinggal - Pertamina Bawa Minyak Dari Malaysia",
-   "summary": "20 Negara Terbaik Untuk Tinggal - Pertamina Bawa Minyak Dari Malaysia",
-   "url": "https://www.cnbcindonesia.com/news/20261223154038-8-796849/20-negara-terbaik-untuk-tinggal--pertamina-bawa-minyak-dari-malaysia",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/23/20-negara-terbaik-untuk-tinggal-pertamina-bawa-minyak-dari-malaysia-1798022338640_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "6ca91c4e47d",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T10:50:00Z",
-   "title": "Anggaran Pendidikan untuk MBG Dipangkas pada 2027, Jadi Rp198 T",
-   "summary": "Pemerintah Indonesia memangkas anggaran pendidikan untuk program Makan Bergizi Gratis (MBG) sebesar 11% di APBN 2027.",
-   "url": "https://www.cnbcindonesia.com/news/20261223155450-4-796848/anggaran-pendidikan-untuk-mbg-dipangkas-pada-2027-jadi-rp198-t",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/10/15/sejumlah-siswa-di-jakarta-mengikuti-uji-coba-penyajian-makan-bergizi-gratis-mbg-dengan-sistem-prasmanan-di-sekolah-smp-kemala--1792067276079_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "0181bdbf805",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T10:47:07Z",
-   "title": "Perusahaan Migas Eropa Umumkan Lepas Proyek Migas di Laut Aceh RI",
-   "summary": "Perusahaan migas asal Inggris mengumumkan telah menandatangani perjanjian jual beli hak partisipasi di proyek migas Laut Andaman, Aceh.",
-   "url": "https://www.cnbcindonesia.com/news/20261223173835-4-796898/perusahaan-migas-eropa-umumkan-lepas-proyek-migas-di-laut-aceh-ri",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2024/05/13/skk-migas-dan-mubadala-energy-mengumumkan-penemuan-gas-kedua-yang-signifikan-di-blok-south-andaman-aceh_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "cdb00054c15",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T10:40:59Z",
-   "title": "Subsidi Bengkak, DEN Usul Harga BBM Subsidi Naik Sekitar Rp1.000/Liter",
-   "summary": "Anggota Dewan Energi Nasional (DEN) Muhammad Kholid Syeirazi harga BBM subsidi naik bertahap Rp1.000 - Rp2.000 per liter",
-   "url": "https://www.cnbcindonesia.com/news/20261223172750-4-796895/subsidi-bengkak-den-usul-harga-bbm-subsidi-naik-sekitar-rp1000-liter",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/08/20/petugas-melakukan-pengisian-bahan-bakar-minyak-bbm-jenis-pertalite-pada-spbu-pertamina-3410301-di-kawasan-menteng-jakarta-kami-1787226764865_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "eef5a7f1adc",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T10:40:00Z",
-   "title": "Tetangga RI Siaga Serangan, Minta Warga Stok Makanan-Tisu dan Uang Tunai",
-   "summary": "Pemerintah Selandia Baru mendorong warganya menyiapkan persediaan makanan dan uang tunai untuk tiga hari, sebagai antisipasi serangan siber besar.",
-   "url": "https://www.cnbcindonesia.com/news/20261223164107-4-796876/tetangga-ri-siaga-serangan-minta-warga-stok-makanan-tisu-uang-tunai",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/06/05/kota-wellington-selandia-baru-1780638221238_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "9f84d25f26e",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T10:33:08Z",
-   "title": "Kejagung Jawab Tudingan Kejanggalan Dakwaan Kasus Silva Malang",
-   "summary": "Kejagung menegaskan kasus enam korban penganiayaan lain dalam perkara siswi SMAN 7 Malang masuk lingkup berbeda dan tetap diproses hukum secara profesional.",
-   "url": "https://www.cnnindonesia.com/nasional/20261223171507-12-1442415/kejagung-jawab-tudingan-kejanggalan-dakwaan-kasus-silva-malang",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/02/11/kejagung-tahan-11-tersangka-kasus-korupsi-ekspor-cpo-dan-pome-1770766698354_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "143d0a176ea",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T10:27:40Z",
-   "title": "Tim Fasilitator Dialog Kendari Serahkan 3 Rekomendasi ke Pemerintah",
-   "summary": "Tim Fasilitator Dialog Kemanusiaan menyerahkan 3 rekomendasi ke pemerintah terkait peristiwa di Kendari dan Papua yang menimbulkan korban jiwa. Berikut isinya.",
-   "url": "https://www.cnnindonesia.com/nasional/20261223170512-20-1442413/tim-fasilitator-dialog-kendari-serahkan-3-rekomendasi-ke-pemerintah",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/23/tim-fasilitator-dialog-kendari-beri-3-rekomendasi-usai-peristiwa-di-kendari-dan-papua-1798019625421_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "87fb491a216",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T10:14:03Z",
-   "title": "ARMY Catat! Ini 19 Lokasi Parkir Konser BTS di GBK",
-   "summary": "Dinas Perhubungan DKI Jakarta siapkan 19 lokasi parkir untuk konser BTS di GBK, dengan kapasitas 13.709 mobil dan 10.434 motor. Transportasi umum disarankan.",
-   "url": "https://www.cnnindonesia.com/nasional/20261223165742-20-1442408/army-catat-ini-19-lokasi-parkir-konser-bts-di-gbk",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/05/27/bts-raih-penghargaan-ama-2026-1779863916473_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "99c579fd7fa",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T10:06:08Z",
-   "title": "Kejagung Jawab Hotman Tak Serahkan Dakwaan Kasus Silva ke Keluarga",
-   "summary": "Kejaksaan Agung menegaskan penyerahan salinan dakwaan ke pihak lain terkait kasus yang melibatkan anak harus disikapi secara hati-hati.",
-   "url": "https://www.cnnindonesia.com/nasional/20261223164028-12-1442400/kejagung-jawab-hotman-tak-serahkan-dakwaan-kasus-silva-ke-keluarga",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/23/sidang-lanjutan-kasus-perundungan-dan-pembunuhan-silva-1798014429087_169.jpeg?w=360&q=90"
    ]
   }
  ]
