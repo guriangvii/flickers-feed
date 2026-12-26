@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T14:42:38Z",
+ "generatedAt": "2026-12-26T19:08:03Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,62 @@
   }
  ],
  "posts": [
+  {
+   "id": "580cad9d8b3",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T15:55:45Z",
+   "title": "Pria Ancam Bunuh Diri Sambil Bawa Bayi di Makassar",
+   "summary": "Seorang pria di Makassar mengancam bunuh diri dengan bayi di atap rumah. Polisi berhasil melakukan negosiasi dan menyelamatkan mereka berdua.",
+   "url": "https://www.cnnindonesia.com/nasional/20261226210629-20-1443216/pria-ancam-bunuh-diri-sambil-bawa-bayi-di-makassar",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2021/09/20/ilustrasi-pria-depresi_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "7271bbd7732",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T15:10:12Z",
+   "title": "TMII dan Jasa Marga Hadirkan 'Wahana' Baru Selama Libur Nataru",
+   "summary": "TMII dan Jasa Marga adakan acara edukasi keselamatan berlalu lintas untuk anak-anak selama libur Nataru 2026-2027.",
+   "url": "https://www.cnnindonesia.com/nasional/20261226202942-20-1443213/tmii-dan-jasa-marga-hadirkan-wahana-baru-selama-libur-nataru",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/26/tmii-dan-jasa-marga-hadirkan-sukaria-bersama-travoy-1798278162083_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "f48c9b9e203",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T15:00:00Z",
+   "title": "Potret Putri Kim Jong Un Muncul ke Publik dengan Bermain Ski",
+   "summary": "Kim Jong Un resmikan resor ski megah di Korea Utara bersama keluarga. Putrinya, Ju Ae, kembali menjadi sorotan dengan bermain ski.",
+   "url": "https://www.cnbcindonesia.com/news/20261226155052-7-797343/potret-putri-kim-jong-un-muncul-ke-publik-dengan-bermain-ski",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/26/pemimpin-korea-utara-kim-jong-un-menyaksikan-putrinya-kim-ju-ae-bermain-ski-dalam-upacara-peresmian-resor-ski-dan-budaya-distr-1798275044554_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "48407150780",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T15:00:00Z",
+   "title": "Mantan Gubernur Bank Sentral Ditahan Kejaksaan, Diduga Korupsi Rp14 T",
+   "summary": "Mantan Gubernur Bank Sentral ditangkap karena dugaan penyelewengan dana. Kasus ini menjadi salah satu berita populer CNBC Indonesia.",
+   "url": "https://www.cnbcindonesia.com/news/20261226053927-4-797267/mantan-gubernur-bank-sentral-ditahan-kejaksaan-diduga-korupsi-rp14-t",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/10/26/mantan-gubernur-bank-sentral-hungaria-gyorgy-matolcsy-tiba-dengan-mobil-polisi-di-markas-besar-kepolisian-di-budapest-hungaria-1793005206685_169.jpeg?w=1200&q=90"
+   ]
+  },
   {
    "id": "90f1add0347",
    "sourceName": "CNN Indonesia",
@@ -2080,62 +2136,6 @@
    "category": "Global",
    "images": [
     "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6d66/live/b5ab7210-ff29-11f1-871c-55ca9bec1c4d.jpg"
-   ]
-  },
-  {
-   "id": "7f24c3364fd",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T00:00:18Z",
-   "title": "Utang Pemerintah Indonesia Tembus Rp10.000 Triliun",
-   "summary": "Utang pemerintah pusat Indonesia tembus Rp10.000 triliun pada 2026, dengan rasio terhadap PDB 41,26%.",
-   "url": "https://www.cnbcindonesia.com/news/20261223164333-4-796878/utang-pemerintah-indonesia-tembus-rp10000-triliun",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/06/22/6-cara-keluar-dari-utang-berbunga-tinggi-menurut-pakar-keuangan-1782120697096_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "3c3d424aea8",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T23:45:00Z",
-   "title": "Resmi, Tarif Listrik 13 Golongan Pelanggan PLN per 24 Desember 2026",
-   "summary": "PT PLN memastikan tarif listrik untuk 13 golongan pelanggan nonsubsidi tetap sama pada kuartal IV-2026, tanpa kenaikan atau penurunan.",
-   "url": "https://www.cnbcindonesia.com/news/20261224063506-4-796967/resmi-tarif-listrik-13-golongan-pelanggan-pln-per-24-desember-2026",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2024/12/17/ilustrasi-pelanggan-rumah-tangga-sedang-melakukan-pengisian-token-listrik-di-rumahnya-dok-pln_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "5093b133851",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T23:33:28Z",
-   "title": "Tok! AS-China Sepakat Tahan Tarif, Perang Dagang Ditunda 6 Bulan",
-   "summary": "AS dan China sepakat perpanjang gencatan senjata dagang selama enam bulan, meredakan ketegangan. Trump sebut hubungan baik dengan Xi kunci kesepakatan ini.",
-   "url": "https://www.cnbcindonesia.com/news/20261224063014-4-796965/tok-as-china-sepakat-tahan-tarif-perang-dagang-ditunda-6-bulan",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/16/g20-summit-1797401840628_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "7b9c40211e0",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T23:16:15Z",
-   "title": "Hujan Deras Picu Longsor di Wilayah Ini, Sedikitnya 54 Tewas-60 Hilang",
-   "summary": "Bencana longsor di selatan Peru menewaskan 54 orang dan 60 masih hilang. Cuaca ekstrem akibat El Nino memicu kerugian ekonomi dan kebutuhan energi meningkat.",
-   "url": "https://www.cnbcindonesia.com/news/20261224061148-4-796964/hujan-deras-picu-longsor-di-wilayah-ini-sedikitnya-54-tewas-60-hilang",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/21/peru-mudslide-aftermath-1797824276559_169.jpeg?w=1200&q=90"
    ]
   }
  ]
