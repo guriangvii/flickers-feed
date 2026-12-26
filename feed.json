@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T21:40:02Z",
+ "generatedAt": "2026-12-26T01:47:38Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,146 @@
   }
  ],
  "posts": [
+  {
+   "id": "59223e9702e",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T01:45:06Z",
+   "title": "Mensos Evaluasi Tata Kelola Sekolah Rakyat Usai Siswa Tewas di Sungai",
+   "summary": "Gus Ipul menekankan perlu penyelarasan persepsi lintas aktor mulai dari orang tua, kepala sekolah, hingga wali kelas dan siswa dalam pengawasan Sekolah Rakyat.",
+   "url": "https://www.cnnindonesia.com/nasional/20261226084156-20-1443032/mensos-evaluasi-tata-kelola-sekolah-rakyat-usai-siswa-tewas-di-sungai",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/06/07/menteri-sosial-saifullah-yusuf-1780804555417_169.png?w=360&q=90"
+   ]
+  },
+  {
+   "id": "2727a15f412",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T01:18:15Z",
+   "title": "13 Pendidik Sekolah Rakyat Banyuwangi Diberhentikan Sementara",
+   "summary": "Kementerian Sosial memberhentikan sementara 13 tenaga pendidik di Sekolah Rakyat Banyuwangi menyusul insiden siswa RAP (10) tewas tenggelam.",
+   "url": "https://www.cnnindonesia.com/nasional/20261226081154-20-1443029/13-pendidik-sekolah-rakyat-banyuwangi-diberhentikan-sementara",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/11/09/konferensi-pers-dua-tahun-perlindungan-sosial-1794213936714_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "ad51eec1471",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T00:45:06Z",
+   "title": "Resmi! Harga BBM di SPBU Pertamina-Shell-BP, Berlaku 26 Desember 2026",
+   "summary": "Daftar harga BBM di SPBU Pertamina, Shell hingga BP pada 26 Desember 2026",
+   "url": "https://www.cnbcindonesia.com/news/20261226064218-4-797274/resmi-harga-bbm-di-spbu-pertamina-shell-bp-berlaku-26-desember-2026",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/04/18/sejumlah-kendaraan-mengisi-bahan-bakar-minyak-bbm-di-salah-satu-spbu-pertamina-di-bekasi-jawa-barat-sabtu-1842026-1776488729012_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "1521faf871c",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T00:41:33Z",
+   "title": "Menhan Hadiri Perayaan Natal Bersama Keluarga TNI, Polri, Warga Papua",
+   "summary": "Menhan Sjafrie Sjamsoeddin menghadiri perayaan Natal Bersama keluarga besar TNI, Polri, pemda, dan masyarakat Papua Barat di Manokwari, Jumat (25/12).",
+   "url": "https://www.cnnindonesia.com/nasional/20261226070402-20-1443025/menhan-hadiri-perayaan-natal-bersama-keluarga-tni-polri-warga-papua",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/26/acara-perayaan-natal-bersama-menhan-sjafrie-sjamsoeddin-1798245611548_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "68d5df20063",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T00:30:01Z",
+   "title": "Shuttle Bus Gratis Konser BTS Jakarta, Cek Lokasi dan Jam Operasionalnya",
+   "summary": "Lokasi dan jam operasional Shuttle Bus gratis konser BTS",
+   "url": "https://www.cnbcindonesia.com/news/20261226063541-4-797273/shuttle-bus-gratis-konser-bts-jakarta-cek-lokasi-jam-operasionalnya",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2019/05/03/6946a5ac-8618-47bd-adc3-24b3629a4771_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "76640478549",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T00:10:47Z",
+   "title": "Pandan View Mandeh Sumbar Longsor, 25 Kendaraan Tertimbun",
+   "summary": "Longsor terjadi di kawasan wisata Pandan View di Mandeh, Kencamatan Koto XI Tarusan, Kabupaten Pesisir Selatan, Sumatra Barat, Jumat (25/12).",
+   "url": "https://www.cnnindonesia.com/nasional/20261226070559-20-1443026/pandan-view-mandeh-sumbar-longsor-25-kendaraan-tertimbun",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/01/24/ilustrasi-tanah-longsor-1769227133764_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "5d36e79faed",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T23:45:01Z",
+   "title": "AS Mendadak Dilanda Covid-19 dan RSV Selama Libur Nataru, Ada Apa?",
+   "summary": "Amerika Serikat (AS) dilanda tiga penyakit pernafasan sekaligus, kenapa?",
+   "url": "https://www.cnbcindonesia.com/news/20261226061546-4-797271/as-mendadak-dilanda-covid-19-rsv-selama-libur-nataru-ada-apa",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2022/01/15/virus-outbreak-washington-2_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "4bc0e1bc206",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T23:30:01Z",
+   "title": "Wabah Campak Tiba-Tiba Merebak, 73 Orang Sampai Dikarantina",
+   "summary": "Sebanyak 73 orang harus menjalani karantina di rumah di Basel, Swiss",
+   "url": "https://www.cnbcindonesia.com/news/20261226060356-4-797270/wabah-campak-tiba-tiba-merebak-73-orang-sampai-dikarantina",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/03/20/ilustrasi-sakit-campak-1773986959122_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "ad7576e6c27",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T23:15:02Z",
+   "title": "Darurat! 5 Negara Imbau Warganya Punya Uang Cash dan Simpan Makanan",
+   "summary": "Sejumlah negara siapkan darurat sipil atas serangan siber",
+   "url": "https://www.cnbcindonesia.com/news/20261226053908-4-797268/darurat-5-negara-imbau-warganya-punya-uang-cash-simpan-makanan",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/16/suasana-supermarket-woolworths-menyusul-gangguan-pasokan-yang-disebabkan-oleh-serangan-siber-terhadap-woolworths-group-di-sydn-1797418830432_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "2f707dbd248",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-25T22:20:10Z",
+   "title": "Rumah Korban Kebakaran di Badui Dibangun Sesuai Aturan Adat",
+   "summary": "Sebanyak 21 rumah warga Badui yang hangus terbakar di Kampung Cipaler, Lebak, kini dibangun kembali dengan semangat gotong royong.",
+   "url": "https://www.cnnindonesia.com/nasional/20261225150210-20-1442918/rumah-korban-kebakaran-di-badui-dibangun-sesuai-aturan-adat",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/11/20/kebakaran-puluhan-rumah-warga-badui-luar-1795180973151_169.jpeg?w=360&q=90"
+   ]
+  },
   {
    "id": "2797a393dfd",
    "sourceName": "CNN Indonesia",
@@ -1996,146 +2136,6 @@
    "category": "Nasional",
    "images": [
     "https://akcdn.detik.net.id/visual/2026/12/23/sidang-lanjutan-kasus-perundungan-dan-pembunuhan-silva-1798014429087_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "f26c8fe0603",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T09:54:54Z",
-   "title": "Ibunda Protes Jaksa Tak Lampirkan Bukti Chat Rencana Pembunuhan Silva",
-   "summary": "Keluarga korban Silva Nur Intania mempertanyakan bukti chat di grup WhatsApp terdakwa yang tidak dilampirkan dalam dakwaan.",
-   "url": "https://www.cnnindonesia.com/nasional/20261223162539-12-1442395/ibunda-protes-jaksa-tak-lampirkan-bukti-chat-rencana-pembunuhan-silva",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/23/keluarga-silva-soroti-baju-abu-abu-hijab-hingga-sandal-kembar-terdakwa-1798014171336_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "4ad2918f79c",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T09:44:27Z",
-   "title": "Keluarga Silva Soroti Pakaian Para Terdakwa Kompak seperti Seragam",
-   "summary": "Keluarga Silva Nur Intania Putri mempertanyakan keseragaman kostum empat terdakwa di sidang pembunuhan. Pengacara curiga ada campur tangan pihak tertentu.",
-   "url": "https://www.cnnindonesia.com/nasional/20261223161751-12-1442399/keluarga-silva-soroti-pakaian-para-terdakwa-kompak-seperti-seragam",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/23/keluarga-silva-soroti-baju-abu-abu-hijab-hingga-sandal-kembar-terdakwa-1798014171259_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "4b734c867de",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T09:11:51Z",
-   "title": "829.908 Kendaraan Tinggalkan Jakarta Jelang Libur Natal 2026",
-   "summary": "Jasa Marga mencatat 829.908 kendaraan keluar Jakarta pada 18-22 Desember 2026. Puncak arus libur Natal diprediksi terjadi hari ini.",
-   "url": "https://www.cnnindonesia.com/nasional/20261223160207-20-1442365/829908-kendaraan-tinggalkan-jakarta-jelang-libur-natal-2026",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/03/25/puncak-arus-balik-mudik-di-tol-cikampek-1774407512283_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "ce5d3967581",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T07:23:58Z",
-   "title": "Front Persaudaraan Islam resmi terdaftar sebagai ormas — Ada apa di balik kembalinya FPI?",
-   "summary": "Keputusan pemerintah menghidupkan kembali ormas FPI yang kini berganti nama menjadi Front Persaudaraan Islam diduga dilatari oleh kepentingan politik Prabowo Subianto, kata pakar.",
-   "url": "https://www.bbc.com/indonesia/articles/ck4ggdy4lyqno?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/01bc/live/72557600-fe9d-11f1-a986-a1980be45793.jpg"
-   ]
-  },
-  {
-   "id": "4133af70758",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T05:53:29Z",
-   "title": "Kecelakaan atau sabotase Rusia? Berbagai teori di balik ledakan pabrik bahan peledak di Serbia",
-   "summary": "Penyelidikan atas ledakan di pabrik bahan peledak di Serbia pada 12 Desember, yang menewaskan sedikitnya 16 orang, melukai hampir 1.800 orang, serta menghancurkan atau merusak lebih dari 2.000 bangunan, baru saja dimulai. Namun, banyak…",
-   "url": "https://www.bbc.com/indonesia/articles/cklyy2g6ypq1o?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/58c6/live/3fd9f0f0-f891-11f1-8c6e-a14b8e065084.jpg"
-   ]
-  },
-  {
-   "id": "3651332c7f8",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T03:32:50Z",
-   "title": "Video: Jurus Bulog Amankan Stok Beras Hadapi Momen Natal dan Tahun Baru",
-   "summary": "Menjelang perayaan Natal 2026 dan Tahun Baru 2027, Perum Bulog memastikan ketersediaan dan stabilitas harga pangan tetap terjaga",
-   "url": "https://www.cnbcindonesia.com/news/20261223084011-8-796592/video-jurus-bulog-amankan-stok-beras-hadapi-momen-natal-tahun-baru",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/23/jurus-bulog-amankan-stok-beras-hadapi-momen-natal-tahun-baru-1797993765705_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "99ae3eeba33",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T03:27:00Z",
-   "title": "Polisi: Alasan Jonathan Frizzy Pakai Narkoba karena Masalah Keluarga",
-   "summary": "Artis Jonathan Frizzy alias Ijonk kembali ditangkap karena masih mengonsumsi narkoba setelah bebas dari penjara.",
-   "url": "https://www.cnnindonesia.com/nasional/20261223101819-12-1442139/polisi-alasan-jonathan-frizzy-pakai-narkoba-karena-masalah-keluarga",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/01/07/jonathan-frizzy-bebas-dari-penjara-1767767223448_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "2606eece6b8",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T03:25:00Z",
-   "title": "Target Setoran PNBP dari STNK, SIM-BPKB Turun 12% dalam APBN 2027",
-   "summary": "Target setoran PNBP dari layanan kepolisian dalam APBN 2027 turun 12,4% dibanding 2026.",
-   "url": "https://www.cnbcindonesia.com/news/20261223095341-4-796634/target-setoran-pnbp-dari-stnk-sim-bpkb-turun-12-dalam-apbn-2027",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/11/02/petugas-cek-fisik-menggesek-nomor-rangka-motor-untuk-kelengkapan-pembayaran-pajak-kendaraan-bermotor-di-kantor-samsat-jakarta--1793606797328_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "811cb029d47",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T03:23:56Z",
-   "title": "PDIP Usulkan Komite Pengawas Ad Hoc KPU dari Unsur Partai",
-   "summary": "Anggota Komisi II DPR dari Fraksi PDIP Deddy Yevry Sitorus mengusulkan pembentukan Komite Pengawas Ad Hoc dari unsur partai untuk mengawasi kerja-kerja KPU.",
-   "url": "https://www.cnnindonesia.com/nasional/20261223101836-32-1442140/pdip-usulkan-komite-pengawas-ad-hoc-kpu-dari-unsur-partai",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2025/12/20/ketua-bidang-pemenangan-pemilu-eksekutif-dpp-pdip-deddy-yevri-hanteru-sitorus-1766221519534_169.png?w=360&q=90"
-   ]
-  },
-  {
-   "id": "857ce0ca210",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-23T03:22:31Z",
-   "title": "Terbaru! Bea Cukai Sita 2.700 Balpres Ilegal Rp21,7 M di Tanjung Priok",
-   "summary": "DJBC mencatat 577 penindakan impor ilegal pakaian bekas hingga Desember 2026, meningkat 68%. Total barang bukti mencapai 12.200 ton, nilai Rp21,7 miliar.",
-   "url": "https://www.cnbcindonesia.com/news/20261223101426-4-796646/terbaru-bea-cukai-sita-2700-balpres-ilegal-rp217-m-di-tanjung-priok",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/23/sejumlah-tumpukan-barang-bukti-impor-ilegal-jelang-konferensi-pers-penindakan-impor-ilegal-balpres-tahun-2026-di-aula-merauke--1797993576262_169.jpeg?w=1200&q=90"
    ]
   }
  ]
