@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T20:02:15Z",
+ "generatedAt": "2026-12-27T23:45:52Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,118 @@
   }
  ],
  "posts": [
+  {
+   "id": "60df0f5dd75",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T23:37:33Z",
+   "title": "FOTO: Enji Tersangka Kepemilikan Senpi Hingga Yaqut Divonis Penjara",
+   "summary": "Penetapan Henry Baskoro Hendarso alias Enji sebagai tersangka kepemilikan senpi ilegal hingga Vonis Eks Menag Yaqut Cholil mewarnai pemberitaan pekan lalu.",
+   "url": "https://www.cnnindonesia.com/nasional/20261227183744-22-1443400/foto-enji-tersangka-kepemilikan-senpi-hingga-yaqut-divonis-penjara",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/27/banjir-rendam-ribuan-rumah-di-sarolangun-jambi-1798370382609_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "f66b7d24627",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T23:30:00Z",
+   "title": "Potret Chaos \"Perang Saudara\" di Israel, Tel Aviv Lumpuh",
+   "summary": "Demo pro-Netanyahu di Tel Aviv berujung bentrokan dengan polisi dan pemblokiran jalan, setelah ia menyerukan aksi menentang pemerintahan baru Israel.",
+   "url": "https://www.cnbcindonesia.com/news/20261227202853-7-797528/potret-chaos-perang-saudara-di-israel-tel-aviv-lumpuh",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/27/petugas-penegak-hukum-menunggang-kuda-saat-berlangsungnya-aksi-protes-menentang-pemerintahan-baru-yang-dipimpin-oleh-perdana-m-1798380248198_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "fc7919e8349",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T23:16:28Z",
+   "title": "Kajian MUI soal LDII Sesat: Anggap Umat di Luar Kelompok Kafir dan Najis",
+   "summary": "MUI menetapkan LDII sebagai kelanjutan ajaran Islam Jamaah yang sesat. Keputusan ini diambil setelah 20 tahun penanganan dan kajian mendalam.",
+   "url": "https://www.cnnindonesia.com/nasional/20261227223624-20-1443449/kajian-mui-soal-ldii-sesat-anggap-umat-di-luar-kelompok-kafir-najis",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2023/03/21/lembaga-dakwah-islam-indonesia-ldii_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "761d0e7dc80",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T23:06:05Z",
+   "title": "Tok! Profesor Kimia Raup 82% Suara, Resmi Terpilih Jadi Presiden Baru",
+   "summary": "Radomir Saicic menang pemilihan presiden Serbia dengan 82,87% suara di tengah boikot oposisi. Partisipasi pemilih rendah, hanya 33,2%.",
+   "url": "https://www.cnbcindonesia.com/news/20261228060128-4-797555/tok-profesor-kimia-raup-82-suara-resmi-terpilih-jadi-presiden-baru",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/28/serbia-electionpresident-1798412746115_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "023035ca6f9",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T23:00:10Z",
+   "title": "ARMY Kena Tipu Tiket BTS Usai Bayar Rp177,6 Juta Lewat COD",
+   "summary": "Polisi ungkap penipuan tiket konser BTS oleh pelaku VN, merugikan fans hingga Rp177,6 juta.",
+   "url": "https://www.cnnindonesia.com/nasional/20261227183246-12-1443397/army-kena-tipu-tiket-bts-usai-bayar-rp1776-juta-lewat-cod",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/26/jasa-make-up-penggemar-bts-1798275191465_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "4e5803c0c66",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T22:36:26Z",
+   "title": "Konser Berakhir Tragis, Sedikitnya 21 Tewas Berdesakan Masuk Stadion",
+   "summary": "Konser rapper Tiakola di Kamerun berakhir tragis dengan 21 orang tewas akibat berdesak-desakan. 31 lainnya terluka saat penonton berusaha masuk.",
+   "url": "https://www.cnbcindonesia.com/news/20261228053332-4-797553/konser-berakhir-tragis-sedikitnya-21-tewas-berdesakan-masuk-stadion",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/27/para-penonton-mencari-barang-barang-pribadi-mereka-di-pintu-masuk-stade-militaire-de-yaounde-tempat-terjadinya-peristiwa-berde-1798384406858_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "0a596eb5245",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T22:00:00Z",
+   "title": "Potret Natal Berujung Tragedi, Panti Jompo Kebakaran-14 Tewas",
+   "summary": "Kebakaran panti jompo di Santa Catarina, Brasil, saat Natal menewaskan sedikitnya 14 orang. Tujuh penghuni berhasil diselamatkan.",
+   "url": "https://www.cnbcindonesia.com/news/20261227200608-7-797521/potret-natal-berujung-tragedi-panti-jompo-kebakaran-14-tewas",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/27/kursi-roda-yang-hangus-dan-puing-puing-tergeletak-di-luar-sebuah-panti-jompo-tempat-setidaknya-14-orang-tewas-dalam-kebakaran--1798376617233_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "e3a759c159c",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T21:00:13Z",
+   "title": "Korlantas Polri: Angka Kecelakaan selama Nataru Turun 12,77 Persen",
+   "summary": "Korlantas Polri mencatat penurunan kecelakaan lalu lintas 12,77% dan korban meninggal 19,61% selama Nataru 2026-2027.",
+   "url": "https://www.cnnindonesia.com/nasional/20261227213752-12-1443443/korlantas-polri-angka-kecelakaan-selama-nataru-turun-1277-persen",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/24/kepadatan-arus-mudik-natal-2026-1798098046447_169.jpeg?w=360&q=90"
+   ]
+  },
   {
    "id": "c61c5edb529",
    "sourceName": "CNN Indonesia",
@@ -2028,118 +2140,6 @@
    "category": "Nasional",
    "images": [
     "https://akcdn.detik.net.id/visual/2024/09/06/koordinator-subkomisi-pemajuan-ham-komnas-ham-anis-hidayah_169.png?w=360&q=90"
-   ]
-  },
-  {
-   "id": "0f7985bb12c",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-25T01:55:00Z",
-   "title": "Dana Dikembalikan 100%, Konsumen LRT City Apresiasi Danantara",
-   "summary": "Popy Titi Purnama S menerima pengembalian dana penuh untuk hunian LRT City Ciracas. Ia mengapresiasi BP BUMN dan Danantara Indonesia atas komitmen mereka.",
-   "url": "https://www.cnbcindonesia.com/news/20261225085112-4-797147/dana-dikembalikan-100-konsumen-lrt-city-apresiasi-danantara",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/08/13/kepala-bp-bumn-sekaligus-coo-danantara-dony-oskaria-bersama-manahemen-pt-adhi-karya-persero-tbk-adhi-membahas-perkembangan-dan-1786582916841_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "e04af54eb3f",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-25T01:35:00Z",
-   "title": "60 Warga Gaza Tewas Usai Eisenkot Pimpin Israel, 38 Wafat Jelang Natal",
-   "summary": "Serangan Israel di Gaza terus berlanjut, menewaskan 60 warga Palestina sejak awal Desember.",
-   "url": "https://www.cnbcindonesia.com/news/20261225080712-4-797140/60-warga-gaza-tewas-usai-eisenkot-pimpin-israel-38-wafat-jelang-natal",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/01/israel-palestiniansgaza-1796130730897_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "6cca341355c",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-25T01:34:22Z",
-   "title": "Pertamina dan PLN Kerja Sama Kembangkan PLTP Berkapasitas 45 MW",
-   "summary": "PT Pertamina dan PLN sinergi untuk kembangkan dua PLTP berkapasitas total 45 MW. Proyek ini dukung ketahanan energi dan transisi ke energi terbarukan.",
-   "url": "https://www.cnbcindonesia.com/news/20261225083024-4-797143/pertamina-pln-kerja-sama-kembangkan-pltp-berkapasitas-45-mw",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/25/pertamina-1798161751504_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "f34d099120a",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-25T01:31:14Z",
-   "title": "Pohon Natal karhutla hingga dekorasi sawit di sejumlah gereja – 'Keprihatinan atas kegelapan di sekitar kita'",
-   "summary": "Sejumlah gereja di Indonesia memasang ornamen khas Natal bertema bencana ekologi hingga persoalan sosial. Ini sesuai tema nasional Natal 2026 yaitu 'cahaya terang dalam gelap'. Pimpinan umat Kristen menyebutnya sebagai bentuk ungkapan…",
-   "url": "https://www.bbc.com/indonesia/articles/cmrlln95x4yjo?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/edf5/live/aacc8bc0-ffa3-11f1-83aa-1be806eb3ef7.jpg"
-   ]
-  },
-  {
-   "id": "3cd4c678b06",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-25T01:30:00Z",
-   "title": "Jakarta Bebas Ganjil Genap Saat Natal dan Tahun Baru, Catat Tanggalnya",
-   "summary": "Pemerintah DKI Jakarta hapus kebijakan ganjil genap selama libur Natal dan Tahun Baru 2026-2027.",
-   "url": "https://www.cnbcindonesia.com/news/20261225044921-4-797123/jakarta-bebas-ganjil-genap-saat-natal-tahun-baru-catat-tanggalnya",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2021/10/22/infografis-pembatasan-lalu-lintas-ganjil-genap-jakarta_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "4b126a710c1",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-25T01:25:00Z",
-   "title": "Umat Kristiani Palestina Rayakan Natal di Tengah Pembatasan Israel",
-   "summary": "Ratusan warga Palestina rayakan Natal di Betlehem meski dalam kesulitan. Parade musik dan pesan solidaritas untuk Gaza mengisi suasana",
-   "url": "https://www.cnbcindonesia.com/news/20261225081345-4-797142/umat-kristiani-palestina-rayakan-natal-di-tengah-pembatasan-israel",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/24/seorang-pemilik-toko-asal-palestina-menghias-pohon-natal-sembari-berdiri-di-dekat-figur-sinterklas-saat-para-pemilik-toko-di-p-1798113229790_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "d0ad9c4c47a",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-25T00:30:00Z",
-   "title": "Gencatan Senjata Natal Rusia-Ukraina Memanas, Putin dan Zelensky Ribut",
-   "summary": "Ukraina dan Rusia memulai gencatan senjata Natal, namun saling tuduh pelanggaran. Meski tenang, serangan tetap terjadi.",
-   "url": "https://www.cnbcindonesia.com/news/20261225054026-4-797127/gencatan-senjata-natal-rusia-ukraina-memanas-putin-zelensky-ribut",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2023/02/25/1-tahun-neraka-perang-rusia-ke-ukraina-1_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "573f1cbdc53",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-25T00:10:33Z",
-   "title": "KPK Gadungan Ditangkap di Madiun, 4 ASN Jadi Korban",
-   "summary": "Penyidik KPK ungkap kasus penipuan \"KPK Gadungan\" di Pemkot Madiun. Empat ASN jadi korban, uang puluhan juta disita. Waspada terhadap penipuan!",
-   "url": "https://www.cnnindonesia.com/nasional/20261225060631-12-1442785/kpk-gadungan-ditangkap-di-madiun-4-asn-jadi-korban",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2020/02/17/be4b69e1-b754-48ab-a590-1a0a6d30d53a_169.jpeg?w=360&q=90"
    ]
   }
  ]
