@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T15:39:22Z",
+ "generatedAt": "2026-12-27T20:02:15Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,76 @@
   }
  ],
  "posts": [
+  {
+   "id": "c61c5edb529",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T19:01:19Z",
+   "title": "72 Napi Risiko Tinggi Asal Kaltim Dipindah ke Nusakambangan",
+   "summary": "Ditjenpas memindahkan 72 narapidana berisiko tinggi dari Kalimantan Timur ke Lapas Nusakambangan. Pemindahan berdasarkan asesmen keamanan dan ketertiban.",
+   "url": "https://www.cnnindonesia.com/nasional/20261227202135-12-1443432/72-napi-risiko-tinggi-asal-kaltim-dipindah-ke-nusakambangan",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2025/10/16/ammar-zoni-dan-sejumlah-tahanan-digiring-ke-nusakambangan-1760581483396_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "e0a14a79322",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T18:00:07Z",
+   "title": "Longsor di Mamuju Sulbar, Akses Jalan Terputus",
+   "summary": "Hujan deras disertai angin kencang memicu tanah longsor di Desa Tapandullu, Kecamatan Simboro dan Kepulauan, Kabupaten Mamuju, Sulawesi Barat.",
+   "url": "https://www.cnnindonesia.com/nasional/20261227203202-20-1443433/longsor-di-mamuju-sulbar-akses-jalan-terputus",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/19/jalan-antar-provinsi-tertimbun-material-longsor-1797667156983_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "fe570e998e9",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T17:01:08Z",
+   "title": "Kantor DPRP Papua Terbakar, Ruang Server CCTV Hangus",
+   "summary": "Polda Papua selidiki kebakaran di Kantor DPRP yang menghanguskan ruang server CCTV. Tidak ada korban jiwa, namun kerusakan signifikan terjadi.",
+   "url": "https://www.cnnindonesia.com/nasional/20261227225508-20-1443450/kantor-dprp-papua-terbakar-ruang-server-cctv-hangus",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2024/03/30/ilustrasi-ledakan-3_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "8750249b6ed",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T16:00:36Z",
+   "title": "Gunung Karangetang Sulut Erupsi, Lontarkan Lava Pijar Ratusan Meter",
+   "summary": "Gunung Karangetang di Sulawesi Utara erupsi lontarkan lava pijar setinggi 400m. Masyarakat diminta waspada dan hindari zona bahaya.",
+   "url": "https://www.cnnindonesia.com/nasional/20261227222134-20-1443446/gunung-karangetang-sulut-erupsi-lontarkan-lava-pijar-ratusan-meter",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2015/05/13/de135324-f43e-4784-9cb6-60d1b11dcaaf_169.jpg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "9a11790daa1",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T15:40:18Z",
+   "title": "Libur Nataru, IKN Diserbu 97.880 Wisatawan",
+   "summary": "Otorita IKN mencatat 97 ribu kunjungan wisatawan selama libur Nataru 2026-2027. Berbagai kegiatan menarik dan fasilitas baru disediakan untuk pengunjung.",
+   "url": "https://www.cnnindonesia.com/nasional/20261227203432-20-1443435/libur-nataru-ikn-diserbu-97880-wisatawan",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/27/jumlah-pengunjung-ikn-periode-libur-akhir-tahun-1798344417466_169.jpeg?w=360&q=90"
+   ]
+  },
   {
    "id": "583f27bf521",
    "sourceName": "CNBC Indonesia",
@@ -2070,76 +2140,6 @@
    "category": "Nasional",
    "images": [
     "https://akcdn.detik.net.id/visual/2020/02/17/be4b69e1-b754-48ab-a590-1a0a6d30d53a_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "cb929de802a",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-25T00:10:01Z",
-   "title": "Kejagung Mutasi 30 Pejabat Termasuk Kajati-Wakajati Jatim",
-   "summary": "Jaksa Agung Burhanuddin melakukan rotasi 30 pejabat Kejagung, termasuk Kajati Jawa Timur. Mutasi ini untuk penyegaran organisasi dan penegakan hukum.",
-   "url": "https://www.cnnindonesia.com/nasional/20261225065643-12-1442788/kejagung-mutasi-30-pejabat-termasuk-kajati-wakajati-jatim",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2024/06/03/ilustrasi-gedung-kejaksaan-agung-6_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "af299900cbc",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T20:00:12Z",
-   "title": "Alissa Wahid Besuk Mahasiswa Tersangka Demo 10 November di Polda DIY",
-   "summary": "Alissa Wahid dan sejumlah aktivis mengunjungi mahasiswa tersangka kericuhan demo 10 November yang masih ditahan di Polda DIY karena jadi tersangka.",
-   "url": "https://www.cnnindonesia.com/nasional/20261224210635-20-1442768/alissa-wahid-besuk-mahasiswa-tersangka-demo-10-november-di-polda-diy",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/24/alissa-wahid-1798104244566_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "9529f0eb18d",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T19:00:23Z",
-   "title": "FOTO: Akses Darat Kawasan Wisata Mandeh Sumbar Putus Diterjang Longsor",
-   "summary": "Longsor di kawasan wisata Mandeh Sumatera Barat, membuat akses darat ke kawasan itu terputus.",
-   "url": "https://www.cnnindonesia.com/nasional/20261224175148-22-1442729/foto-akses-darat-kawasan-wisata-mandeh-sumbar-putus-diterjang-longsor",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/24/akses-darat-kawasan-wisata-mandeh-sumbar-putus-total-1798109502674_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "e76b86098d9",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T17:00:06Z",
-   "title": "Momen Nataru, Puluhan Penumpang Soetta Terdeteksi Cekal-Buron Interpol",
-   "summary": "Ditjen Imigrasi menahan 47 penumpang di Bandara Soetta selama periode libur Nataru. Mereka terindikasi cekal dan buronan Interpol.",
-   "url": "https://www.cnnindonesia.com/nasional/20261224202720-12-1442758/momen-nataru-puluhan-penumpang-soetta-terdeteksi-cekal-buron-interpol",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2021/12/18/bandara-soetta-dipadati-penumpang-7_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "58cd19bf806",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T16:30:17Z",
-   "title": "Menko Polkam, Panglima TNI-Kapolri Pastikan Natal Berjalan Lancar",
-   "summary": "Dudung Abdurachman bersama Panglima TNI dan Kapolri mengunjungi Gereja Immanuel untuk memastikan ibadah Natal berlangsung aman dan nyaman.",
-   "url": "https://www.cnnindonesia.com/nasional/20261224222313-20-1442776/menko-polkam-panglima-tni-kapolri-pastikan-natal-berjalan-lancar",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/24/pramono-harap-natal-berjalan-aman-dan-nyaman-1798104916016_169.jpeg?w=360&q=90"
    ]
   }
  ]
