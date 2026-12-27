@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T01:59:43Z",
+ "generatedAt": "2026-12-27T08:38:56Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,258 @@
   }
  ],
  "posts": [
+  {
+   "id": "db1d7557986",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T08:36:11Z",
+   "title": "Korban Penipuan Tiket BTS Capai 118 Orang, Total Kerugian Rp1,52 M",
+   "summary": "Polisi mengusut tiga kasus terkait dugaan tindak pidana penipuan tiket konser boygroup asal Korea Selatan, Bangtan Boys (BTS).",
+   "url": "https://www.cnnindonesia.com/nasional/20261227153102-12-1443350/korban-penipuan-tiket-bts-capai-118-orang-total-kerugian-rp152-m",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/26/jasa-make-up-penggemar-bts-1798275172720_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "9594eba4024",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T08:20:12Z",
+   "title": "Rumah-rumah Kim Jong Un direnovasi, disebut \"demi kenyamanan sang diktator\" dan \"kesalahan yang mahal\"",
+   "summary": "Setidaknya tujuh dari sekitar dua lusin kompleks milik Kim Jong Un mengalami renovasi antara Mei dan Juni, menurut analisis BBC.",
+   "url": "https://www.bbc.com/indonesia/articles/cqgll2p5lxk8o?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc6d/live/df002c40-f926-11f1-8195-9b194497d3ab.jpg"
+   ]
+  },
+  {
+   "id": "f5f430e4655",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T08:20:08Z",
+   "title": "Arus Balik Natal, 48 Ribu Penumpang KA Tiba di Jakarta",
+   "summary": "PT KAI Daop 1 Jakarta mencatat 48.088 penumpang KAJJ tiba pada 27 Desember 2026, meningkat 9,9% dari hari sebelumnya, menandai arus balik libur Natal.",
+   "url": "https://www.cnnindonesia.com/nasional/20261227144807-20-1443337/arus-balik-natal-48-ribu-penumpang-ka-tiba-di-jakarta",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/19/penumpang-padati-stasiun-pasar-senen-untuk-mudik-dan-liburan-nataru-1797655527572_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "7413b06b591",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T07:50:12Z",
+   "title": "Sejarah LDII yang Dinyatakan Sesat oleh MUI",
+   "summary": "Majelis Ulama Indonesia (MUI) menyatakan ajaran LDII menyesatkan. MUI juga memberlakukan Fatwa 1978 terkait Islam Jamaah.",
+   "url": "https://www.cnnindonesia.com/nasional/20261227142036-20-1443334/sejarah-ldii-yang-dinyatakan-sesat-oleh-mui",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2023/03/21/lembaga-dakwah-islam-indonesia-ldii_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "9d70100ecc1",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T07:45:22Z",
+   "title": "Korlantas Polri Prediksi Arus Balik Natal 2026 Terjadi Minggu Siang",
+   "summary": "Korlantas Polri memprediksi arus balik libur Natal 2026 meningkat mulai 27 Desember. Penerapan contraflow di Tol Jakarta-Cikampek disiapkan untuk antisipasi.",
+   "url": "https://www.cnnindonesia.com/nasional/20261227143422-20-1443335/korlantas-polri-prediksi-arus-balik-natal-2026-terjadi-minggu-siang",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/24/kepadatan-arus-mudik-nataru-di-tol-jakarta-cikampek-1798098046362_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "0734a114eae",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T07:30:00Z",
+   "title": "Dukung Swasembada Energi, PLN Operasikan Transmisi Palu 3-Tambu",
+   "summary": "PT PLN mengoperasikan SUTT 150 kV Palu 3-Tambu dan GI 150 kV Tambu untuk optimalkan pasokan listrik, kurangi konsumsi BBM, dan dukung swasembada energi.",
+   "url": "https://www.cnbcindonesia.com/news/20261227141506-4-797494/dukung-swasembada-energi-pln-operasikan-transmisi-palu-3-tambu",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/27/pln-1798355945751_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "fef3e4c9291",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T07:14:00Z",
+   "title": "PLN Percepat Penyelesaian Proyek Gas Insulated Switchgear",
+   "summary": "PT PLN membangun Gas Insulated Switchgear (GIS) di Sentul Baru, Bogor, untuk meningkatkan kapasitas dan keandalan pasokan listrik.",
+   "url": "https://www.cnbcindonesia.com/news/20261227140758-4-797493/pln-percepat-penyelesaian-proyek-gas-insulated-switchgear",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/27/pln-1798355621051_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "6e48b40deb0",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T07:00:04Z",
+   "title": "Video: BI Sebut Pertumbuhan Ekonomi Jabar 2027 Bisa 6%, Ini Syaratnya",
+   "summary": "BI Ramal Pertumbuhan Ekonomi Jawa Barat 2027 Bisa 6%, Ini Syaratnya",
+   "url": "https://www.cnbcindonesia.com/news/20261218122723-8-795378/video-bi-sebut-pertumbuhan-ekonomi-jabar-2027-bisa-6-ini-syaratnya",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/18/bi-ramal-pertumbuhan-ekonomi-jawa-barat-2027-bisa-6-ini-syaratnya-1797573142624_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "361ce92623a",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T07:00:00Z",
+   "title": "Prabowo Blak-blakan Sebut Pemimpin Dunia Khawatir Perang Dunia III",
+   "summary": "Prabowo menekankan kewaspadaan nasional menghadapi ketegangan global.",
+   "url": "https://www.cnbcindonesia.com/news/20261226050827-4-797265/prabowo-blak-blakan-sebut-pemimpin-dunia-khawatir-perang-dunia-iii",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/02/02/presiden-prabowo-dalam-acara-rapat-koordinasi-nasional-rakornas-pemerintah-pusat-dan-daerah-tahun-2026-di-sentul-international-1770015226848_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "002f454b819",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T06:45:48Z",
+   "title": "718 Orang Berhasil Dievakuasi dari Insiden KMP Tribuana 1",
+   "summary": "Sebanyak 718 orang dievakuasi dari KMP Tribuana 1 yang kandas di Pulau Kelapa. Semua penumpang dan awak kapal dalam kondisi aman setelah operasi SAR.",
+   "url": "https://www.cnbcindonesia.com/news/20261227114048-4-797487/718-orang-berhasil-dievakuasi-dari-insiden-kmp-tribuana-1",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/27/kapal-motor-penumpang-kmp-tribuana-1-mengalami-kandas-di-perairan-pulau-kelapa-tepatnya-di-depan-dermaga-3-pelabuhan-bakauheni-1798341926946_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "10578db4d6e",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T06:24:12Z",
+   "title": "MUI Nyatakan LDII Sesat",
+   "summary": "MUI resmi menyatakan ajaran dan praktik keagamaan Lembaga Dakwah Islam Indonesia (LDII) menyesatkan serta menyimpang dari ajaran dasar Islam.",
+   "url": "https://www.cnnindonesia.com/nasional/20261227131948-20-1443328/mui-nyatakan-ldii-sesat",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/07/25/ilustrasi-gedung-mui-1784968361783_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "d742f1abf5d",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T06:15:43Z",
+   "title": "Natal di Kongo Berubah Duka, 115 Orang Tewas Diterjang Banjir",
+   "summary": "Banjir besar menghantam Kinshasa, Kongo, saat natal menewaskan 115 orang. Ribuan rumah rusak, sementara 12 orang masih dinyatakan hilang.",
+   "url": "https://www.cnbcindonesia.com/news/20261226174644-7-797384/natal-di-kongo-berubah-duka-115-orang-tewas-diterjang-banjir",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/26/seseorang-menggendong-orang-lain-di-punggungnya-saat-mereka-menerjang-banjir-di-sebuah-jalan-di-kinshasa-republik-demokratik-k-1798281989772_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "95d83bbce04",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T06:00:33Z",
+   "title": "Said Abdullah Siapkan Berani Berkomedi Jadi Agenda Tahunan",
+   "summary": "Ketua DPD PDI Perjuangan Jawa Timur, MH Said Abdullah menyatakan menyambut baik jika para komika menjadikan politisi PDI Perjuangan sebagai sasaran roasting.",
+   "url": "https://www.cnnindonesia.com/nasional/20261227125614-633-1443325/said-abdullah-siapkan-berani-berkomedi-jadi-agenda-tahunan",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/27/pdip-1798350407917_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "49d9d8cb9b6",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T06:00:28Z",
+   "title": "Video: 2027, Pemerintah Perkuat Program Unggulan MBG - Kopdes",
+   "summary": "2027, Pemerintah Perkuat Program Unggulan MBG, Kopdes - Revitalisasi 100 Ribu Sekolah",
+   "url": "https://www.cnbcindonesia.com/news/20261217160052-8-795149/video-2027-pemerintah-perkuat-program-unggulan-mbg--kopdes",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/17/2027-pemerintah-perkuat-program-unggulan-mbg-kopdes-revitalisasi-100-ribu-sekolah-1797498412234_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "264c203bdb0",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T06:00:00Z",
+   "title": "\"Neraka\" di Perbatasan, 2 Negara Muslim Asia Terjebak Perang Berdarah",
+   "summary": "Konflik antara Pakistan dan Afghanistan memanas di 2026, dengan serangan udara dan drone. Korban sipil meningkat, sementara upaya diplomatik belum berhasil.",
+   "url": "https://www.cnbcindonesia.com/news/20261227114003-4-797486/neraka-di-perbatasan-2-negara-muslim-asia-terjebak-perang-berdarah",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2025/10/15/konflik-di-perbatasan-afghanistan-dan-pakistan-kembali-memanas-puluhan-orang-di-kedua-pihak-tewas-1760531709966_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "faf2433d219",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T05:55:43Z",
+   "title": "Polisi Terima 14 Laporan Kasus Dugaan Penipuan Tiket Konser BTS",
+   "summary": "Polisi menerima sebanyak 14 laporan terkait dugaan kasus penipuan pembelian tiket konser boygroup asal Korea Selatan, Bangtan Boys (BTS).",
+   "url": "https://www.cnnindonesia.com/nasional/20261227125135-12-1443323/polisi-terima-14-laporan-kasus-dugaan-penipuan-tiket-konser-bts",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/26/jasa-make-up-penggemar-bts-1798275191465_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "bf23024d43c",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T05:55:23Z",
+   "title": "Said Abdullah Fasilitasi Komika Jatim Tembus Panggung Nasional",
+   "summary": "DPD PDI Perjuangan Jatim berkomitmen membina komika lokal pasca kompetisi Berani Berkomedi 2026, menyediakan Golden Ticket untuk tampil di SUCI 2027.",
+   "url": "https://www.cnnindonesia.com/nasional/20261227125211-633-1443324/said-abdullah-fasilitasi-komika-jatim-tembus-panggung-nasional",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/27/pdip-1798350408176_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "71da6b672e6",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T04:56:44Z",
+   "title": "Ada apa di balik ketegangan antara Amerika Serikat dan Kuba saat ini?",
+   "summary": "Serangkaian sanksi ekonomi dan ancaman tindakan militer yang semakin keras dari Trump telah membuat ketegangan antara Amerika Serikat dan Kuba mencapai titik tertinggi baru.",
+   "url": "https://www.bbc.com/indonesia/articles/c53991kjxn23o?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
+   ]
+  },
   {
    "id": "18c4cdf7f65",
    "sourceName": "BBC News Indonesia",
@@ -688,6 +940,20 @@
    "category": "Nasional",
    "images": [
     "https://akcdn.detik.net.id/visual/2026/12/26/gubernur-banten-andra-soni-1798255868988_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "f9fdacf60bf",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T04:32:27Z",
+   "title": "Damai Natal hanya sementara, Rusia kembali lancarkan serangan rudal ke Ukraina",
+   "summary": "Hanya selang beberapa jam usai gencatan senjata selama dua hari perayaan Natal, Rusia kembali serang Ukraina.",
+   "url": "https://www.bbc.com/indonesia/articles/cqm22zvkd21vo?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1171/live/d88619f0-00e3-11f2-b462-6bbda1ac84cb.png"
    ]
   },
   {
@@ -1876,266 +2142,6 @@
    "category": "Ekonomi",
    "images": [
     "https://awsimages.detik.net.id/visual/2026/12/23/ai-tak-terbendung-dunia-berlomba-menjaga-kendali-1798010309642_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "5752243b9db",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T08:56:01Z",
-   "title": "Manjakan Pemudik, Pertamina Lubricants Hadirkan Selasar Fastron",
-   "summary": "Pemudik di jalur Trans Jawa dapat memanfaatkan Selasar Fastron untuk istirahat, pemeriksaan oli gratis, dan konsultasi mekanik selama libur Nataru.",
-   "url": "https://www.cnbcindonesia.com/news/20261224155117-4-797046/manjakan-pemudik-pertamina-lubricants-hadirkan-selasar-fastron",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/24/pertamina-lubricants-1798102781257_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "85ecebdf6d2",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T08:50:01Z",
-   "title": "FOTO: Puncak Arus Mudik Nataru di Tol Jakarta Cikampek",
-   "summary": "Korlantas memberlakukan rekayasa lalin contraflow satu lajur dari KM 47 hingga KM 65 Tol Jakarta-Cikampek untuk mengurai kepadatan kendaraan pada H-1 Natal 2026",
-   "url": "https://www.cnnindonesia.com/nasional/20261224145220-22-1442665/foto-puncak-arus-mudik-nataru-di-tol-jakarta-cikampek",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/24/korlantas-berlakukan-contraflow-di-tol-jakarta-cikampek-1798098046792_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "e7785fb80e3",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T08:36:48Z",
-   "title": "Kapolda Metro Ungkap 59 Personel Dipecat Sepanjang 2026",
-   "summary": "Kapolda Metro Jaya Komjen Dadang Hartanto menyebu 59 orang anggota disanksi Pemberhentian Tidak Dengan Hormat (PTDH) sepanjang 2026.",
-   "url": "https://www.cnnindonesia.com/nasional/20261224152605-12-1442686/kapolda-metro-ungkap-59-personel-dipecat-sepanjang-2026",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/11/18/kapolda-metro-minta-jajarannya-cepat-respons-aduan-dan-laporan-warga-1794991018645_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "fc9c0887393",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T08:30:11Z",
-   "title": "Polisi Pastikan Papua Barat Daya Kondusif Jelang Natal",
-   "summary": "Polda Papua Barat Daya memastikan kondisi di Distrik Sorong Timur kondusif pasca kerusuhan. Kapolda menjelaskan penyebab dan langkah mitigasi yang diambil.",
-   "url": "https://www.cnnindonesia.com/nasional/20261224134011-12-1442638/polisi-pastikan-papua-barat-daya-kondusif-jelang-natal",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/04/kapolda-papua-barat-daya-brigjen-hengki-haryadi-1796378537947_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "2e5290ba9c8",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T08:20:39Z",
-   "title": "Polda Metro Tangani 15.424 Penipuan dan 10.307 Pencurian Selama 2026",
-   "summary": "Kapolda Metro Jaya, Komjen Dadang Hartanto, menyebut total 104.911 perkara pidana ditangani institusinya selama 2026, naik sekitar 30 persen dari 2025.",
-   "url": "https://www.cnnindonesia.com/nasional/20261224114403-12-1442601/polda-metro-tangani-15424-penipuan-10307-pencurian-selama-2026",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2018/05/02/baae8619-e0b2-41ef-a156-d189acdfe06f_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "ff85aea110a",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T08:20:10Z",
-   "title": "PLN dan Badan Bank Tanah Teken MoU untuk Proyek Ketenagalistrikan",
-   "summary": "PT PLN dan Badan Bank Tanah tandatangani MoU untuk identifikasi pemanfaatan tanah. Kerja sama ini mendukung pengembangan infrastruktur ketenagalistrikan.",
-   "url": "https://www.cnbcindonesia.com/news/20261224151538-4-797041/pln-badan-bank-tanah-teken-mou-untuk-proyek-ketenagalistrikan",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/24/pln-1798100371015_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "45f3cd39636",
-   "sourceName": "Tempo",
-   "username": "tempodotco",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T08:15:57Z",
-   "title": "Inovasi Layanan COD Emas ANTAM Raih Lima Penghargaan Internasional",
-   "summary": "Layanan COD Emas ANTAM meraih lima penghargaan internasional dari MarkPlus berkat inovasi transaksi emas lewat pembayaran di tempat.",
-   "url": "https://nasional.tempo.co/read/2126300/inovasi-layanan-cod-emas-antam-raih-lima-penghargaan-internasional",
-   "category": "Nasional",
-   "images": []
-  },
-  {
-   "id": "cf743456da0",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T08:12:37Z",
-   "title": "Respons Keluarga Silva, Pengacara Akui CAN dkk Tak Minta Maaf Langsung",
-   "summary": "Setelah dibantah kerabat korban Silva siswi Malang, pengacara dari PHH Peradi Surabaya mengaku terdakwa CAN dkk belum minta maaf langsung ke pihak keluarga.",
-   "url": "https://www.cnnindonesia.com/nasional/20261224134702-12-1442641/respons-keluarga-silva-pengacara-akui-can-dkk-tak-minta-maaf-langsung",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/23/sidang-lanjutan-kasus-perundungan-dan-pembunuhan-silva-1798014429001_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "782438ad85e",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T08:10:00Z",
-   "title": "Peringatan Darurat Cuaca Panas Mendidih, Warga Diminta Bersiap",
-   "summary": "Kota Rio de Janeiro menetapkan status cuaca panas tertinggi dengan suhu di atas 44°C. Simak selengkapnya!",
-   "url": "https://www.cnbcindonesia.com/news/20261224111144-4-797003/peringatan-darurat-cuaca-panas-mendidih-warga-diminta-bersiap",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2025/02/20/tukang-cukur-renato-rodrigues-41-membawa-galon-kosong-untuk-mengambil-air-setelah-kehabisan-air-di-rumah-di-tengah-gelombang-p-1740013407785_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "404b11dd3e2",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T08:05:45Z",
-   "title": "Video: Pramono Anung dan 3 Capaian Jakarta 2026 Sambut Transformasi 2027",
-   "summary": "Pramono Anung dan 3 Capaian Jakarta 2026: Keberagaman, Transportasi dan Penyelesaian Persoalan Masa Lalu",
-   "url": "https://www.cnbcindonesia.com/news/20261222151804-8-796391/video-pramono-anung-3-capaian-jakarta-2026-sambut-transformasi-2027",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/22/pramono-anung-3-capaian-jakarta-2026-keberagaman-transportasi-penyelesaian-persoalan-masa-lalu-1797931978258_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "67fc0232df2",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T08:03:04Z",
-   "title": "Video: Sambut Konser BTS, Jakarta Siapkan 19 Lokasi Parkir",
-   "summary": "Konser World Tour 'Arirang' BTS dijadwalkan berlangsung di Stadion Utama Gelora Bung Karno, Jakarta, pada 26, 27, dan 29 Desember 2026.",
-   "url": "https://www.cnbcindonesia.com/news/20261224143151-8-797036/video-sambut-konser-bts-jakarta-siapkan-19-lokasi-parkir",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/24/sambut-konser-bts-jakarta-siapkan-19-lokasi-parkir-1798098860016_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "5e020700ed8",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T07:55:02Z",
-   "title": "Video: Agar Giat Menanam Cabai - Bawang Cs, Petani Butuh Akses Modal",
-   "summary": "Bikin Petani Makin Giat Menanam Cabai Cs, Petani Butuh Akses Modal Perbankan dan Lepas Dari Cengkraman Tengkulak",
-   "url": "https://www.cnbcindonesia.com/news/20261214111139-8-793905/video-agar-giat-menanam-cabai--bawang-cs-petani-butuh-akses-modal",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/14/bikin-petani-makin-giat-menanam-cabai-cs-petani-butuh-akses-modal-perbankan-lepas-dari-cengkraman-tengkulak-1797221883800_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "1b938aabdb2",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T07:31:37Z",
-   "title": "Kasus Narkoba di Polda Metro Naik, Obat Berbahaya-Etomidate Melesat",
-   "summary": "Polda Metro Jaya mencatat kenaikan kasus narkotika di sepanjang 2026 meningkat hingga 8.028 perkara.",
-   "url": "https://www.cnnindonesia.com/nasional/20261224142558-12-1442652/kasus-narkoba-di-polda-metro-naik-obat-berbahaya-etomidate-melesat",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2018/05/02/baae8619-e0b2-41ef-a156-d189acdfe06f_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "fdfbb08eb72",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T07:20:39Z",
-   "title": "KPK Ungkap LHKPN 27 Pejabat Negara Terindikasi Korupsi",
-   "summary": "KPK menemukan indikasi korupsi dari 27 LHKPN, termasuk lonjakan harta tak wajar Rp37 miliar. Penyelidikan sedang berlangsung untuk klarifikasi lebih lanjut.",
-   "url": "https://www.cnnindonesia.com/nasional/20261224132016-12-1442634/kpk-ungkap-lhkpn-27-pejabat-negara-terindikasi-korupsi",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2025/11/20/penyerahan-800-miliar-aset-rampasan-1763626710019_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "4977af540b6",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T07:06:00Z",
-   "title": "Gubernur Kaltim Rudy Mas'ud Minta Diperiksa Kejagung 6 Januari",
-   "summary": "Gubernur Kaltim Rudy Mas'ud meminta penjadwalan ulang pemeriksaan terkait dugaan korupsi alat kesehatan, mengacu pada edaran Kemendagri selama Nataru.",
-   "url": "https://www.cnnindonesia.com/nasional/20261224140146-12-1442645/gubernur-kaltim-rudy-masud-minta-diperiksa-kejagung-6-januari",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/04/23/thumbnail-video-1776930017019_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "5a66a593935",
-   "sourceName": "Tempo",
-   "username": "tempodotco",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T05:06:38Z",
-   "title": "Dari Pulau Obi ke Bangku Kuliah: Meniti Asa di Tanah Rantau",
-   "summary": "Sebanyak 120 mahasiswa asal Pulau Obi menerima Beasiswa Harita Gemilang pada 2026. Jumlah tersebut dua kali lipat dari jumlah penerima saat program ini dimulai pada 2024.",
-   "url": "https://nasional.tempo.co/read/2126289/dari-pulau-obi-ke-bangku-kuliah-meniti-asa-di-tanah-rantau",
-   "category": "Nasional",
-   "images": []
-  },
-  {
-   "id": "e65b58c8ebc",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T04:47:16Z",
-   "title": "Suku yang tak pernah kontak dunia luar tiba-tiba muncul di hutan Amazon, apa yang sesungguhnya telah terjadi?",
-   "summary": "Kemunculan suku terisolir di Brasil telah memicu pertanyaan tentang kebijakan negara.",
-   "url": "https://www.bbc.com/indonesia/articles/ckgeey45nwxxo?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0939/live/9b31b1d0-ff5e-11f1-8de5-2ba8ee922aa0.jpg"
-   ]
-  },
-  {
-   "id": "d600878deef",
-   "sourceName": "Tempo",
-   "username": "tempodotco",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T04:16:24Z",
-   "title": "Jangan Tunggu Bocor: Lindungi Bangunan dengan Waterproofing yang Tepat",
-   "summary": "Kenali tanda-tanda kebocoran di dinding dan dak beton serta pilih solusi waterproofing Consol sesuai kondisi dan kebutuhan bangunan.",
-   "url": "https://nasional.tempo.co/read/2126286/jangan-tunggu-bocor-lindungi-bangunan-dengan-waterproofing-yang-tepat",
-   "category": "Nasional",
-   "images": []
-  },
-  {
-   "id": "73626647aa6",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T02:58:52Z",
-   "title": "Mengapa ayam goreng, kue stroberi, dan kencan menjadi tradisi Natal di Jepang?",
-   "summary": "Jepang punya cara tersendiri merayakan Natal, dengan gemerlap lampu, kue, dan tak jarang kencan romantis.",
-   "url": "https://www.bbc.com/indonesia/articles/cqx228mr7md4o?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b3f4/live/e3ca0550-ff45-11f1-ac07-ff50ed1b5171.jpg"
    ]
   }
  ]
