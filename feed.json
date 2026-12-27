@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T22:46:50Z",
+ "generatedAt": "2026-12-27T01:59:43Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,160 @@
   }
  ],
  "posts": [
+  {
+   "id": "18c4cdf7f65",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T01:29:05Z",
+   "title": "Dari penguin dengan suara khas hingga serangga yang 'mirip Taylor Swift': Inilah satwa yang belum dikenal dunia sains sebelum 2026",
+   "summary": "Setiap tahun, para ilmuwan di berbagai penjuru dunia menemukan spesies yang sebelumnya belum dikenal dunia sains. Namun, apakah semua spesies tersebut merupakan bentuk kehidupan yang baru berevolusi? Bagaimana para ilmuwan memastikan…",
+   "url": "https://www.bbc.com/indonesia/articles/c5399nxz9m07o?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/079d/live/afeaca20-fee2-11f1-83aa-1be806eb3ef7.jpg"
+   ]
+  },
+  {
+   "id": "6015487c63d",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T01:26:17Z",
+   "title": "KMP Tribuana 1 yang Kandas Dievakuasi, Ratusan Penumpang Dialihkan",
+   "summary": "KMP Tribuana 1 berhasil lepas dari area kandas di perairan Bakauheni, Lampung Selatan. Seluruh penumpang kini dialihkan ke kapal lain.",
+   "url": "https://www.cnnindonesia.com/nasional/20261227082346-20-1443257/kmp-tribuana-1-yang-kandas-dievakuasi-ratusan-penumpang-dialihkan",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2025/04/04/arus-balik-pemudik-di-pelabuhan-merak-1743752390367_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "7644f08a871",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T01:15:39Z",
+   "title": "Perhatian! Pendaftaran CPNS 2026 Ditutup Hari Ini, 27 Desember",
+   "summary": "Pendaftaran CPNS 2026 memasuki hari terakhir. Hingga kini, 3,57 juta pelamar terdaftar, namun banyak yang belum menyelesaikan proses.",
+   "url": "https://www.cnbcindonesia.com/news/20261227073239-4-797458/perhatian-pendaftaran-cpns-2026-ditutup-hari-ini-27-desember",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2024/10/25/sejumlah-peserta-mengikuti-tes-seleksi-kompetensi-dasar-skd-calon-pegawai-negeri-sipil-cpns-2024-formasi-kementerian-kesehatan-15_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "5a1ebe17316",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T01:00:48Z",
+   "title": "KSOP Bakauheni Evakuasi KMP Tribuana 1",
+   "summary": "KSOP Kelas IV Bakauheni telah mengevakuasi KMP Tribuana 1 yang kandas di P. Kelapa, Bakauheni, Lampung pada Minggu (27/12).",
+   "url": "https://www.cnnindonesia.com/nasional/20261227075812-20-1443252/ksop-bakauheni-evakuasi-kmp-tribuana-1",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/17/kapasitas-angkutan-laut-untuk-libur-akhir-tahun-1797507745641_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "e565ab94610",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T00:41:05Z",
+   "title": "Basarnas: KMP Tribuana 1 Kandas Akibat Cuaca Buruk",
+   "summary": "Basarnas mengungkap KMP Tribuana 1 yang kandas di P. Kelapa, Bakauheni, Lampung dikarenakan cuaca buruk.",
+   "url": "https://www.cnnindonesia.com/nasional/20261227073654-20-1443242/basarnas-kmp-tribuana-1-kandas-akibat-cuaca-buruk",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2024/03/30/penyeberangan-merak-ke-bakauheni_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "83ef539a484",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T00:40:23Z",
+   "title": "Alasan Marinir TNI AL Tak Pakai PDL Malvinas Lagi Per Januari 2027",
+   "summary": "Korps Marinir TNI Angkatan Laut (TNI AL) tidak lagi menggunakan pakaian dinas lapangan (PDL) motif Malvinas mulai 1 Januari 2027.",
+   "url": "https://www.cnnindonesia.com/nasional/20261227071623-12-1443239/alasan-marinir-tni-al-tak-pakai-pdl-malvinas-lagi-per-januari-2027",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2021/07/14/marinir-indonesia-as-senyap-dalam-latihan-anti-teror-4_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "acbc3bf59d9",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T00:15:55Z",
+   "title": "Bak Mau Perang! Penampakan Bangladesh Siaga Jelang Hasina Pulang",
+   "summary": "Bangladesh perketat pengamanan perbatasan menjelang rencana kepulangan Sheikh Hasina dari India pada 28 Desember 2026, di tengah ancaman kerusuhan politik.",
+   "url": "https://www.cnbcindonesia.com/news/20261226181751-7-797393/bak-mau-perang-penampakan-bangladesh-siaga-jelang-hasina-pulang",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/26/anggota-border-guard-bangladesh-bgb-berjaga-di-perbatasan-pelabuhan-darat-benapole-yang-berbatasan-dengan-india-di-tengah-renc-1798283861969_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "2da6e31add1",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T00:00:30Z",
+   "title": "Di Balik Seleksi CPNS 2026, Jutaan Orang Berebut Masa Depan",
+   "summary": "Pendaftaran CPNS 2026 diperpanjang hingga 27 Desember dengan lebih dari 3,57 juta pelamar. Formasi terbatas, namun antusiasme tetap tinggi.",
+   "url": "https://www.cnbcindonesia.com/news/20261226185442-4-797402/di-balik-seleksi-cpns-2026-jutaan-orang-berebut-masa-depan",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/11/25/konferensi-pers-pengumuman-seleksi-cpns-2026-di-jakarta-rabu-25112026-1795582130774_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "0c271e84f80",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-27T00:00:26Z",
+   "title": "Telat Terbang, Korean Air Bayar 61 Penumpang Masing-Masing Rp2,7 Juta",
+   "summary": "Pengadilan Seoul memerintahkan Korean Air membayar ganti rugi 200.000 won kepada 61 penumpang akibat keterlambatan penerbangan hampir tujuh jam.",
+   "url": "https://www.cnbcindonesia.com/news/20261226230326-4-797450/telat-terbang-korean-air-bayar-61-penumpang-masing-masing-rp27-juta",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2020/11/16/maskapai-korean-air-ap_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "d50f2e44982",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T23:30:50Z",
+   "title": "Puncak Arus Balik Libur Natal Diprediksi Hari Ini, 27 Desember 2026",
+   "summary": "Arus balik libur Natal 2026 diprediksi puncaknya pada 27 Desember 2026.",
+   "url": "https://www.cnbcindonesia.com/news/20261226223550-4-797440/puncak-arus-balik-libur-natal-diprediksi-hari-ini-27-desember-2026",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2025/09/01/suasana-arus-lalu-lintas-di-ruas-jalan-gatot-subroto-jakarta-senin-192025-1756709504832_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "3a0fc7356a0",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-26T23:25:33Z",
+   "title": "Basarnas: KMP Tribuana Kandas, Seluruh 666 Penumpang Selamat",
+   "summary": "KMP Tribuana yang merupakan kapal penyeberangan dari Bakauheni menuju Merak mengalami masalah dan kandas. Seluruh 666 penumpang selamat.",
+   "url": "https://www.cnnindonesia.com/nasional/20261227062143-20-1443236/basarnas-kmp-tribuana-kandas-seluruh-666-penumpang-selamat",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2023/05/30/ilustrasi-kapal-tenggelam-5_169.jpeg?w=360&q=90"
+   ]
+  },
   {
    "id": "580cad9d8b3",
    "sourceName": "CNN Indonesia",
@@ -1982,160 +2136,6 @@
    "category": "Global",
    "images": [
     "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b3f4/live/e3ca0550-ff45-11f1-ac07-ff50ed1b5171.jpg"
-   ]
-  },
-  {
-   "id": "f24a8223971",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T02:30:00Z",
-   "title": "Pabrik Kimia Meledak, Getaran Terasa Puluhan Kilometer-5 Orang Hilang",
-   "summary": "Ledakan hebat mengguncang pabrik kimia di utara China, menyebabkan lima orang hilang dan sejumlah warga terluka. Penyebab ledakan masih diselidiki.",
-   "url": "https://www.cnbcindonesia.com/news/20261224091603-4-796979/pabrik-kimia-meledak-getaran-terasa-puluhan-kilometer-5-orang-hilang",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/08/24/ilustrasi-ledakan-1787574890128_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "86e81a7002e",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T02:20:40Z",
-   "title": "'Tugas' Tambahan Damkar Indramayu: Ambil Rapor dan Jadi Wali Siswa",
-   "summary": "Petugas pemadam kebakaran Indramayu mendampingi siswa mengambil rapor. Tindakan ini viral, menunjukkan kepedulian mereka di luar tugas utama.",
-   "url": "https://www.cnnindonesia.com/nasional/20261224080939-20-1442542/tugas-tambahan-damkar-indramayu-ambil-rapor-dan-jadi-wali-siswa",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2019/02/26/3b7e5a0e-92a2-4e72-a353-ab8a285adc47_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "1baff9fc702",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T02:00:12Z",
-   "title": "BP Batam Respons 3 Warga Ajukan Suntik Mati ke Pengadilan",
-   "summary": "BP Batam merespons permohonan euthanasia tiga warga kampung Aceh. Mereka mengajukan permohonan akibat masalah ekonomi dan ancaman penggusuran.",
-   "url": "https://www.cnnindonesia.com/nasional/20261224074838-12-1442541/bp-batam-respons-3-warga-ajukan-suntik-mati-ke-pengadilan",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/24/bp-batam-buka-suara-1798073802133_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "907fb0aa312",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T01:59:46Z",
-   "title": "Muncul Asap di Kabin, Pelita Air Tujuan Jakarta Kembali ke Surabaya",
-   "summary": "Pesawat Pelita Air IP213 tujuan Surabaya-Jakarta mengalami insiden asap akibat perangkat berbasis baterai. Semua penumpang selamat setelah kembali ke bandara.",
-   "url": "https://www.cnnindonesia.com/nasional/20261224085446-20-1442547/muncul-asap-di-kabin-pelita-air-tujuan-jakarta-kembali-ke-surabaya",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2022/04/13/pesawat-airbus-320-pelita-air-service-6_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "27a4a805592",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T01:45:00Z",
-   "title": "Badai Petir Hantam Depok, Warga Tewas dan Rumah Terbakar",
-   "summary": "sambaran listrik dari langit juga menghancurkan rumah, membakar pepohonan, hingga membuat warga kehilangan mata pencaharian.",
-   "url": "https://www.cnbcindonesia.com/news/20261221105525-4-795925/badai-petir-hantam-depok-warga-tewas-rumah-terbakar",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/08/25/ilustrasi-petir-pexels-1787639702752_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "34317ef2249",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T01:30:00Z",
-   "title": "Eks \"Ketua Kabinet\" Ngaku Ditawari Rp5,9 M per Bulan Demi Sahkan UU",
-   "summary": "Lembaga antikorupsi Senegal menyelidiki dugaan penyuapan terhadap Ousmane Sonko, yang menolak tawaran uang untuk mendukung UU saat jadi perdana menteri.",
-   "url": "https://www.cnbcindonesia.com/news/20261224075538-4-796973/eks-ketua-kabinet-ngaku-ditawari-rp59-m-per-bulan-demi-sahkan-uu",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/22/senegal-politicssonko-1797931672832_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "49561519059",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T01:28:35Z",
-   "title": "Libur Nataru 2026, Tol MBZ Arah Cikampek Macet Sejak Kamis Pagi",
-   "summary": "Kemacetan panjang terjadi di Tol MBZ arah Cikampek pada Kamis pagi, akibat penanganan kecelakaan. Laporan menyebutkan kendaraan tidak bergerak sejak 06.17 WIB.",
-   "url": "https://www.cnnindonesia.com/nasional/20261224082501-20-1442544/libur-nataru-2026-tol-mbz-arah-cikampek-macet-sejak-kamis-pagi",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2023/04/20/suasana-kemacetan-parah-di-jalan-layang-mbz-arah-cikampek_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "e147052861e",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T00:50:00Z",
-   "title": "Pemkot Batam Ungkap Latar Belakang 3 Warga Ajukan Suntik Mati",
-   "summary": "Walikota Batam Amsakar Achmad mengunjungi warga yang mengajukan permohonan euthanasia. Mereka menghadapi masalah ekonomi dan sengketa lahan.",
-   "url": "https://www.cnnindonesia.com/nasional/20261224071924-12-1442537/pemkot-batam-ungkap-latar-belakang-3-warga-ajukan-suntik-mati",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/24/walkot-batam-kunjungi-rumah-3-warga-1798072085373_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "f72fbbd9e87",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T00:45:00Z",
-   "title": "Raksasa Nuklir Asia Tembak Rudal ke Tetangga, 12 Warga Tewas",
-   "summary": "Serangan udara Pakistan di Afghanistan menewaskan 12 warga sipil, sementara Islamabad mengklaim menargetkan militan.",
-   "url": "https://www.cnbcindonesia.com/news/20261223161706-4-796857/raksasa-nuklir-asia-tembak-rudal-ke-tetangga-12-warga-tewas",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/23/afghanistan-pakistanstrike-1798041144125_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "23432f22f4a",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T00:20:16Z",
-   "title": "Polisi Bantah 3 Warga Batam Ajukan Suntik Mati ke Pengadilan",
-   "summary": "Polda Kepri membantah tiga warga Batam mengajukan permohonan euthanasia. Penyelidikan dilakukan setelah klarifikasi ke tiga warga tersebut.",
-   "url": "https://www.cnnindonesia.com/nasional/20261224065916-12-1442534/polisi-bantah-3-warga-batam-ajukan-suntik-mati-ke-pengadilan",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/23/tiga-warga-ajukan-suntik-mati-ke-pn-batam-1798026928119_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "f9fdacf60bf",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-24T00:02:38Z",
-   "title": "Rusia dan Ukraina sepakat gencatan senjata selama Natal – 'Yang kami butuhkan bukan jeda sementara, tapi berakhirnya perang'",
-   "summary": "Gencatan senjata antara Ukraina dan Rusia selama dua hari dalam rangka Natal mulai berlaku, setelah serangkaian serangan Rusia dalam 24 jam terakhir menewaskan sedikitnya 16 orang dan melukai banyak lainnya, ungkap otoritas Ukraina.",
-   "url": "https://www.bbc.com/indonesia/articles/cqm22zvkd21vo?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6d66/live/b5ab7210-ff29-11f1-871c-55ca9bec1c4d.jpg"
    ]
   }
  ]
