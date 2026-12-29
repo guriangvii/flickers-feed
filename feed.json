@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T04:26:44Z",
+ "generatedAt": "2026-12-29T12:57:23Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,272 @@
   }
  ],
  "posts": [
+  {
+   "id": "3a03a84a1f8",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T12:54:32Z",
+   "title": "FOTO: Bundaran HI Bersiap Sambut Malam Tahun Baru 2027",
+   "summary": "Bundaran HI bersiap menjadi pusat perayaan malam Tahun Baru 2027 dengan pertunjukan 2.027 drone, video mapping, kembang api, dan panggung hiburan.",
+   "url": "https://www.cnnindonesia.com/nasional/20261229184854-22-1444178/foto-bundaran-hi-bersiap-sambut-malam-tahun-baru-2027",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/29/persiapan-panggung-pergantian-tahun-1798544869872_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "c46a371f874",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T12:40:02Z",
+   "title": "Video: AS Tutup Wilayah Udara Kuba Pascaserangan Militer",
+   "summary": "AS Tutup Wilayah Udara Kuba Pascaserangan Militer",
+   "url": "https://www.cnbcindonesia.com/news/20261229183656-8-798217/video-as-tutup-wilayah-udara-kuba-pascaserangan-militer",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/29/as-kuba-1798547565776_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "2722f1b70a9",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T12:40:02Z",
+   "title": "Video: China Kecam Undang-Undang Pengendalian Ekspor AS",
+   "summary": "China Kecam Undang-Undang Pengendalian Ekspor AS",
+   "url": "https://www.cnbcindonesia.com/news/20261229183423-8-798216/video-china-kecam-undang-undang-pengendalian-ekspor-as",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/29/china-amerika-1798547502390_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "5d706205bb7",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T12:40:00Z",
+   "title": "Panas! Trump Sebut Taiwan Bagian dari China",
+   "summary": "Presiden Trump memicu kontroversi dengan menyebut Taiwan bagian dari China. Pernyataan ini bertentangan dengan kebijakan AS",
+   "url": "https://www.cnbcindonesia.com/news/20261228170909-4-797849/panas-trump-sebut-taiwan-bagian-dari-china",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2025/07/10/bendera-taiwan-i-hwa-cheng-afp-1752112994972_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "41acd98dab5",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T12:37:03Z",
+   "title": "Video: Marak Serangan Siber, OJK Perkuat Pengawasan Digital 24 Jam",
+   "summary": "Marak Serangan Siber, OJK Perkuat Pengawasan Keamanan Keuangan Digital 24 Jam",
+   "url": "https://www.cnbcindonesia.com/news/20261229183207-8-798215/video-marak-serangan-siber-ojk-perkuat-pengawasan-digital-24-jam",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/29/ojk-1798547437204_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "04e397af182",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T12:33:07Z",
+   "title": "Polisi Dalami Mahasiswa UNS Diduga Pelaku Kekerasan Verbal Seks Anak",
+   "summary": "Kasus dugaan kekerasan verbal seks anak oleh diduga mahasiswa UNS viral. Pihak UNS dan polisi mendalami, sementara terduga pelaku mundur dari kampus.",
+   "url": "https://www.cnnindonesia.com/nasional/20261229185727-20-1444191/polisi-dalami-mahasiswa-uns-diduga-pelaku-kekerasan-verbal-seks-anak",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2023/08/10/ilustrasi-pemerkosaankekerasan-seksual_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "359ab337251",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T12:28:01Z",
+   "title": "Satpol PP Copot Banner Iklan Film Kelas Bintang di Pancoran",
+   "summary": "Satpol PP DKI Jakarta mencopot spanduk iklan film dewasa di Pancoran. Iklan tersebut menawarkan layanan streaming dengan tarif Rp50.000 per bulan.",
+   "url": "https://www.cnnindonesia.com/nasional/20261229190641-20-1444193/satpol-pp-copot-banner-iklan-film-kelas-bintang-di-pancoran",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2024/07/02/satpol-pp-tertibkan-tenda-pengungsi-wna-di-jakarta-1_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "ebe325c9059",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T12:15:00Z",
+   "title": "Bank di Seluruh Dunia Diserang, Ini yang Harus Dilakukan Nasabah",
+   "summary": "Ancaman kejahatan siber semakin meningkat, terutama di sektor perbankan. Masyarakat diminta waspada dan memperkuat keamanan data",
+   "url": "https://www.cnbcindonesia.com/news/20261229190446-4-798218/bank-di-seluruh-dunia-diserang-ini-yang-harus-dilakukan-nasabah",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2025/11/24/ilustrasi-keamanan-cyber-1763963851795_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "9227180a567",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T12:10:00Z",
+   "title": "Impor Produk Terpal Plastik Kena Bea Masuk Tambahan Mulai 2027",
+   "summary": "Menteri Keuangan Suahasil Nazara menetapkan bea masuk tindakan pengamanan untuk impor terpal plastik dari polietilena. Tarif berlaku selama tiga tahun.",
+   "url": "https://www.cnbcindonesia.com/news/20261229164511-4-798174/impor-produk-terpal-plastik-kena-bea-masuk-tambahan-mulai-2027",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2021/03/15/ilustrasi-ekspor-impor-2_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "7137c73f245",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T11:55:10Z",
+   "title": "91 Rumah Hangus dalam Kebakaran Karet Tengsin Jakpus, 144 KK Mengungsi",
+   "summary": "Kebakaran di Karet Tengsin, Jakarta Pusat, menghanguskan 91 bangunan. 144 KK mengungsi, Pemprov DKI siapkan bantuan dan layanan kesehatan untuk korban.",
+   "url": "https://www.cnnindonesia.com/nasional/20261229182639-12-1444176/91-rumah-hangus-dalam-kebakaran-karet-tengsin-jakpus-144-kk-mengungsi",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/29/pasca-kebakaran-di-benhil-1798514538267_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "a6279b250cc",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T11:46:46Z",
+   "title": "227 ARMY Korban Penipuan Tiket BTS Sudah Lapor, Kerugian Capai Rp3,3 M",
+   "summary": "Polisi mencatat 227 korban penipuan tiket konser BTS dengan kerugian Rp3,31 miliar. Enam tersangka telah ditangkap.",
+   "url": "https://www.cnnindonesia.com/nasional/20261229183115-12-1444175/227-army-korban-penipuan-tiket-bts-sudah-lapor-kerugian-capai-rp33-m",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/27/menjaring-cuan-di-lautan-army-1798374334866_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "2129bc33837",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T11:45:00Z",
+   "title": "Kasus LPG Subsidi Dioplos ke Tabung 50 Kg Bikin Negara Rugi Rp95 Juta",
+   "summary": "Bareskrim Polri ungkap penyalahgunaan LPG bersubsidi, menetapkan 64 tersangka dan menyita ribuan tabung gas",
+   "url": "https://www.cnbcindonesia.com/news/20261229180443-4-798211/kasus-lpg-subsidi-dioplos-ke-tabung-50-kg-bikin-negara-rugi-rp95-juta",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/29/barang-bukti-ditampilkan-saat-konferensi-pers-penegakan-hukum-terkait-penyalahgunaan-bahan-bakar-minyak-bbm-dan-liquid-protell-1798534361661_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "e7dd3b3d0f4",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T11:40:49Z",
+   "title": "Video: Pemerintah Siapkan Subsidi KPR Kelas Menengah - AS Serang Kuba",
+   "summary": "Pemerintah Siapkan Subsidi KPR Kelas Menengah - AS Serang Kuba",
+   "url": "https://www.cnbcindonesia.com/news/20261229170928-8-798192/video-pemerintah-siapkan-subsidi-kpr-kelas-menengah--as-serang-kuba",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/29/pemerintah-siapkan-subsidi-kpr-kelas-menengah-as-serang-kuba-1798542321883_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "fca64d7d70c",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T11:37:30Z",
+   "title": "ICW Desak DPR Masukkan Illicit Enrichment ke Revisi UU Tipikor",
+   "summary": "Indonesian Corruption Watch mendesak DPR untuk memasukkan aturan 'illicit enrichment' dalam revisi UU Tipikor, sebagai langkah efektif pemberantasan korupsi.",
+   "url": "https://www.cnnindonesia.com/nasional/20261229171400-12-1444155/icw-desak-dpr-masukkan-illicit-enrichment-ke-revisi-uu-tipikor",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/11/19/dpr-setujui-ruu-perampasan-aset-menjadi-undang-undang-1795070083598_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "aa48372ec50",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T11:26:42Z",
+   "title": "Momen Prabowo Bagikan Mainan di Sela Kunjungan di Papua",
+   "summary": "Di sela kunjungannya di Papua pada Senin (28/12), Presiden Prabowo Subianto menyempatkan berbagi keceriaan.",
+   "url": "https://www.cnnindonesia.com/nasional/20261229180429-24-1444168/momen-prabowo-bagikan-mainan-di-sela-kunjungan-di-papua",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/29/thumbnail-video-1798542413534_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "78cfaad3e1b",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T11:25:32Z",
+   "title": "Muhaimin Dorong Revisi UU SJSN agar Prioritaskan Pemberdayaan",
+   "summary": "Menko PM Muhaimin dorong pembaruan UU SJSN untuk tingkatkan perlindungan dan pemberdayaan masyarakat, Fokus pada kemandirian ekonomi dan adaptasi sistem.",
+   "url": "https://www.cnnindonesia.com/nasional/20261229180709-25-1444171/muhaimin-dorong-revisi-uu-sjsn-agar-prioritaskan-pemberdayaan",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/29/kemenko-pm-1798541236802_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "c2e80abafee",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T08:57:05Z",
+   "title": "PBB sebut serangan AS terhadap Kuba melanggar hukum internasional",
+   "summary": "Sejumlah negara termasuk Jerman, Inggris, dan Kanada juga telah menyatakan keprihatinan setelah AS menyerang pangkalan militer di Havana.",
+   "url": "https://www.bbc.com/indonesia/articles/c81dd4r453veo?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1342/live/9822c630-0366-11f2-ae62-a73c9f94ce8f.jpg"
+   ]
+  },
+  {
+   "id": "5c073be5389",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T07:26:27Z",
+   "title": "Trump mengklaim drone dan persenjataan Kuba merupakan ancaman bagi AS – Apa kata para pakar?",
+   "summary": "Beberapa ahli mempertanyakan apakah militer Kuba memiliki kemampuan teknis untuk mengancam daratan utama AS.",
+   "url": "https://www.bbc.com/indonesia/articles/c9144jnv753go?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dfba/live/dd2b73a0-02e7-11f2-93fb-ad5532332e86.jpg"
+   ]
+  },
+  {
+   "id": "3e6f715f9a0",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T06:39:09Z",
+   "title": "MUI nyatakan LDII sesat, mengapa keputusan ini dipertanyakan?",
+   "summary": "Fatwa Majelis Ulama Indonesia (MUI) yang menyatakan Lembaga Dakwah Islam Indonesia (LDII) sesat dan menyimpang dari ajaran dasar Islam disebut tidak berdasar dan justru bisa menghambat kebebasan seseorang untuk beribadah.",
+   "url": "https://www.bbc.com/indonesia/articles/cm2dd432w6wno?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3249/live/c95d5760-033e-11f2-8e51-1180071e17e2.jpg"
+   ]
+  },
   {
    "id": "23bca325db3",
    "sourceName": "CNBC Indonesia",
@@ -1876,272 +2142,6 @@
    "category": "Nasional",
    "images": [
     "https://akcdn.detik.net.id/visual/2023/05/30/ilustrasi-kapal-tenggelam-5_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "580cad9d8b3",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-26T15:55:45Z",
-   "title": "Pria Ancam Bunuh Diri Sambil Bawa Bayi di Makassar",
-   "summary": "Seorang pria di Makassar mengancam bunuh diri dengan bayi di atap rumah. Polisi berhasil melakukan negosiasi dan menyelamatkan mereka berdua.",
-   "url": "https://www.cnnindonesia.com/nasional/20261226210629-20-1443216/pria-ancam-bunuh-diri-sambil-bawa-bayi-di-makassar",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2021/09/20/ilustrasi-pria-depresi_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "7271bbd7732",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-26T15:10:12Z",
-   "title": "TMII dan Jasa Marga Hadirkan 'Wahana' Baru Selama Libur Nataru",
-   "summary": "TMII dan Jasa Marga adakan acara edukasi keselamatan berlalu lintas untuk anak-anak selama libur Nataru 2026-2027.",
-   "url": "https://www.cnnindonesia.com/nasional/20261226202942-20-1443213/tmii-dan-jasa-marga-hadirkan-wahana-baru-selama-libur-nataru",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/26/tmii-dan-jasa-marga-hadirkan-sukaria-bersama-travoy-1798278162083_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "f48c9b9e203",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-26T15:00:00Z",
-   "title": "Potret Putri Kim Jong Un Muncul ke Publik dengan Bermain Ski",
-   "summary": "Kim Jong Un resmikan resor ski megah di Korea Utara bersama keluarga. Putrinya, Ju Ae, kembali menjadi sorotan dengan bermain ski.",
-   "url": "https://www.cnbcindonesia.com/news/20261226155052-7-797343/potret-putri-kim-jong-un-muncul-ke-publik-dengan-bermain-ski",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/26/pemimpin-korea-utara-kim-jong-un-menyaksikan-putrinya-kim-ju-ae-bermain-ski-dalam-upacara-peresmian-resor-ski-dan-budaya-distr-1798275044554_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "48407150780",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-26T15:00:00Z",
-   "title": "Mantan Gubernur Bank Sentral Ditahan Kejaksaan, Diduga Korupsi Rp14 T",
-   "summary": "Mantan Gubernur Bank Sentral ditangkap karena dugaan penyelewengan dana. Kasus ini menjadi salah satu berita populer CNBC Indonesia.",
-   "url": "https://www.cnbcindonesia.com/news/20261226053927-4-797267/mantan-gubernur-bank-sentral-ditahan-kejaksaan-diduga-korupsi-rp14-t",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/10/26/mantan-gubernur-bank-sentral-hungaria-gyorgy-matolcsy-tiba-dengan-mobil-polisi-di-markas-besar-kepolisian-di-budapest-hungaria-1793005206685_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "90f1add0347",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-26T14:25:41Z",
-   "title": "SBY Ingatkan Raih Kekuasaan Harus Sah, Halal, Tak Mengakali Konstitusi",
-   "summary": "SBY mengingatkan pentingnya mendapatkan kekuasaan secara sah dan benar. Kekuasaan harus digunakan untuk kepentingan rakyat dan keadilan.",
-   "url": "https://www.cnnindonesia.com/nasional/20261226195756-32-1443208/sby-ingatkan-raih-kekuasaan-harus-sah-halal-tak-mengakali-konstitusi",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/26/susilo-bambang-yudhoyono-1798290484728_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "0342853ca35",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-26T14:00:00Z",
-   "title": "KPK Tetapkan Eks Menag Gus Yaqut Sebagai Tersangka Korupsi Kuota Haji!",
-   "summary": "KPK menetapkan eks Menag Yaqut Cholil Qoumas sebagai tersangka korupsi kuota haji 2023-2024. Dugaan penyalahgunaan kuota haji untuk rakyat Indonesia.",
-   "url": "https://www.cnbcindonesia.com/news/20261226050154-4-797264/kpk-tetapkan-eks-menag-gus-yaqut-sebagai-tersangka-korupsi-kuota-haji",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/03/12/mantan-menteri-agama-yaqut-cholil-qoumas-berjalan-menuju-mobil-tahanan-di-gedung-merah-putih-kpk-jakarta-kamis-1232026-1773317741965_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "bc67e6a190f",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-26T13:45:00Z",
-   "title": "Tol Tanggul Laut RI Sebentar Lagi Nyambung, Semarang-Demak Sejengkal",
-   "summary": "Kementerian PU tengah mempercepat pembangunan Jalan Tol Semarang-Demak untuk pengendalian banjir rob. Begini progresnya.",
-   "url": "https://www.cnbcindonesia.com/news/20261226134243-4-797318/tol-tanggul-laut-ri-sebentar-lagi-nyambung-semarang-demak-sejengkal",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2025/06/19/pembangunan-jalan-tol-semarang-demak-seksi-1-kaligawe-sayung-sepanjang-1064-km-dok-kementerian-pu-1750320627770_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "233435f6208",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-26T13:44:00Z",
-   "title": "150.064 Kendaraan Masuk Tol Trans Sumatra saat Natal-Ini Rute Terpadat",
-   "summary": "Hutama Karya mencatat 150.064 kendaraan melintasi Jalan Tol Trans Sumatera pada Natal 2026. Ini rute dengan trafik terpadat.",
-   "url": "https://www.cnbcindonesia.com/news/20261226202900-4-797415/150064-kendaraan-masuk-tol-trans-sumatra-saat-natal-ini-rute-terpadat",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/26/tol-trans-sumatra-dipadati-pemudik-di-momen-libur-nataru-1798280810575_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "e1be66924cb",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-26T13:35:49Z",
-   "title": "Polisi Tes Urine Awak Pesawat Nataru, 5 Orang Positif Narkoba",
-   "summary": "Polisi menggelar tes urine di Bandara Soetta untuk pilot dan kru. Dari 153 yang diuji, 5 positif narkoba. Keselamatan penumpang jadi prioritas.",
-   "url": "https://www.cnnindonesia.com/nasional/20261226200815-12-1443210/polisi-tes-urine-awak-pesawat-nataru-5-orang-positif-narkoba",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/26/bareskrim-polri-tes-urine-awak-pesawat-5-orang-positif-narkoba-1798281659440_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "b3778ac4fd8",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-26T13:30:10Z",
-   "title": "Prabowo Menerima 20 Akademisi Ekonomi di Hambalang",
-   "summary": "Presiden RI Prabowo Subianto menerima sekitar 20 akademisi bidang ekonomi dari sejumlah perguruan tinggi di Indonesia.",
-   "url": "https://www.cnnindonesia.com/nasional/20261226202248-20-1443212/prabowo-menerima-20-akademisi-ekonomi-di-hambalang",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/26/prabowo-subianto-1798291710866_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "2c7af4b0828",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-26T13:15:05Z",
-   "title": "Hotman Sebut Akan Hadir Bareng Raffi di Sidang Pembunuhan Silva Senin",
-   "summary": "Pengacara Hotman Paris Hutapea bersama Utusan Khusus Presiden Raffi Ahmad bakal mendatangi sidang perkara pembunuhan terhadap Silva Nur Intania Putri.",
-   "url": "https://www.cnnindonesia.com/nasional/20261226180803-12-1443193/hotman-sebut-akan-hadir-bareng-raffi-di-sidang-pembunuhan-silva-senin",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/22/alasan-pn-surabaya-sempat-larang-ibu-korban-silva-masuk-ruang-sidang-1797934637306_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "d401eabadac",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-26T13:10:09Z",
-   "title": "SBY Tegaskan TNI-Polri Abdi Rakyat: Jangan Ada Parcok, Partai Ijo",
-   "summary": "Presiden ke-6 RI Susilo Bambang Yudhoyono meminta TNI dan Polri tidak tergoda kekuasaan.",
-   "url": "https://www.cnnindonesia.com/nasional/20261226195752-20-1443207/sby-tegaskan-tni-polri-abdi-rakyat-jangan-ada-parcok-partai-ijo",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/26/susilo-bambang-yudhoyono-1798290484728_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "8e89cf6214a",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-26T13:07:08Z",
-   "title": "China dan Korea Perang Diskon Gila-gilaan Harga Mobil Listrik di RI",
-   "summary": "Persaingan penjualan mobil listrik semakin ketat menjelang 2026. Korea dan China tawarkan diskon besar. Ini daftarnya.",
-   "url": "https://www.cnbcindonesia.com/news/20261226130534-4-797310/china-dan-korea-perang-diskon-gila-gilaan-harga-mobil-listrik-di-ri",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2025/01/16/foto-kolase-logo-byd-dan-hyundai-ap-photo_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "7ec1ffcca4f",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-26T13:00:01Z",
-   "title": "Gebrakan Bahlil di Awal Tahun: Pangkas Produksi Batu Bara-Nikel RI",
-   "summary": "Menko Hilirisasi dan Energi sekaligus Menteri ESDM Bahlil Lahadalia punya gebrakan baru di awal tahun 2026",
-   "url": "https://www.cnbcindonesia.com/news/20261226080330-4-797283/gebrakan-bahlil-di-awal-tahun-pangkas-produksi-batu-bara-nikel-ri",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/02/menko-hilirisasi-dan-transisi-energi-sekaligus-menteri-esdm-bahlil-lahadalia-saat-menyampaikan-sambutan-dalam-seminar-nasional-1796190911950_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "a8d8df1c88a",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-26T12:48:10Z",
-   "title": "Kapal Menumpuk di Muara Angke, KKP Pastikan Tak Ada Kendala Perizinan",
-   "summary": "KKP memastikan kepadatan kapal di Muara Angke bukan karena masalah perizinan. Faktor operasional dan cuaca jadi penyebab utama.",
-   "url": "https://www.cnbcindonesia.com/news/20261226194442-4-797405/kapal-menumpuk-di-muara-angke-kkp-pastikan-tak-ada-kendala-perizinan",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/26/dok-kementerian-kelautan-dan-perikanan-1798289259469_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "8009be824dc",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-26T12:45:12Z",
-   "title": "Proyek Tol Pejagan-Cilacap Cuma Sampai Ajibarang? Ini Kata PU",
-   "summary": "Kementerian PU rencanakan pembangunan Tol Pejagan-Cilacap pada 2029. Disebut-sebut proyek ini hanya sampai Ajibarang, apa benar?",
-   "url": "https://www.cnbcindonesia.com/news/20261226133111-4-797315/proyek-tol-pejagan-cilacap-cuma-sampai-ajibarang-ini-kata-pu",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2018/06/09/52ebb694-f5b8-4795-a193-5b6908701a5d_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "90db4aa552c",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-26T12:43:49Z",
-   "title": "Balik Lagi! Transmart Full Day Sale Beri Diskon Hingga 50% + 20%",
-   "summary": "Transmart menggelar Full Day Sale pada 27 Desember 2026, menawarkan diskon hingga 50% untuk elektronik dan perlengkapan rumah. Hemat lebih banyak!",
-   "url": "https://www.cnbcindonesia.com/news/20261226193833-4-797404/balik-lagi-transmart-full-day-sale-beri-diskon-hingga-50---20",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2025/03/23/transmart-full-day-sale-1742701562218_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "a3b4b9e0b64",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-26T12:30:40Z",
-   "title": "SBY Ingatkan Bahaya Praktik Demokrasi Semu",
-   "summary": "Presiden ke-6 RI Susilo Bambang Yudhoyono mengingatkan bahaya akan praktik demokrasi semu.",
-   "url": "https://www.cnnindonesia.com/nasional/20261226190517-20-1443201/sby-ingatkan-bahaya-praktik-demokrasi-semu",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/08/16/presiden-ke-6-susilo-bambang-yudhoyono-sby-1786861843702_169.png?w=360&q=90"
-   ]
-  },
-  {
-   "id": "2f2000db5fd",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-26T12:25:15Z",
-   "title": "Polisi Cek Kondisi Bus Pariwisata Menuju Kawasan Bromo",
-   "summary": "Satlantas Polres Probolinggo melakukan ramp check dan pemeriksaan kesehatan pengemudi bus di Rest Area Alia Bromo untuk jaminan keselamatan wisatawan.",
-   "url": "https://www.cnnindonesia.com/nasional/20261226164845-20-1443152/polisi-cek-kondisi-bus-pariwisata-menuju-kawasan-bromo",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/26/polisi-lakukan-ramp-check-bus-pariwisata-di-rest-area-alia-bromo-1798276329799_169.jpeg?w=360&q=90"
    ]
   }
  ]
