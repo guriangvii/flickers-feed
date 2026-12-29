@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T12:57:23Z",
+ "generatedAt": "2026-12-29T20:41:19Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,230 @@
   }
  ],
  "posts": [
+  {
+   "id": "300d41f52e6",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T19:30:08Z",
+   "title": "Komisi III Ngotot Sidang Silva Terbuka, Ungkit Kasus Anak di Kaltim",
+   "summary": "Komisi III DPR mendesak persidangan kasus perundungan maut siswi SMAN 7 Malang digelar terbuka. Penegasan ini terkait keadilan bagi korban dan pelaku.",
+   "url": "https://www.cnnindonesia.com/nasional/20261229202517-12-1444235/komisi-iii-ngotot-sidang-silva-terbuka-ungkit-kasus-anak-di-kaltim",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/29/tak-lagi-pakai-seragam-hoodie-4-terdakwa-pembunuhan-silva-kini-berhijab-1798512775455_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "2d219b95551",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T19:15:01Z",
+   "title": "Putri Candrawathi Buat Lagu dari Lapas, Sampaikan Pesan ke Sambo",
+   "summary": "Putri Candrawathi, terpidana kasus pembunuhan, menciptakan lagu untuk suaminya dari dalam Lapas.",
+   "url": "https://www.cnnindonesia.com/nasional/20261229204554-12-1444242/putri-candrawathi-buat-lagu-dari-lapas-sampaikan-pesan-ke-sambo",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2023/08/24/pc-di-lapas-perempuan-jakarta_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "eca10c90c00",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T19:00:44Z",
+   "title": "Bandung Siapkan Pengamanan Tahun Baru, Antisipasi Kelompok Motor",
+   "summary": "Polisi siapkan pengamanan malam Tahun Baru 2027 di Bandung. Fokus pada pengendalian keramaian dan rekayasa lalu lintas untuk menjaga ketertiban umum.",
+   "url": "https://www.cnnindonesia.com/nasional/20261229195126-20-1444214/bandung-siapkan-pengamanan-tahun-baru-antisipasi-kelompok-motor",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2018/01/01/f028e451-a40c-4314-8978-6d6ef11738d8_169.jpg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "3d1df0cb6ed",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T18:30:23Z",
+   "title": "Polisi Batasi Kendaraan di Puncak Bogor saat Malam Tahun Baru",
+   "summary": "Polisi akan batasi kendaraan di Puncak Bogor saat malam Tahun Baru 2027 jika arus mencapai 50-60 ribu. Tidak ada sistem one way pada malam tersebut.",
+   "url": "https://www.cnnindonesia.com/nasional/20261229192526-20-1444202/polisi-batasi-kendaraan-di-puncak-bogor-saat-malam-tahun-baru",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2022/12/31/jalur-wisata-puncak-bogor-mulai-dipadati-kendaaraan-1_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "105b76fdcdb",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T17:30:02Z",
+   "title": "Menkes Dorong Registri Kasus Gigitan Ular di Indonesia",
+   "summary": "Menkes Budi Gunadi Sadikin dorong registri kasus gigitan ular dan produksi antivenom lokal. Edukasi pencegahan juga penting untuk masyarakat.",
+   "url": "https://www.cnnindonesia.com/nasional/20261229160144-20-1444112/menkes-dorong-registri-kasus-gigitan-ular-di-indonesia",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2021/09/17/ilustrasi-usir-ular-dari-rumah_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "8c27072df7e",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T17:15:31Z",
+   "title": "Polisi Ekshumasi Jenazah Siswa SDN Tajem Diduga Korban Bullying",
+   "summary": "Polresta Sleman naikkan status kasus dugaan perundungan siswa SDN Tajem ke penyidikan. Ekshumasi dilakukan untuk mengungkap penyebab kematian.",
+   "url": "https://www.cnnindonesia.com/nasional/20261229185229-12-1444189/polisi-ekshumasi-jenazah-siswa-sdn-tajem-diduga-korban-bullying",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/21/dugaan-kasus-perundungan-terhadap-siswa-kelas-1-sdn-tajem-sleman-1797845729119_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "58d6b3d2834",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T16:55:49Z",
+   "title": "Sidang Silmy Karim Ungkap Ada Setoran Rp4 Miliar Urus Izin Tinggal WNA",
+   "summary": "Saksi Rusli Pemi mengaku menyetorkan Rp3-4 miliar kepada Juniadi untuk pengurusan dokumen keimigrasian. Kasus ini melibatkan dugaan pemerasan dan gratifikasi.",
+   "url": "https://www.cnnindonesia.com/nasional/20261229194243-12-1444210/sidang-silmy-karim-ungkap-ada-setoran-rp4-miliar-urus-izin-tinggal-wna",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/10/29/sidang-perdana-silmy-karim-1793258929361_169.png?w=360&q=90"
+   ]
+  },
+  {
+   "id": "893aa54a867",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T16:45:13Z",
+   "title": "Kuasa Hukum: Kasus Motor Listrik MBG Masuk Ranah Hukum Administrasi",
+   "summary": "Kuasa hukum Andri Mulyono menilai masalah pengadaan motor listrik untuk program MBG harus diselesaikan secara administrasi, bukan pidana.",
+   "url": "https://www.cnnindonesia.com/nasional/20261229201256-12-1444231/kuasa-hukum-kasus-motor-listrik-mbg-masuk-ranah-hukum-administrasi",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/06/12/kejagung-tahan-komisaris-vendor-motor-listrik-mbg-1781269951259_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "835ddd6e540",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T15:10:00Z",
+   "title": "Porak-poranda, Kondisi Terkini Bangunan Kuba Usai Dibombardir AS",
+   "summary": "Serangan udara AS hancurkan fasilitas militer di Pelabuhan Havana, Kuba. Citra satelit memperlihatkan bangunan runtuh dan puing berserakan.",
+   "url": "https://www.cnbcindonesia.com/news/20261229153507-7-798145/porak-poranda-kondisi-terkini-bangunan-kuba-usai-dibombardir-as",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/29/aparat-militer-dan-personel-terkait-memeriksa-puing-puing-bangunan-yang-rusak-di-sebuah-galangan-kapal-militer-setelah-preside-1798533295708_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "27bd9554952",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T15:00:00Z",
+   "title": "\"Harry Potter\" Dijatuhi Hukuman 34 Tahun Penjara di Thailand",
+   "summary": "Aktivis yang dikenal sebagai \"Harry Potter\", dijatuhi hukuman penjara total 34 tahun karena menghina monarki. Ini jadi sorotan internasional",
+   "url": "https://www.cnbcindonesia.com/news/20261229170951-4-798193/harry-potter-dijatuhi-hukuman-34-tahun-penjara-di-thailand",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/11/02/arnon-nampa-aktivis-pro-demokrasi-thailand-1793598903330_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "3a9e5397726",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T14:50:00Z",
+   "title": "Pengusaha Miliarder Diperiksa Kejaksaan, Terseret Penipuan Rp 1 T",
+   "summary": "Kejaksaan perintahkan penyidikan terhadap miliarder Michael Kim terkait penjualan obligasi Homeplus.",
+   "url": "https://www.cnbcindonesia.com/news/20261229163302-4-798168/pengusaha-miliarder-diperiksa-kejaksaan-terseret-penipuan-rp-1-t",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/29/pengusaha-miliarder-asal-amerika-michael-byungju-kim-1798538810283_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "7ee70582dab",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T14:40:00Z",
+   "title": "Ternyata Ada Dendam Kesumat Trump ke Kuba: Aset AS Rp 378 T Dirampas!",
+   "summary": "Serangan udara AS ke Kuba pada 28 Desember 2026 mengungkit kembali ketegangan sejarah. Artikel ini membahas nasionalisasi aset AS",
+   "url": "https://www.cnbcindonesia.com/news/20261229130009-4-798059/ternyata-ada-dendam-kesumat-trump-ke-kuba-aset-as-rp-378-t-dirampas",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/29/wisata-kuba-cayo-santa-maria-1798537307359_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "4c857b66ad4",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T14:35:12Z",
+   "title": "Polri Selidiki Kasus Kuota Impor Bawang Putih: 163 Kontainer Ditahan",
+   "summary": "Bareskrim Polri selidiki dugaan pelanggaran kuota impor bawang putih. Temukan 163 kontainer melebihi kuota di tiga pelabuhan.",
+   "url": "https://www.cnbcindonesia.com/news/20261229212512-4-798240/polri-selidiki-kasus-kuota-impor-bawang-putih-163-kontainer-ditahan",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/29/bareskrim-polri-menyelidiki-dugaan-pelanggaran-ketentuan-kuota-impor-bawang-putih-yang-masuk-ke-indonesia-melalui-tiga-pelabuh-1798554825788_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "7083313ba08",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T14:30:00Z",
+   "title": "Jreng! Putin Ngaku Salah dan Minta Maaf, Ada Apa?",
+   "summary": "Presiden Putin mengakui kesalahan Rusia atas insiden rudal yang memasuki Finlandia. Dia meminta maaf dan menjelaskan gangguan teknis sebagai penyebabnya.",
+   "url": "https://www.cnbcindonesia.com/news/20261229142138-4-798120/jreng-putin-ngaku-salah-minta-maaf-ada-apa",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/10/21/russia-china-1792596346478_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "73557d423e6",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T14:10:00Z",
+   "title": "Siap-Siap! Kapasitas Pembangkit RI Bakal Naik 2,5 Kali Lipat di 2030",
+   "summary": "Kapasitas pembangkit listrik Indonesia akan mengalami peningkatan hingga 2,5 kali lipat",
+   "url": "https://www.cnbcindonesia.com/news/20261229164400-4-798172/siap-siap-kapasitas-pembangkit-ri-bakal-naik-25-kali-lipat-di-2030",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/18/pembangkit-listrik-tenaga-gas-dan-uap-pltgu-tanjung-uncang-batam-1797596133148_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "f2b101bb20c",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T14:00:00Z",
+   "title": "Saat Seskab Teddy Membantah Isu Indonesia akan Chaos",
+   "summary": "Sekretaris Kabinet Teddy Indra Wijaya menegaskan RI tetap stabil dan terkendali, meski ada isu chaos. Daya beli masyarakat terjaga dan perekonomian positif.",
+   "url": "https://www.cnbcindonesia.com/news/20261229113855-4-798035/saat-seskab-teddy-membantah-isu-indonesia-akan-chaos",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/03/25/seskab-teddy-indra-wijaya-mengikuti-rapat-koordinasi-lintas-kl-yang-dipimpin-oleh-menko-perekonomian-airlangga-hartarto-secara-1774399784456_169.png?w=1200&q=90"
+   ]
+  },
   {
    "id": "3a03a84a1f8",
    "sourceName": "CNN Indonesia",
@@ -1918,230 +2142,6 @@
    "category": "Nasional",
    "images": [
     "https://akcdn.detik.net.id/visual/2026/12/27/pdip-1798350407917_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "49d9d8cb9b6",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T06:00:28Z",
-   "title": "Video: 2027, Pemerintah Perkuat Program Unggulan MBG - Kopdes",
-   "summary": "2027, Pemerintah Perkuat Program Unggulan MBG, Kopdes - Revitalisasi 100 Ribu Sekolah",
-   "url": "https://www.cnbcindonesia.com/news/20261217160052-8-795149/video-2027-pemerintah-perkuat-program-unggulan-mbg--kopdes",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/17/2027-pemerintah-perkuat-program-unggulan-mbg-kopdes-revitalisasi-100-ribu-sekolah-1797498412234_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "264c203bdb0",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T06:00:00Z",
-   "title": "\"Neraka\" di Perbatasan, 2 Negara Muslim Asia Terjebak Perang Berdarah",
-   "summary": "Konflik antara Pakistan dan Afghanistan memanas di 2026, dengan serangan udara dan drone. Korban sipil meningkat, sementara upaya diplomatik belum berhasil.",
-   "url": "https://www.cnbcindonesia.com/news/20261227114003-4-797486/neraka-di-perbatasan-2-negara-muslim-asia-terjebak-perang-berdarah",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2025/10/15/konflik-di-perbatasan-afghanistan-dan-pakistan-kembali-memanas-puluhan-orang-di-kedua-pihak-tewas-1760531709966_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "faf2433d219",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T05:55:43Z",
-   "title": "Polisi Terima 14 Laporan Kasus Dugaan Penipuan Tiket Konser BTS",
-   "summary": "Polisi menerima sebanyak 14 laporan terkait dugaan kasus penipuan pembelian tiket konser boygroup asal Korea Selatan, Bangtan Boys (BTS).",
-   "url": "https://www.cnnindonesia.com/nasional/20261227125135-12-1443323/polisi-terima-14-laporan-kasus-dugaan-penipuan-tiket-konser-bts",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/26/jasa-make-up-penggemar-bts-1798275191465_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "bf23024d43c",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T05:55:23Z",
-   "title": "Said Abdullah Fasilitasi Komika Jatim Tembus Panggung Nasional",
-   "summary": "DPD PDI Perjuangan Jatim berkomitmen membina komika lokal pasca kompetisi Berani Berkomedi 2026, menyediakan Golden Ticket untuk tampil di SUCI 2027.",
-   "url": "https://www.cnnindonesia.com/nasional/20261227125211-633-1443324/said-abdullah-fasilitasi-komika-jatim-tembus-panggung-nasional",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/27/pdip-1798350408176_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "71da6b672e6",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T04:56:44Z",
-   "title": "Ada apa di balik ketegangan antara Amerika Serikat dan Kuba saat ini?",
-   "summary": "Serangkaian sanksi ekonomi dan ancaman tindakan militer yang semakin keras dari Trump telah membuat ketegangan antara Amerika Serikat dan Kuba mencapai titik tertinggi baru.",
-   "url": "https://www.bbc.com/indonesia/articles/c53991kjxn23o?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg"
-   ]
-  },
-  {
-   "id": "18c4cdf7f65",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T01:29:05Z",
-   "title": "Dari penguin dengan suara khas hingga serangga yang 'mirip Taylor Swift': Inilah satwa yang belum dikenal dunia sains sebelum 2026",
-   "summary": "Setiap tahun, para ilmuwan di berbagai penjuru dunia menemukan spesies yang sebelumnya belum dikenal dunia sains. Namun, apakah semua spesies tersebut merupakan bentuk kehidupan yang baru berevolusi? Bagaimana para ilmuwan memastikan…",
-   "url": "https://www.bbc.com/indonesia/articles/c5399nxz9m07o?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/079d/live/afeaca20-fee2-11f1-83aa-1be806eb3ef7.jpg"
-   ]
-  },
-  {
-   "id": "6015487c63d",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T01:26:17Z",
-   "title": "KMP Tribuana 1 yang Kandas Dievakuasi, Ratusan Penumpang Dialihkan",
-   "summary": "KMP Tribuana 1 berhasil lepas dari area kandas di perairan Bakauheni, Lampung Selatan. Seluruh penumpang kini dialihkan ke kapal lain.",
-   "url": "https://www.cnnindonesia.com/nasional/20261227082346-20-1443257/kmp-tribuana-1-yang-kandas-dievakuasi-ratusan-penumpang-dialihkan",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2025/04/04/arus-balik-pemudik-di-pelabuhan-merak-1743752390367_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "7644f08a871",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T01:15:39Z",
-   "title": "Perhatian! Pendaftaran CPNS 2026 Ditutup Hari Ini, 27 Desember",
-   "summary": "Pendaftaran CPNS 2026 memasuki hari terakhir. Hingga kini, 3,57 juta pelamar terdaftar, namun banyak yang belum menyelesaikan proses.",
-   "url": "https://www.cnbcindonesia.com/news/20261227073239-4-797458/perhatian-pendaftaran-cpns-2026-ditutup-hari-ini-27-desember",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2024/10/25/sejumlah-peserta-mengikuti-tes-seleksi-kompetensi-dasar-skd-calon-pegawai-negeri-sipil-cpns-2024-formasi-kementerian-kesehatan-15_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "5a1ebe17316",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T01:00:48Z",
-   "title": "KSOP Bakauheni Evakuasi KMP Tribuana 1",
-   "summary": "KSOP Kelas IV Bakauheni telah mengevakuasi KMP Tribuana 1 yang kandas di P. Kelapa, Bakauheni, Lampung pada Minggu (27/12).",
-   "url": "https://www.cnnindonesia.com/nasional/20261227075812-20-1443252/ksop-bakauheni-evakuasi-kmp-tribuana-1",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/17/kapasitas-angkutan-laut-untuk-libur-akhir-tahun-1797507745641_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "e565ab94610",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T00:41:05Z",
-   "title": "Basarnas: KMP Tribuana 1 Kandas Akibat Cuaca Buruk",
-   "summary": "Basarnas mengungkap KMP Tribuana 1 yang kandas di P. Kelapa, Bakauheni, Lampung dikarenakan cuaca buruk.",
-   "url": "https://www.cnnindonesia.com/nasional/20261227073654-20-1443242/basarnas-kmp-tribuana-1-kandas-akibat-cuaca-buruk",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2024/03/30/penyeberangan-merak-ke-bakauheni_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "83ef539a484",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T00:40:23Z",
-   "title": "Alasan Marinir TNI AL Tak Pakai PDL Malvinas Lagi Per Januari 2027",
-   "summary": "Korps Marinir TNI Angkatan Laut (TNI AL) tidak lagi menggunakan pakaian dinas lapangan (PDL) motif Malvinas mulai 1 Januari 2027.",
-   "url": "https://www.cnnindonesia.com/nasional/20261227071623-12-1443239/alasan-marinir-tni-al-tak-pakai-pdl-malvinas-lagi-per-januari-2027",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2021/07/14/marinir-indonesia-as-senyap-dalam-latihan-anti-teror-4_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "acbc3bf59d9",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T00:15:55Z",
-   "title": "Bak Mau Perang! Penampakan Bangladesh Siaga Jelang Hasina Pulang",
-   "summary": "Bangladesh perketat pengamanan perbatasan menjelang rencana kepulangan Sheikh Hasina dari India pada 28 Desember 2026, di tengah ancaman kerusuhan politik.",
-   "url": "https://www.cnbcindonesia.com/news/20261226181751-7-797393/bak-mau-perang-penampakan-bangladesh-siaga-jelang-hasina-pulang",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/26/anggota-border-guard-bangladesh-bgb-berjaga-di-perbatasan-pelabuhan-darat-benapole-yang-berbatasan-dengan-india-di-tengah-renc-1798283861969_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "2da6e31add1",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T00:00:30Z",
-   "title": "Di Balik Seleksi CPNS 2026, Jutaan Orang Berebut Masa Depan",
-   "summary": "Pendaftaran CPNS 2026 diperpanjang hingga 27 Desember dengan lebih dari 3,57 juta pelamar. Formasi terbatas, namun antusiasme tetap tinggi.",
-   "url": "https://www.cnbcindonesia.com/news/20261226185442-4-797402/di-balik-seleksi-cpns-2026-jutaan-orang-berebut-masa-depan",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/11/25/konferensi-pers-pengumuman-seleksi-cpns-2026-di-jakarta-rabu-25112026-1795582130774_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "0c271e84f80",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T00:00:26Z",
-   "title": "Telat Terbang, Korean Air Bayar 61 Penumpang Masing-Masing Rp2,7 Juta",
-   "summary": "Pengadilan Seoul memerintahkan Korean Air membayar ganti rugi 200.000 won kepada 61 penumpang akibat keterlambatan penerbangan hampir tujuh jam.",
-   "url": "https://www.cnbcindonesia.com/news/20261226230326-4-797450/telat-terbang-korean-air-bayar-61-penumpang-masing-masing-rp27-juta",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2020/11/16/maskapai-korean-air-ap_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "d50f2e44982",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-26T23:30:50Z",
-   "title": "Puncak Arus Balik Libur Natal Diprediksi Hari Ini, 27 Desember 2026",
-   "summary": "Arus balik libur Natal 2026 diprediksi puncaknya pada 27 Desember 2026.",
-   "url": "https://www.cnbcindonesia.com/news/20261226223550-4-797440/puncak-arus-balik-libur-natal-diprediksi-hari-ini-27-desember-2026",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2025/09/01/suasana-arus-lalu-lintas-di-ruas-jalan-gatot-subroto-jakarta-senin-192025-1756709504832_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "3a0fc7356a0",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-26T23:25:33Z",
-   "title": "Basarnas: KMP Tribuana Kandas, Seluruh 666 Penumpang Selamat",
-   "summary": "KMP Tribuana yang merupakan kapal penyeberangan dari Bakauheni menuju Merak mengalami masalah dan kandas. Seluruh 666 penumpang selamat.",
-   "url": "https://www.cnnindonesia.com/nasional/20261227062143-20-1443236/basarnas-kmp-tribuana-kandas-seluruh-666-penumpang-selamat",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2023/05/30/ilustrasi-kapal-tenggelam-5_169.jpeg?w=360&q=90"
    ]
   }
  ]
