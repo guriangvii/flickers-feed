@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T20:41:19Z",
+ "generatedAt": "2026-12-30T01:41:33Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,244 @@
   }
  ],
  "posts": [
+  {
+   "id": "d6265f779ac",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T01:30:00Z",
+   "title": "Belanja Jor-Joran Awal Tahun, Warga RI Awas Kehabisan Napas di 2027",
+   "summary": "Chief Economist Bank Mandiri, Andry Asmoro, memprediksi belanja masyarakat Indonesia akan terkonsentrasi awal tahun 2027.",
+   "url": "https://www.cnbcindonesia.com/news/20261230073717-4-798259/belanja-jor-joran-awal-tahun-warga-ri-awas-kehabisan-napas-di-2027",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2018/06/01/caa57ec1-0440-4514-a8b5-51efd2a1b1a4_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "a6c054118db",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T01:27:54Z",
+   "title": "Sistem Buka-Tutup Jalur Puncak Malam Tahun Baru Diterapkan Situasional",
+   "summary": "Pemkab dan Polres Bogor meniadakan car free night di kawasan Puncak pada malam Tahun Baru 2027. Sistem buka-tutup diberlakukan situasional.",
+   "url": "https://www.cnnindonesia.com/nasional/20261230082152-20-1444287/car-free-night-puncak-bogor-ditiadakan-saat-malam-tahun-baru-2027",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2018/06/13/6975ccaf-02c2-48f4-8bb0-8b3c1455c27f_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "1bcc335cdce",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T01:22:51Z",
+   "title": "Amran Beri Kabar Ada Investor China Mau Masuk RI Bawa Duit Rp 184 T",
+   "summary": "Wapres Amran beri kabar ada Investor China siap investasi US$10 miliar di Indonesia untuk industri di sektor ini.",
+   "url": "https://www.cnbcindonesia.com/news/20261230081959-4-798272/amran-beri-kabar-ada-investor-china-mau-masuk-ri-bawa-duit-rp-184-t",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/28/wakil-presiden-ri-andi-amran-sulaiman-saat-membuka-rapat-koordinasi-percepatan-investasi-di-kompleks-istana-wakil-presiden-ri--1798428022427_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "2fd9914f0e1",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T01:20:00Z",
+   "title": "Gaji Rp 20 Juta Bisa Dapat Subsidi KPR, Ini Syarat Lengkapnya",
+   "summary": "Pemerintah siapkan insentif kepemilikan rumah bagi pekerja bergaji Rp20 juta. Anggaran Rp15,4 triliun.",
+   "url": "https://www.cnbcindonesia.com/news/20261230052654-4-798244/gaji-rp-20-juta-bisa-dapat-subsidi-kpr-ini-syarat-lengkapnya",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/23/presiden-ri-prabowo-subianto-dalam-akad-massal-71000-unit-kpr-rumah-subsidi-dan-kur-perumahan-1-triliun-rupiah-4265-umkm-tangk-1798008919065_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "a63fe2cabb8",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T01:10:01Z",
+   "title": "60% Cuan Perusahaan Tambang Resmi Buat Negara, Ini Detil Aturannya",
+   "summary": "Kemenkeu merilis PMK 95/2026",
+   "url": "https://www.cnbcindonesia.com/news/20261230075150-4-798262/60-cuan-perusahaan-tambang-resmi-buat-negara-ini-detil-aturannya",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2023/11/17/aktivitas-pertambangan-batubara-milik-bayan-resources-di-tabangpakar-kalimantan-jumat-17112023-cnbc-indonesiamuhammad-sabki-23_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "38946953087",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T01:05:12Z",
+   "title": "Hasil Pertemuan Darurat DK PBB soal Kuba, AS Dikucilkan Dunia?",
+   "summary": "AS menghadapi kecaman internasional setelah serangan militer ke Kuba. PBB dan negara besar mendesak dialog, sementara Trump bersikeras demi keamanan nasional.",
+   "url": "https://www.cnbcindonesia.com/news/20261230075954-4-798264/hasil-pertemuan-darurat-dk-pbb-soal-kuba-as-dikucilkan-dunia",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/30/cuba-crisisusa-un-1798592563712_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "2f6000cecf6",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T01:00:24Z",
+   "title": "Di tengah kobaran api dan amuk massa, warga Papua lindungi dan selamatkan kelompok pendatang saat kerusuhan Wamena – 'Mereka tidak bersalah, jangan bakar'",
+   "summary": "Di balik duka tragedi kerusuhan Wamena, liputan kolaborasi BBC News Indonesia bersama Jubi menemukan sejumlah orang yang memenangkan rasa kemanusiaan dengan menyelamatkan banyak nyawa.",
+   "url": "https://www.bbc.com/indonesia/articles/cmp33wl0ndx9o?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/600d/live/397658e0-03e8-11f2-857b-116d6e26972c.png"
+   ]
+  },
+  {
+   "id": "2664cdc73b8",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T00:46:01Z",
+   "title": "Pangandaran Diguncang Gempa Bumi Magnitudo 4,5 Tengah Malam",
+   "summary": "Kabupaten Pangandara sempat diguncang gempa bumi magnitudo 4,5 tengah malam",
+   "url": "https://www.cnbcindonesia.com/news/20261230073430-4-798260/pangandaran-diguncang-gempa-bumi-magnitudo-45-tengah-malam",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/09/03/ilustrasi-gempa-bumi-dok-bpbdbandaacehkotagoid-1788410840757_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "02fd8201c37",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T00:36:46Z",
+   "title": "Dua Pria Disandera dan Dianiaya 3 Hari di Garasi Rumah Cilincing Jakut",
+   "summary": "Polres Metro Jakarta Utara membongkar kasus penyanderaan dan penganiayaan dua pria di sebuah garasi di Cilincing. Sepuluh orang ditetapkan sebagai tersangka.",
+   "url": "https://www.cnnindonesia.com/nasional/20261230072752-12-1444279/dua-pria-disandera-dan-dianiaya-3-hari-di-garasi-rumah-cilincing-jakut",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2019/01/16/7f212ea7-d76a-480b-a740-cf34558cf901_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "2427c4b097e",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T00:21:02Z",
+   "title": "2 Istri Bandar Sabu yang Kabur dari Polres Majene Jadi Tersangka TPPU",
+   "summary": "Polres Majene menetapkan dua istri dari bandar narkoba Santo sebagai tersangka kasus dugaan pencucian uang. Santo juga sudah berstatus tersangka dan buron.",
+   "url": "https://www.cnnindonesia.com/nasional/20261230070541-12-1444273/2-istri-bandar-sabu-yang-kabur-dari-polres-majene-jadi-tersangka-tppu",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2016/03/11/f7cd9f2f-efb3-443d-8a1c-a7309cb6cc47_169.jpg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "0f6a9d05727",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T00:10:00Z",
+   "title": "Mutasi Polri, Dankor Brimob hingga Gubernur Akpol Diganti",
+   "summary": "Polri kembali melakukan penyegaran organisasi dengan pergantian 90 perwira tinggi dan menengah lewat Telegram yang baru ditandatangani Kapolri Suyudi Ario Seto.",
+   "url": "https://www.cnnindonesia.com/nasional/20261230063647-12-1444271/mutasi-polri-dankor-brimob-hingga-gubernur-akpol-diganti",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/27/rilis-kasus-jaringan-narkotika-provinsi-sumsel-dan-aceh-1798361626488_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "b36c064f404",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T23:58:28Z",
+   "title": "INFOGRAFIS: Tarif Baru dan Sistem Integrasi Transportasi Umum Jakarta",
+   "summary": "Pemerintah Provinsi DKI Jakarta menetapkan tarif baru sejumlah transportasi publik di Ibu Kota dan penerapan sistem integrasi.",
+   "url": "https://www.cnnindonesia.com/nasional/20261229191845-23-1444200/infografis-tarif-baru-dan-sistem-integrasi-transportasi-umum-jakarta",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/29/infografis-tarif-baru-dan-sistem-integrasi-transportasi-umum-jakarta-1798538048936_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "4565f07ce17",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T23:56:29Z",
+   "title": "Dua Jet Tempur F-16 AS Tabrakan, Begini Nasib Pilotnya",
+   "summary": "Dua jet tempur F-16 AS bertabrakan di Bandara Tucson, Arizona, memicu kebakaran. Kedua pilot selamat, FAA selidiki penyebab insiden.",
+   "url": "https://www.cnbcindonesia.com/news/20261230065402-4-798251/dua-jet-tempur-f-16-as-tabrakan-begini-nasib-pilotnya",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/30/usa-crasharizona-1798588575405_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "2c0dd822238",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T23:44:32Z",
+   "title": "Jejak Partai Demokrat Somasi Akun YouTube Buntut Konten Terkait SBY",
+   "summary": "Partai Demokrat kembali melayangkan somasi imbas dari konten YouTube yang menuding Susilo Bambang Yudhoyono (SBY).",
+   "url": "https://www.cnnindonesia.com/nasional/20261230062052-32-1444263/jejak-partai-demokrat-somasi-akun-youtube-buntut-konten-terkait-sby",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/08/16/presiden-ke-6-susilo-bambang-yudhoyono-sby-1786861843565_169.png?w=360&q=90"
+   ]
+  },
+  {
+   "id": "c84d8d11daf",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T23:32:11Z",
+   "title": "Prabowo Kumpulkan Petinggi TNI-Polri di Istana Sepulang dari Papua",
+   "summary": "Prabowo menggelar rapat terbatas dengan pimpinan TNI-Polri di Istana semalam, membahas situasi nasional dan kesiapsiagaan menjelang tahun baru.",
+   "url": "https://www.cnnindonesia.com/nasional/20261230062432-20-1444266/prabowo-kumpulkan-petinggi-tni-polri-di-istana-sepulang-dari-papua",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/10/13/presiden-ri-prabowo-subianto-1791843716660_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "de3534977a0",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T23:30:00Z",
+   "title": "Potret Demo Kecam Serangan AS ke Kuba di Seluruh Dunia",
+   "summary": "Ribuan orang di berbagai negara turun ke jalan mengecam serangan udara AS terhadap Kuba, mulai dari Eropa, Amerika Latin hingga Asia.",
+   "url": "https://www.cnbcindonesia.com/news/20261229193901-7-798220/potret-demo-kecam-serangan-as-ke-kuba-di-seluruh-dunia",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/29/seorang-pengunjuk-rasa-mengibarkan-bendera-kuba-sementara-orang-orang-lain-menyalakan-suar-dalam-sebuah-aksi-protes-menentang--1798547795555_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "6248c70fce5",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-29T23:23:02Z",
+   "title": "Profil Sabilul Alif, Gubernur Akpol Baru Mantan Ajudan Wapres Ma'ruf",
+   "summary": "Kapolri Suyudi menunjuk Irjen Pol Sabilul Alif sebagai Gubernur Akpol, menggantikan Irjen Pol Yoseph Wihastono.",
+   "url": "https://www.cnnindonesia.com/nasional/20261229184226-12-1444185/profil-sabilul-alif-gubernur-akpol-baru-mantan-ajudan-wapres-maruf",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2023/01/19/brigjen-pol-sabilul-alif_169.jpeg?w=360&q=90"
+   ]
+  },
   {
    "id": "300d41f52e6",
    "sourceName": "CNN Indonesia",
@@ -1906,242 +2144,6 @@
    "category": "Nasional",
    "images": [
     "https://akcdn.detik.net.id/visual/2026/12/26/army-bts-di-gbk-1798275987969_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "a48900c54a5",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T10:50:31Z",
-   "title": "Ledi Bandar Narkoba Sumsel Dulunya Pilot Remix 'Sikok Bagi Duo'",
-   "summary": "Bandar narkoba Ledi, dikenal sebagai DJ remix, diduga mengendalikan jaringan peredaran narkotika di Sumsel. Polisi amankan 30 orang terkait kasus ini.",
-   "url": "https://www.cnnindonesia.com/nasional/20261227165024-12-1443371/ledi-bandar-narkoba-sumsel-dulunya-pilot-remix-sikok-bagi-duo",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/27/dj-remix-sikok-bagi-duo-jadi-pilot-narkoba-ke-pesta-1798364161238_169.png?w=360&q=90"
-   ]
-  },
-  {
-   "id": "597501de4f3",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T10:21:15Z",
-   "title": "Jaringan Narkoba Ledi di Sumsel Dapat Pasokan dari Aceh",
-   "summary": "Jaringan peredaran gelap narkotika yang diduga dikendalikan bandar berinisial Ledi di Sumatera Selatan (Sumsel) ternyata mendapat pasokan dari Aceh.",
-   "url": "https://www.cnnindonesia.com/nasional/20261227163300-12-1443367/jaringan-narkoba-ledi-di-sumsel-dapat-pasokan-dari-aceh",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/27/rilis-kasus-jaringan-narkotika-provinsi-sumsel-dan-aceh-1798361466512_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "a7055f2ce3c",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T09:55:41Z",
-   "title": "Salah sayatan bisa membuat seseorang kehilangan kemampuan berbahasa – Bagaimana ahli bedah otak menjaga kemampuan bicara pasien?",
-   "summary": "Pasien yang menguasai lebih dari satu bahasa berisiko kehilangan kemampuan berbahasa saat menjalani operasi otak. Namun, para ahli bedah telah mengembangkan berbagai cara untuk mempertahankan kemampuan tersebut, mulai dari penggunaan peta…",
-   "url": "https://www.bbc.com/indonesia/articles/cw3003rezv45o?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a138/live/121bad50-fd2f-11f1-857b-116d6e26972c.jpg"
-   ]
-  },
-  {
-   "id": "eab06d4bff4",
-   "sourceName": "Tempo",
-   "username": "tempodotco",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T08:59:54Z",
-   "title": "Survei LSI: 76 Persen Warga Puas dengan Kinerja Pemkot Cilegon di Bawah Kepemimpinan Robinsar",
-   "summary": "Hasil survei LSI menunjukkan 76 persen warga puas terhadap pembangunan Kota Cilegon, sementara masyarakat berharap pemerintah memprioritaskan lapangan kerja, pendidikan, dan infrastruktur.",
-   "url": "https://nasional.tempo.co/read/2126410/survei-lsi-76-persen-warga-puas-dengan-kinerja-pemkot-cilegon-di-bawah-kepemimpinan-robinsar",
-   "category": "Nasional",
-   "images": []
-  },
-  {
-   "id": "db1d7557986",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T08:36:11Z",
-   "title": "Korban Penipuan Tiket BTS Capai 118 Orang, Total Kerugian Rp1,52 M",
-   "summary": "Polisi mengusut tiga kasus terkait dugaan tindak pidana penipuan tiket konser boygroup asal Korea Selatan, Bangtan Boys (BTS).",
-   "url": "https://www.cnnindonesia.com/nasional/20261227153102-12-1443350/korban-penipuan-tiket-bts-capai-118-orang-total-kerugian-rp152-m",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/26/jasa-make-up-penggemar-bts-1798275172720_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "9594eba4024",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T08:20:12Z",
-   "title": "Rumah-rumah Kim Jong Un direnovasi, disebut \"demi kenyamanan sang diktator\" dan \"kesalahan yang mahal\"",
-   "summary": "Setidaknya tujuh dari sekitar dua lusin kompleks milik Kim Jong Un mengalami renovasi antara Mei dan Juni, menurut analisis BBC.",
-   "url": "https://www.bbc.com/indonesia/articles/cqgll2p5lxk8o?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc6d/live/df002c40-f926-11f1-8195-9b194497d3ab.jpg"
-   ]
-  },
-  {
-   "id": "f5f430e4655",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T08:20:08Z",
-   "title": "Arus Balik Natal, 48 Ribu Penumpang KA Tiba di Jakarta",
-   "summary": "PT KAI Daop 1 Jakarta mencatat 48.088 penumpang KAJJ tiba pada 27 Desember 2026, meningkat 9,9% dari hari sebelumnya, menandai arus balik libur Natal.",
-   "url": "https://www.cnnindonesia.com/nasional/20261227144807-20-1443337/arus-balik-natal-48-ribu-penumpang-ka-tiba-di-jakarta",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/19/penumpang-padati-stasiun-pasar-senen-untuk-mudik-dan-liburan-nataru-1797655527572_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "7413b06b591",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T07:50:12Z",
-   "title": "Sejarah LDII yang Dinyatakan Sesat oleh MUI",
-   "summary": "Majelis Ulama Indonesia (MUI) menyatakan ajaran LDII menyesatkan. MUI juga memberlakukan Fatwa 1978 terkait Islam Jamaah.",
-   "url": "https://www.cnnindonesia.com/nasional/20261227142036-20-1443334/sejarah-ldii-yang-dinyatakan-sesat-oleh-mui",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2023/03/21/lembaga-dakwah-islam-indonesia-ldii_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "9d70100ecc1",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T07:45:22Z",
-   "title": "Korlantas Polri Prediksi Arus Balik Natal 2026 Terjadi Minggu Siang",
-   "summary": "Korlantas Polri memprediksi arus balik libur Natal 2026 meningkat mulai 27 Desember. Penerapan contraflow di Tol Jakarta-Cikampek disiapkan untuk antisipasi.",
-   "url": "https://www.cnnindonesia.com/nasional/20261227143422-20-1443335/korlantas-polri-prediksi-arus-balik-natal-2026-terjadi-minggu-siang",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/24/kepadatan-arus-mudik-nataru-di-tol-jakarta-cikampek-1798098046362_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "0734a114eae",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T07:30:00Z",
-   "title": "Dukung Swasembada Energi, PLN Operasikan Transmisi Palu 3-Tambu",
-   "summary": "PT PLN mengoperasikan SUTT 150 kV Palu 3-Tambu dan GI 150 kV Tambu untuk optimalkan pasokan listrik, kurangi konsumsi BBM, dan dukung swasembada energi.",
-   "url": "https://www.cnbcindonesia.com/news/20261227141506-4-797494/dukung-swasembada-energi-pln-operasikan-transmisi-palu-3-tambu",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/27/pln-1798355945751_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "fef3e4c9291",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T07:14:00Z",
-   "title": "PLN Percepat Penyelesaian Proyek Gas Insulated Switchgear",
-   "summary": "PT PLN membangun Gas Insulated Switchgear (GIS) di Sentul Baru, Bogor, untuk meningkatkan kapasitas dan keandalan pasokan listrik.",
-   "url": "https://www.cnbcindonesia.com/news/20261227140758-4-797493/pln-percepat-penyelesaian-proyek-gas-insulated-switchgear",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/27/pln-1798355621051_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "6e48b40deb0",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T07:00:04Z",
-   "title": "Video: BI Sebut Pertumbuhan Ekonomi Jabar 2027 Bisa 6%, Ini Syaratnya",
-   "summary": "BI Ramal Pertumbuhan Ekonomi Jawa Barat 2027 Bisa 6%, Ini Syaratnya",
-   "url": "https://www.cnbcindonesia.com/news/20261218122723-8-795378/video-bi-sebut-pertumbuhan-ekonomi-jabar-2027-bisa-6-ini-syaratnya",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/18/bi-ramal-pertumbuhan-ekonomi-jawa-barat-2027-bisa-6-ini-syaratnya-1797573142624_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "361ce92623a",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T07:00:00Z",
-   "title": "Prabowo Blak-blakan Sebut Pemimpin Dunia Khawatir Perang Dunia III",
-   "summary": "Prabowo menekankan kewaspadaan nasional menghadapi ketegangan global.",
-   "url": "https://www.cnbcindonesia.com/news/20261226050827-4-797265/prabowo-blak-blakan-sebut-pemimpin-dunia-khawatir-perang-dunia-iii",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/02/02/presiden-prabowo-dalam-acara-rapat-koordinasi-nasional-rakornas-pemerintah-pusat-dan-daerah-tahun-2026-di-sentul-international-1770015226848_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "002f454b819",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T06:45:48Z",
-   "title": "718 Orang Berhasil Dievakuasi dari Insiden KMP Tribuana 1",
-   "summary": "Sebanyak 718 orang dievakuasi dari KMP Tribuana 1 yang kandas di Pulau Kelapa. Semua penumpang dan awak kapal dalam kondisi aman setelah operasi SAR.",
-   "url": "https://www.cnbcindonesia.com/news/20261227114048-4-797487/718-orang-berhasil-dievakuasi-dari-insiden-kmp-tribuana-1",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/27/kapal-motor-penumpang-kmp-tribuana-1-mengalami-kandas-di-perairan-pulau-kelapa-tepatnya-di-depan-dermaga-3-pelabuhan-bakauheni-1798341926946_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "10578db4d6e",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T06:24:12Z",
-   "title": "MUI Nyatakan LDII Sesat",
-   "summary": "MUI resmi menyatakan ajaran dan praktik keagamaan Lembaga Dakwah Islam Indonesia (LDII) menyesatkan serta menyimpang dari ajaran dasar Islam.",
-   "url": "https://www.cnnindonesia.com/nasional/20261227131948-20-1443328/mui-nyatakan-ldii-sesat",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/07/25/ilustrasi-gedung-mui-1784968361783_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "d742f1abf5d",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T06:15:43Z",
-   "title": "Natal di Kongo Berubah Duka, 115 Orang Tewas Diterjang Banjir",
-   "summary": "Banjir besar menghantam Kinshasa, Kongo, saat natal menewaskan 115 orang. Ribuan rumah rusak, sementara 12 orang masih dinyatakan hilang.",
-   "url": "https://www.cnbcindonesia.com/news/20261226174644-7-797384/natal-di-kongo-berubah-duka-115-orang-tewas-diterjang-banjir",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/26/seseorang-menggendong-orang-lain-di-punggungnya-saat-mereka-menerjang-banjir-di-sebuah-jalan-di-kinshasa-republik-demokratik-k-1798281989772_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "95d83bbce04",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T06:00:33Z",
-   "title": "Said Abdullah Siapkan Berani Berkomedi Jadi Agenda Tahunan",
-   "summary": "Ketua DPD PDI Perjuangan Jawa Timur, MH Said Abdullah menyatakan menyambut baik jika para komika menjadikan politisi PDI Perjuangan sebagai sasaran roasting.",
-   "url": "https://www.cnnindonesia.com/nasional/20261227125614-633-1443325/said-abdullah-siapkan-berani-berkomedi-jadi-agenda-tahunan",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/27/pdip-1798350407917_169.jpeg?w=360&q=90"
    ]
   }
  ]
