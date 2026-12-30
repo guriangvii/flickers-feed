@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T01:41:33Z",
+ "generatedAt": "2026-12-30T08:43:23Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,258 @@
   }
  ],
  "posts": [
+  {
+   "id": "be556b253b5",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T08:41:02Z",
+   "title": "Warga DKI Diminta Naik Transum Malam Tahun Baru: Rp1 Sampai Jam 2 Pagi",
+   "summary": "Warga Jakarta diminta gunakan transportasi publik dengan tarif Rp1 di Malam Tahun Baru 2027. Jam operasional diperpanjang hingga 02.00 WIB.",
+   "url": "https://www.cnnindonesia.com/nasional/20261230153617-20-1444499/warga-dki-diminta-naik-transum-malam-tahun-baru-rp1-sampai-jam-2-pagi",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/01/01/puncak-perayaan-tahun-baru-2026-di-bundaran-hi-1767242243490_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "2ad73d27419",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T08:40:54Z",
+   "title": "Video: OJK: Gangguan Siber di Perbankan Berdampak ke Ekonomi RI",
+   "summary": "OJK: Segala Gangguan di Perbankan, Termasuk Gangguan Siber, Bisa Berdampak Besar ke Perekonomian RI",
+   "url": "https://www.cnbcindonesia.com/news/20261230132709-8-798421/video-ojk-gangguan-siber-di-perbankan-berdampak-ke-ekonomi-ri",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/30/ojk-gangguan-siber-di-perbankan-berdampak-ke-ekonomi-ri-1798616927631_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "27e1d608b06",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T08:27:33Z",
+   "title": "FOTO: Wilayah RW Kumuh di Jakarta Turun 52,6 Persen pada 2026",
+   "summary": "BPS mencatat jumlah rukun warga (RW) yang masuk kategori kawasan kumuh di Jakarta turun 52,6% menjadi 211 RW pada 2026.",
+   "url": "https://www.cnnindonesia.com/nasional/20261230134931-22-1444434/foto-wilayah-rw-kumuh-di-jakarta-turun-526-persen-pada-2026",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/30/jumlah-rukun-warga-masih-kumuh-di-jakarta-turun-1798612957201_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "4ba2f653752",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T08:20:13Z",
+   "title": "Video: Pemerintah Cairkan Dana Insentif Fiskal Rp700 M untuk 139 Pemda",
+   "summary": "Pemerintah Cairkan Dana Insentif Fiskal Rp700 Miliar untuk 139 Pemda",
+   "url": "https://www.cnbcindonesia.com/news/20261230132641-8-798420/video-pemerintah-cairkan-dana-insentif-fiskal-rp700-m-untuk-139-pemda",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/30/pemerintah-cairkan-dana-insentif-fiskal-rp700-m-untuk-139-pemda-1798616013184_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "6771b628d85",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T08:15:01Z",
+   "title": "Bahlil Ungkap Subsidi Energi 2026 Bisa Tembus Rp 900 Triliun",
+   "summary": "Menko Hilirisasi dan Energi Bahlil Lahadalia ungkap subsidi energi tahun 2026 bisa tembus Rp900 triliun",
+   "url": "https://www.cnbcindonesia.com/news/20261230150521-4-798481/bahlil-ungkap-subsidi-energi-2026-bisa-tembus-rp-900-triliun",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/10/29/menteri-koordinator-bidang-hilirisasi-dan-transisi-sekaligus-menteri-energi-dan-sumber-daya-mineral-esdm-bahlil-lahadalia-mera-1793270154361_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "7373273c080",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T08:13:10Z",
+   "title": "Pemerintah Paparkan Capaian:Dari Desa Mandiri hingga Informasi Publik",
+   "summary": "Kementerian Desa mencatat 23.409 desa mandiri pada 2026. Kemkomdigi perkuat informasi publik hingga tingkat desa untuk jangkauan lebih luas.",
+   "url": "https://www.cnbcindonesia.com/news/20261230150753-4-798482/pemerintah-paparkan-capaiandari-desa-mandiri-hingga-informasi-publik",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/30/dok-kementerian-dalam-negeri-1798618305553_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "12514e23708",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T08:10:37Z",
+   "title": "Video: Investasi Rp9.800 T Mandek, Ini Penjelasan Wapres Amran",
+   "summary": "Wapres Amran Buka Suara soal Penyebab Investasi Rp9.800 Triliun yang Mandek",
+   "url": "https://www.cnbcindonesia.com/news/20261230132528-8-798419/video-investasi-rp9800-t-mandek-ini-penjelasan-wapres-amran",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/30/investasi-rp9800-t-mandek-ini-penjelasan-wapres-amran-1798615972719_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "f7138e8aeb9",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T08:10:15Z",
+   "title": "Ada Temuan! 40 Ribu Penerima Bansos Punya Tabungan di Atas Rp100 Juta",
+   "summary": "Kemensos temukan 40 ribu penerima bansos memiliki simpanan di atas Rp100 juta. Pembaruan data penting untuk memastikan bantuan tepat sasaran.",
+   "url": "https://www.cnbcindonesia.com/news/20261230131915-4-798415/ada-temuan-40-ribu-penerima-bansos-punya-tabungan-di-atas-rp100-juta",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/07/28/menteri-sosial-saifullah-yusuf-saat-ditemui-di-kantor-kemenko-bidang-pangan-jakarta-selasa-2872026-cnbc-indonesiamartyasari-ri-1785224452189_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "25c4b53f40c",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T08:07:40Z",
+   "title": "Bareskrim Tetapkan 18 Tersangka Manipulasi Pasar Modal DSSA",
+   "summary": "Bareskrim Polri dan OJK ungkap dugaan manipulasi pasar saham DSSA, menetapkan 18 tersangka. Ada tiga tersangka masih buron.",
+   "url": "https://www.cnnindonesia.com/nasional/20261230131811-12-1444414/bareskrim-tetapkan-18-tersangka-manipulasi-pasar-modal-dssa",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2019/11/21/fb4c5490-560b-42d4-a449-cfa249598129_169.mpo?w=360&q=90"
+   ]
+  },
+  {
+   "id": "b83c084af84",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T08:06:41Z",
+   "title": "Prabowo Panggil Menlu ke Istana Bahas Situasi Global Terkini",
+   "summary": "Presiden Prabowo memanggil Menlu Arrmanatha untuk membahas situasi global terkini.",
+   "url": "https://www.cnbcindonesia.com/news/20261230150337-4-798478/prabowo-panggil-menlu-ke-istana-bahas-situasi-global-terkini",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/10/01/arrmanatha-nasir-didampingi-istri-usai-dilantik-presiden-prabowo-subianto-sebagai-menteri-luar-negeri-di-istana-negara-jakarta-1790845875357_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "3fe6421d4bc",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T08:05:00Z",
+   "title": "Kelompok Bersenjata Tembak-Bakar Desa, 18 Tewas dan 30 Wanita Diculik",
+   "summary": "Serangan kelompok bersenjata terjadi di Zamfara, Nigeria, menewaskan sedikitnya 18 orang dan menculik 30 perempuan sebelum dibebaskan militer.",
+   "url": "https://www.cnbcindonesia.com/news/20261229175531-7-798205/kelompok-bersenjata-tembak-bakar-desa-18-tewas-30-wanita-diculik",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/29/warga-berdiri-di-dekat-puing-puing-bangunan-yang-hangus-terbakar-menyusul-serangan-oleh-orang-orang-bersenjata-yang-menewaskan-1798541655339_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "c446d628ca1",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T08:00:58Z",
+   "title": "Bareskrim Tetapkan 3 Tersangka Penipuan Trading Minna Padi",
+   "summary": "Bareskrim Polri dan OJK ungkap dugaan manipulasi pasar modal dan insider trading oleh PT Minna Padi Aset Manajemen, dengan kerugian mencapai Rp73,86 miliar.",
+   "url": "https://www.cnnindonesia.com/nasional/20261230144222-12-1444472/bareskrim-tetapkan-3-tersangka-penipuan-trading-minna-padi",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/11/03/kasus-penyadapan-prabowo-1793713768191_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "a8cb4bed6cd",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T07:39:32Z",
+   "title": "Sidang Praperadilan Ungkap Fahd Arafiq Berperan Urus HGB dan Muktamar NU",
+   "summary": "Sidang praperadilan mengungkap peran Fahd El Fouz dalam dugaan suap pengurusan HGB PT BSS dan Muktamar NU.",
+   "url": "https://www.cnnindonesia.com/nasional/20261230140745-12-1444449/sidang-praperadilan-ungkap-fahd-arafiq-berperan-urus-hgb-muktamar-nu",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/09/14/fahd-a-rafiq-1789392797552_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "2cc9cc44dfd",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T07:28:40Z",
+   "title": "Bali Diprediksi Diguyur Hujan saat Malam Tahun Baru",
+   "summary": "Sebagian wilayah di Bali diprediksi diguyur hujan dengan intensitas ringan dan sedang saat malam pergantian tahun.",
+   "url": "https://www.cnnindonesia.com/nasional/20261230141842-20-1444468/bali-diprediksi-diguyur-hujan-saat-malam-tahun-baru",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2021/10/27/ilustrasi-hujan_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "28239ef2cb5",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T07:16:59Z",
+   "title": "FOTO: 29 Desa di Batang Hari Jambi Terdampak Banjir Luapan Sungai",
+   "summary": "Banjir akibat luapan Sungai Batanghari dan Batang Tembesi merendam 29 desa dan kelurahan di tujuh kecamatan di Kabupaten Batang Hari, Jambi.",
+   "url": "https://www.cnnindonesia.com/nasional/20261230131947-22-1444417/foto-29-desa-di-batang-hari-jambi-terdampak-banjir-luapan-sungai",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/30/banjir-di-batang-hari-jambi-1798603634534_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "6df724e5c1f",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T07:10:39Z",
+   "title": "Pramono Bakal Larang Penggunaan Vape di Kalangan Pelajar",
+   "summary": "Gubernur DKI Jakarta Pramono Anung instruksikan Dinas Pendidikan atur penggunaan vape di kalangan pelajar. Temuan BNNP menunjukkan lonjakan konsumsi vape.",
+   "url": "https://www.cnnindonesia.com/nasional/20261230135927-20-1444444/pramono-bakal-larang-penggunaan-vape-di-kalangan-pelajar",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/04/ilustrasi-vape-1796380136766_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "e45d100242d",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T05:41:12Z",
+   "title": "Google diretas saat Natal, kode model AI tercanggihnya dicuri",
+   "summary": "Pembobolan ini menambah panjang daftar serangan siber yang dikaitkan dengan kemunculan sistem AI baru yang semakin canggih.",
+   "url": "https://www.bbc.com/indonesia/articles/cq9vvy2l417wo?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg"
+   ]
+  },
+  {
+   "id": "849269edb99",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T04:27:48Z",
+   "title": "Presiden Prabowo optimistis rupiah menguat, mengapa lembaga ekonomi memperkirakan sebaliknya?",
+   "summary": "Presiden Prabowo Subianto yakin nilai rupiah kembali menguat terhadap dolar Amerika Serikat (AS). Apa sebenarnya dasar keyakinan presiden, dan seberapa realistis ketika tekanan terhadap rupiah belum menunjukkan tanda-tanda mereda?",
+   "url": "https://www.bbc.com/indonesia/articles/ckwyydvr9302o?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5134/live/57f1fc10-03e4-11f2-9f89-25dc572b5b35.jpg"
+   ]
+  },
   {
    "id": "d6265f779ac",
    "sourceName": "CNBC Indonesia",
@@ -1892,258 +2144,6 @@
    "category": "Nasional",
    "images": [
     "https://akcdn.detik.net.id/visual/2025/10/16/ammar-zoni-dan-sejumlah-tahanan-digiring-ke-nusakambangan-1760581483396_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "e0a14a79322",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T18:00:07Z",
-   "title": "Longsor di Mamuju Sulbar, Akses Jalan Terputus",
-   "summary": "Hujan deras disertai angin kencang memicu tanah longsor di Desa Tapandullu, Kecamatan Simboro dan Kepulauan, Kabupaten Mamuju, Sulawesi Barat.",
-   "url": "https://www.cnnindonesia.com/nasional/20261227203202-20-1443433/longsor-di-mamuju-sulbar-akses-jalan-terputus",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/19/jalan-antar-provinsi-tertimbun-material-longsor-1797667156983_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "fe570e998e9",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T17:01:08Z",
-   "title": "Kantor DPRP Papua Terbakar, Ruang Server CCTV Hangus",
-   "summary": "Polda Papua selidiki kebakaran di Kantor DPRP yang menghanguskan ruang server CCTV. Tidak ada korban jiwa, namun kerusakan signifikan terjadi.",
-   "url": "https://www.cnnindonesia.com/nasional/20261227225508-20-1443450/kantor-dprp-papua-terbakar-ruang-server-cctv-hangus",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2024/03/30/ilustrasi-ledakan-3_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "8750249b6ed",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T16:00:36Z",
-   "title": "Gunung Karangetang Sulut Erupsi, Lontarkan Lava Pijar Ratusan Meter",
-   "summary": "Gunung Karangetang di Sulawesi Utara erupsi lontarkan lava pijar setinggi 400m. Masyarakat diminta waspada dan hindari zona bahaya.",
-   "url": "https://www.cnnindonesia.com/nasional/20261227222134-20-1443446/gunung-karangetang-sulut-erupsi-lontarkan-lava-pijar-ratusan-meter",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2015/05/13/de135324-f43e-4784-9cb6-60d1b11dcaaf_169.jpg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "9a11790daa1",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T15:40:18Z",
-   "title": "Libur Nataru, IKN Diserbu 97.880 Wisatawan",
-   "summary": "Otorita IKN mencatat 97 ribu kunjungan wisatawan selama libur Nataru 2026-2027. Berbagai kegiatan menarik dan fasilitas baru disediakan untuk pengunjung.",
-   "url": "https://www.cnnindonesia.com/nasional/20261227203432-20-1443435/libur-nataru-ikn-diserbu-97880-wisatawan",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/27/jumlah-pengunjung-ikn-periode-libur-akhir-tahun-1798344417466_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "583f27bf521",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T15:00:00Z",
-   "title": "Bakal Ada Negara Baru Dekat RI, Mau Merdeka pada 2030",
-   "summary": "Bougainville berjuang untuk kemerdekaan penuh dari Papua Nugini, dengan rencana transisi pemerintahan mandiri pada 2027 dan kemerdekaan resmi pada 2030.",
-   "url": "https://www.cnbcindonesia.com/news/20261226055950-4-797269/bakal-ada-negara-baru-dekat-ri-mau-merdeka-pada-2030",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2021/12/24/warga-memegang-bendera-bougainville-di-tempat-pemungutan-suara-selama-referendum-kemerdekaan-yang-tidak-mengikat-di-arawa-di-p_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "089484848cb",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T14:00:00Z",
-   "title": "Geger Transaksi Jual Beli Emas Ilegal Rp25,8 Triliun",
-   "summary": "Polri berkolaborasi dengan PPATK dalam rangka penelusuran transaksi keuangan dalam pengungkapan perkara ini.",
-   "url": "https://www.cnbcindonesia.com/news/20261226051919-4-797266/geger-transaksi-jual-beli-emas-ilegal-rp258-triliun",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2024/06/13/singapura-punya-cadangan-emas-240-ton-kok-ri-cuma-78-ton_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "4dbcc99066f",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T13:50:23Z",
-   "title": "Amran Tunjuk Eks Mendes Eko Putro Jadi Plt Setwapres",
-   "summary": "Wakil Presiden RI Andi Amran Sulaiman menunjuk Eko Putro Sandjojo sebagai Plt Sekretaris Wakil Presiden dan Staf Khusus.",
-   "url": "https://www.cnnindonesia.com/nasional/20261227204313-32-1443436/amran-tunjuk-eks-mendes-eko-putro-jadi-plt-setwapres",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2019/03/15/690f4d71-5ea0-4924-933d-2f2ce8a411b5_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "aaf555e45c8",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T13:45:00Z",
-   "title": "3 Warga Batam Pemohon Suntik Mati Bakal Dapat Bansos",
-   "summary": "Kemensos menelusuri kabar tiga warga Batam yang mengajukan permohonan eutanasia. Mereka berpotensi menerima bantuan sosial pada 2027.",
-   "url": "https://www.cnbcindonesia.com/news/20261227171652-4-797511/3-warga-batam-pemohon-suntik-mati-bakal-dapat-bansos",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2025/04/10/ilustrasi-donasi-1744255923110_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "cdedbcc15e9",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T13:30:51Z",
-   "title": "Detik-detik Penangkapan Bandar Narkoba di Air Itam Sumsel",
-   "summary": "Bandar narkoba berinisial Ledi ditangkap di Kabupaten Penukal Abab Lematang Ilir (PALI), Sumatera Selatan pada Sabtu (26/12).",
-   "url": "https://www.cnnindonesia.com/nasional/20261227184137-16-1443408/detik-detik-penangkapan-bandar-narkoba-di-air-itam-sumsel",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/27/thumbnail-video-1798372821376_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "eeda992a24c",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T13:21:58Z",
-   "title": "Daftar Rute MRT-Transjakarta yang Diperpanjang Selama Konser BTS",
-   "summary": "Sejumlah transportasi umum memperpanjang layanan operasional selama penyelenggaraan konser BTS bertajuk World Tour 'Arirang' In Jakarta.",
-   "url": "https://www.cnnindonesia.com/nasional/20261227185257-20-1443413/daftar-rute-mrt-transjakarta-yang-diperpanjang-selama-konser-bts",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/10/07/mrt-jadi-penggerak-mobilitas-warga-25-ribu-orang-padati-blok-m-setiap-hari-1791367427534_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "8fe7c5fcf9f",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T13:06:04Z",
-   "title": "Penumpang Angkutan Umum Tembus 11,6 Juta Orang di Libur Natal",
-   "summary": "Jumlah penumpang angkutan umum selama libur Natal 2026 dan Tahun Baru 2027 mencapai 11,62 juta, meningkat 2,15%.",
-   "url": "https://www.cnbcindonesia.com/news/20261227200149-4-797520/penumpang-angkutan-umum-tembus-116-juta-orang-di-libur-natal",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/27/posko-pusat-angkutan-natal-2026-dan-tahun-baru-2027-kementerian-perhubungan-1798376302962_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "de071047c50",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T13:00:00Z",
-   "title": "RI Diskon Besar-besaran Harga LNG ke Industri",
-   "summary": "Harga gas untuk LNG ke industri didiskon oleh pemerintah pada awal tahun hingga 31 Desember 2026",
-   "url": "https://www.cnbcindonesia.com/news/20261226124136-4-797307/ri-diskon-besar-besaran-harga-lng-ke-industri",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/09/28/pt-perta-arun-gas-pag-memperkuat-posisi-terminal-lng-arun-lhokseumawe-aceh-sebagai-salah-satu-pusat-layanan-gassing-up-and-coo-1790584204554_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "4720d554a70",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T12:57:00Z",
-   "title": "Kelistrikan Malam Natal Aman, PLN Teruskan Siaga Nasional",
-   "summary": "PT PLN berhasil menjaga keandalan pasokan listrik saat Natal 2026 dengan cadangan daya 7 GW. Siaga hingga Tahun Baru 2027, PLN siap hadapi cuaca ekstrem.",
-   "url": "https://www.cnbcindonesia.com/news/20261227191409-4-797518/kelistrikan-malam-natal-aman-pln-teruskan-siaga-nasional",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/27/pln-1798376564296_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "1e068045b55",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T12:45:45Z",
-   "title": "Ini Alasan Iran Tetapkan Angkatan Laut Australia Sebagai Teroris",
-   "summary": "Pemerintah Iran menetapkan Angkatan Laut Australia sebagai organisasi teroris sebagai balasan atas penetapan IRGC sebagai sponsor terorisme.",
-   "url": "https://www.cnbcindonesia.com/news/20261227160756-4-797503/ini-alasan-iran-tetapkan-angkatan-laut-australia-sebagai-teroris",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2020/12/09/angkatan-laut-australia-angkatan-bersenjata-indonesia-latihan-bersama-dok-twitter-royal-australian-navy-7_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "63dbefdda31",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T12:30:05Z",
-   "title": "Aturan Baru BPJS Kesehatan: JKN KRIS A-B-C Resmi Berlaku, Ini Iurannya",
-   "summary": "Pemerintah mulai 1 Desember 2026 memberlakukan Perpres JKN baru tanpa kenaikan iuran. Aturan ini memperkuat perlindungan kesehatan dan kualitas layanan.",
-   "url": "https://www.cnbcindonesia.com/news/20261227160204-4-797502/aturan-baru-bpjs-kesehatan-jkn-kris-a-b-c-resmi-berlaku-ini-iurannya",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2025/11/14/bpjs-kesehatan-1763124306269_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "01d82ab7154",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T12:10:18Z",
-   "title": "Raup Rp858 Juta, Penipu Tiket BTS Pakai Buat DP dan Renovasi Rumah",
-   "summary": "Polisi menangkap wanita berinisial NF atas dugaan penipuan tiket konser BTS, merugikan 79 korban hingga Rp858 juta. Penyidik selidiki kasus lebih lanjut.",
-   "url": "https://www.cnnindonesia.com/nasional/20261227174526-12-1443385/raup-rp858-juta-penipu-tiket-bts-pakai-buat-dp-dan-renovasi-rumah",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/26/hari-pertama-konser-bts-1798274625738_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "9fa0296af6c",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T11:30:25Z",
-   "title": "Kawah Putih Ciwidey Diserbu Wisawatan, Pengunjung Capai 7000 Orang",
-   "summary": "Ribuan wisatawan padati Kawah Putih, Ciwidey, selama libur Nataru 2026-2027. Kunjungan meningkat 200% dibanding hari biasa.",
-   "url": "https://www.cnnindonesia.com/nasional/20261227171817-20-1443378/kawah-putih-ciwidey-diserbu-wisawatan-pengunjung-capai-7000-orang",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/09/04/air-di-kawah-putih-menyusut-akibat-kemarau-panjang-1788504414516_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "beac2931e58",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-27T11:21:02Z",
-   "title": "Penipu Tiket BTS Gunakan Uang untuk Jalan-jalan ke Luar Negeri",
-   "summary": "Polisi menangkap seorang perempuan berinisial VN yang diduga terlibat kasus dugaan tindak pidana penipuan atau penggelapan dana tiket konser BTS.",
-   "url": "https://www.cnnindonesia.com/nasional/20261227171502-12-1443375/penipu-tiket-bts-gunakan-uang-untuk-jalan-jalan-ke-luar-negeri",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/26/army-bts-di-gbk-1798275987969_169.jpeg?w=360&q=90"
    ]
   }
  ]
