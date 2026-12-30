@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T16:37:52Z",
+ "generatedAt": "2026-12-30T22:29:17Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,132 @@
   }
  ],
  "posts": [
+  {
+   "id": "8a6cef2f413",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T22:15:47Z",
+   "title": "Polisi: Kasus Manipulasi Saham Ganggu IHSG hingga Kepercayaan Investor",
+   "summary": "Kabareskrim Polri Komjen Asep Safrudin ungkap kasus manipulasi pasar modal berdampak signifikan pada IHSG dan kepercayaan investor di Indonesia.",
+   "url": "https://www.cnnindonesia.com/nasional/20261230175037-12-1444571/polisi-kasus-manipulasi-saham-ganggu-ihsg-hingga-kepercayaan-investor",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/30/beber-bukti-bukti-kasus-insider-trading-dan-penipuan-reksa-dana-1798623352705_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "0df8395a3c4",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T22:00:00Z",
+   "title": "Bandara Geger! Pesawat Diancam 6 Bom, Polisi Turun Tangan",
+   "summary": "Ancaman bom picu respons darurat di Bandara LaGuardia, AS. Pesawat Frontier Airlines diperiksa, tetapi petugas tidak menemukan bahan peledak.",
+   "url": "https://www.cnbcindonesia.com/news/20261230202626-7-798574/bandara-geger-pesawat-diancam-6-bom-polisi-turun-tangan",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/30/ancaman-bom-di-dalam-pesawat-frontier-airlines-rute-detroit-menuju-new-york-city-memicu-respons-darurat-di-bandara-laguardia-n-1798636996192_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "4ee7e06ba4d",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T21:15:03Z",
+   "title": "Car Free Night Digelar saat Malam Tahun Baru 2027 di Makassar",
+   "summary": "Kota Makassar akan menerapkan car free night saat malam Tahun Baru 2027. Penutupan jalan dilakukan untuk merayakan dengan aman dan nyaman.",
+   "url": "https://www.cnnindonesia.com/nasional/20261230234503-20-1444665/car-free-night-digelar-saat-malam-tahun-baru-2027-di-makassar",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2015/01/01/3b6c5c9d-9be6-4b37-bbd5-270a1a5817ea_169.jpg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "e9cceb9ec01",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T20:45:17Z",
+   "title": "PDIP: Pembentukan Pansel KPU-Bawaslu Berpotensi Digugat ke PTUN",
+   "summary": "Deddy Yevry Sitorus menilai pembentukan Pansel KPU dan Bawaslu berpotensi digugat ke PTUN karena melewati tenggat waktu.",
+   "url": "https://www.cnnindonesia.com/nasional/20261230200602-32-1444640/pdip-pembentukan-pansel-kpu-bawaslu-berpotensi-digugat-ke-ptun",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2025/12/20/ketua-bidang-pemenangan-pemilu-eksekutif-dpp-pdip-deddy-yevri-hanteru-sitorus-1766221519534_169.png?w=360&q=90"
+   ]
+  },
+  {
+   "id": "30d04e59d53",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T20:20:58Z",
+   "title": "Pecatan TNI Sekap dan Rampok Mahasiswi di Makassar Ditangkap",
+   "summary": "Seorang mahasiswi di Makassar menjadi korban perampokan kekerasan oleh mantan anggota TNI.",
+   "url": "https://www.cnnindonesia.com/nasional/20261230193536-12-1444629/pecatan-tni-sekap-dan-rampok-mahasiswi-di-makassar-ditangkap",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2015/07/24/0676200f-0af8-4c87-a754-bff6467e55d7_169.jpg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "fdce3ca31f3",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T20:15:39Z",
+   "title": "Komisi III Ragu Steven Tembak Diri di Rumah Enji, Desak Autopsi Ulang",
+   "summary": "Anggota DPR Soedeson Tandra mendesak autopsi ulang kasus kematian Steven Stefanus. Keluarga curiga ada kejanggalan dalam penyelidikan.",
+   "url": "https://www.cnnindonesia.com/nasional/20261230204255-12-1444655/komisi-iii-ragu-steven-tembak-diri-di-rumah-enji-desak-autopsi-ulang",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/21/kasus-tewasnya-bos-showroom-di-rumah-enji-1797828882390_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "e0a71fc5c52",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T19:30:55Z",
+   "title": "289 Titik Keramaian Malam Tahun Baru 2027 di Bali",
+   "summary": "Polda Bali memetakan 289 titik konsentrasi massa untuk pengamanan Tahun Baru 2027. 3.763 personel disiapkan untuk menjaga keamanan dan ketertiban.",
+   "url": "https://www.cnnindonesia.com/nasional/20261230202842-20-1444648/289-titik-keramaian-malam-tahun-baru-2027-di-bali",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/01/01/perayaan-tahun-baru-2026-di-bali-1767235372890_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "111d5c96959",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T18:30:44Z",
+   "title": "1,8 Juta Kendaraan Keluar Jakarta Selama Periode Libur Natal 2026",
+   "summary": "Sebanyak 1,8 juta kendaraan keluar dari Jakarta hingga H+2 Natal 2026. Puncak arus terjadi pada 23 dan 27 Desember, dengan waktu tempuh lebih singkat.",
+   "url": "https://www.cnnindonesia.com/nasional/20261230132401-20-1444423/18-juta-kendaraan-keluar-jakarta-selama-periode-libur-natal-2026",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/24/korlantas-berlakukan-contraflow-di-tol-jakarta-cikampek-1798098046639_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "98a4feec971",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-30T18:00:44Z",
+   "title": "Penyelundupan Burung, Kucing Ras dan Palem Digagalkan di Gilimanuk",
+   "summary": "Petugas Karantina Bali menggagalkan penyelundupan burung, kucing, hingga palem saat menggelar Operasi Patuh Karantina di Pelabuhan Gilimanuk Kabupaten Jembrana.",
+   "url": "https://www.cnnindonesia.com/nasional/20261230125051-20-1444391/penyelundupan-burung-kucing-ras-dan-palem-digagalkan-di-gilimanuk",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/30/tanpa-dokumen-penyelundupan-burung-kucing-ras-dan-palem-digagalkan-di-gilimanuk-1798610074758_169.jpeg?w=360&q=90"
+   ]
+  },
   {
    "id": "1b5085e5668",
    "sourceName": "CNN Indonesia",
@@ -2018,132 +2144,6 @@
    "category": "Global",
    "images": [
     "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a762/live/f43191f0-02a7-11f2-842d-97e6dbca8917.jpg"
-   ]
-  },
-  {
-   "id": "73c1c8a0538",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T05:52:28Z",
-   "title": "Kuliner Korea semakin populer di seluruh dunia, tetapi mengapa justru kesulitan di negeri sendiri?",
-   "summary": "Tradisi kuliner unik yang sejak lama menjadi ciri khas makanan Korea kini semakin sulit dilestarikan.",
-   "url": "https://www.bbc.com/indonesia/articles/cxg55yn00yp0o?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg"
-   ]
-  },
-  {
-   "id": "11fa38d097a",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T03:26:41Z",
-   "title": "Generasi terakhir pembuat arak Buton – 'Ini air kehidupan bagi saya'",
-   "summary": "Bagaimana tradisi arak di Pulau Buton mengalami pergeseran?",
-   "url": "https://www.bbc.com/indonesia/articles/c05y703vg3eo?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e9bd/live/d945b230-ffab-11f1-942a-a1fbc94268d0.jpg"
-   ]
-  },
-  {
-   "id": "e0abf50abb8",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T03:20:00Z",
-   "title": "Belum Puas Bunuh Komandan Hizbullah, Israel Mengamuk di Lebanon",
-   "summary": "Israel melancarkan serangan udara di Lebanon setelah menewaskan komandan Hizbullah.",
-   "url": "https://www.cnbcindonesia.com/news/20261228100551-4-797630/belum-puas-bunuh-komandan-hizbullah-israel-mengamuk-di-lebanon",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/05/08/iran-crisislebanon-israel-1778199473424_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "45331a094f6",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T03:15:00Z",
-   "title": "Terbukti Dumping! RI Pungut Bea Masuk Tambahan ke Perusahaan China",
-   "summary": "Pemerintah Indonesia mengenakan bea masuk antidumping 4,87% untuk produk besi dan baja dari Wuhan Iron and Steel.",
-   "url": "https://www.cnbcindonesia.com/news/20261228092716-4-797608/terbukti-dumping-ri-pungut-bea-masuk-tambahan-ke-perusahaan-china",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2018/03/02/5e5758da-c0da-40f2-9265-d4e0576f05b4_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "cece54f6197",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T03:05:01Z",
-   "title": "Harbour Energy Hengkang dan Jual 3 Proyek Migas RI, Ini Alasannya",
-   "summary": "Harbour Energy putuskan menjual seluruh hak partisipasinya di tiga blok migas RI",
-   "url": "https://www.cnbcindonesia.com/news/20261228093310-4-797612/harbour-energy-hengkang-jual-3-proyek-migas-ri-ini-alasannya",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2024/05/14/ilustrasi-harbour-energy-cnbc-indonesiatri-susilo_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "68cf6032eb0",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T02:58:14Z",
-   "title": "Jaksa Hadirkan 6 Korban CAN di Sidang Kasus Kematian Silva",
-   "summary": "Jaksa menghadirkan 10 orang saksi dalam persidangan kasus kematian Silva di PN Surabaya. Enam di antaranya disebut merupakan korban perundungan Terdakwa.",
-   "url": "https://www.cnnindonesia.com/nasional/20261228092204-12-1443497/jaksa-hadirkan-6-korban-can-di-sidang-kasus-kematian-silva",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/28/persidangan-ketiga-silva-6-korban-lain-can-dkk-bakal-beri-kesaksian-1798424765265_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "03ff62a8d2a",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T02:45:00Z",
-   "title": "Tok! Pemerintah Tanggung Pajak Material Jembatan Buatan TNI",
-   "summary": "Pemerintah bebaskan 100% PPN untuk material pembangunan jembatan oleh Satuan Tugas Jembatan TNI AD tahun anggaran 2026.",
-   "url": "https://www.cnbcindonesia.com/news/20261228090216-4-797591/tok-pemerintah-tanggung-pajak-material-jembatan-buatan-tni",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/28/bakti-tni-angkatan-darat-pembangunan-jembatan-bailey-plta-angkup-kab-aceh-tengah-1798423932402_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "a794395acba",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T02:44:39Z",
-   "title": "4 Penipu Tiket BTS Ditahan: 197 Penonton Kena Tipu, Rugi Rp2,38 Miliar",
-   "summary": "Polda Metro Jaya menahan empat tersangka kasus penipuan tiket konser BTS dengan total kerugian mencapai Rp2,38 miliar dari ratusan korban.",
-   "url": "https://www.cnnindonesia.com/nasional/20261228093838-12-1443502/4-penipu-tiket-bts-ditahan-197-penonton-kena-tipu-rugi-rp238-miliar",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2018/08/31/2ae3c978-4069-41f9-a855-734e9ce558c1_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "957d48d9da0",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T02:25:00Z",
-   "title": "Detik-Detik Konser \"Berdarah\", Penonton Berdesakan-Sedikitnya 21 Tewas",
-   "summary": "Desak-desakan penonton konser rapper Tiakola di Kamerun menimbulkan korban jiwa. Insiden terjadi saat ribuan orang berebut masuk stadion.",
-   "url": "https://www.cnbcindonesia.com/news/20261227221335-7-797544/detik-detik-konser-berdarah-penonton-berdesakan-sedikitnya-21-tewas",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/27/para-penonton-berkumpul-di-stade-militaire-de-yaounde-tempat-terjadinya-peristiwa-berdesak-desakan-sebelum-dimulainya-konser-a-1798384406925_169.jpeg?w=1200&q=90"
    ]
   }
  ]
