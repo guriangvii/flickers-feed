@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T18:08:15Z",
+ "generatedAt": "2026-12-31T23:33:06Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,146 @@
   }
  ],
  "posts": [
+  {
+   "id": "b11b9b94376",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T23:30:44Z",
+   "title": "Ongkos TJ Naik Rp5.000 Resmi Berlaku 2 Januari, Sabtu Masih Rp1",
+   "summary": "Tarif Transjakarta resmi menjadi Rp5.000 mulai 2 Januari 2027. Sementara 1 Januari masih berlaku Rp1 karena momen tahun baru.",
+   "url": "https://www.cnnindonesia.com/nasional/20261231191804-20-1445030/ongkos-tj-naik-rp5000-resmi-berlaku-2-januari-sabtu-masih-rp1",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/28/tarif-transjakarta-disesuaikan-setelah-22-tahun-bertahan-1798448373518_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "713f704784c",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T23:30:02Z",
+   "title": "4 Daerah Ini Jadi Lokasi Uji Coba Kris JKN per 1 Januari 2027",
+   "summary": "4 Daerah ini akan jadi lokasi uji coba Kris JKN per 1 Januari 2026",
+   "url": "https://www.cnbcindonesia.com/news/20270101055648-4-799010/4-daerah-ini-jadi-lokasi-uji-coba-kris-jkn-per-1-januari-2027",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2025/10/04/bpjs-kesehatan-1759563954792_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "6df42852972",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T23:25:04Z",
+   "title": "Momen Pesta Kembang Api di Bundaran HI saat Malam Tahun Baru 2027",
+   "summary": "Ribuan warga menikmati pergantian malam Tahun Baru 2027 di Bundaran Hotel Indonesia pada Jumat (1/1).",
+   "url": "https://www.cnnindonesia.com/nasional/20270101001645-24-1445089/momen-pesta-kembang-api-di-bundaran-hi-saat-malam-tahun-baru-2027",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2027/01/01/thumbnail-video-1798737499427_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "30e28f7bb4b",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T23:15:07Z",
+   "title": "Prabowo: Selamat Tahun Baru 2027",
+   "summary": "Presiden Prabowo Subianto ucapkan selamat Tahun Baru 2027 melalui media sosial.",
+   "url": "https://www.cnnindonesia.com/nasional/20270101060406-20-1445103/prabowo-selamat-tahun-baru-2027",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2027/01/01/presiden-prabowo-subianto-1798758233134_169.png?w=360&q=90"
+   ]
+  },
+  {
+   "id": "282c2a5061b",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T23:15:04Z",
+   "title": "Bus Wisata Tahun Baru Terpental ke Jurang, 23 Orang Meninggal Dunia",
+   "summary": "Kecelakaan bus di Turki, 23 orang meninggal dunia",
+   "url": "https://www.cnbcindonesia.com/news/20270101055004-4-799009/bus-wisata-tahun-baru-terpental-ke-jurang-23-orang-meninggal-dunia",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/11/02/sebuah-bus-terjun-ke-lereng-curam-setelah-bertabrakan-dengan-mobil-di-dekat-barcelona-spanyol-minggu-25102026-1793584372264_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "70a9244aa57",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T23:10:18Z",
+   "title": "Banjir Kepung 3 Kecamatan di Bima NTB, Satu Warga Meninggal Dunia",
+   "summary": "Banjir di Kabupaten Bima, NTB, menyebabkan satu korban jiwa dan puluhan KK terdampak.",
+   "url": "https://www.cnnindonesia.com/nasional/20261231193308-20-1445036/banjir-kepung-3-kecamatan-di-bima-ntb-satu-warga-meninggal-dunia",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2021/12/07/banjir-rendam-sejumlah-daerah-5_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "b4cd82ad458",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T22:51:24Z",
+   "title": "Perayaan Tahun Baru, 2.027 Drone Rekor MURI Hiasi Langit Jakarta",
+   "summary": "Pertunjukan 2.027 drone berwarna-warni di Jakarta menyambut Tahun Baru 2027, mencetak rekor MURI. Perayaan dimeriahkan kembang api dan musik.",
+   "url": "https://www.cnnindonesia.com/nasional/20270101054543-20-1445101/perayaan-tahun-baru-2027-drone-rekor-muri-hiasi-langit-jakarta",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2027/01/01/perayaan-tahun-baru-2027-dki-jakarta-1798757304655_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "cb426ad33e5",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T22:50:54Z",
+   "title": "Banjir di Parigi Moutong Sulteng: 16 Warga Hilang, Satu Meninggal",
+   "summary": "BPBD Parigi Moutong melaporkan 16 orang hilang dan 1 meninggal akibat banjir di Kecamatan Palasa Sulteng. Pencarian masih berlangsung.",
+   "url": "https://www.cnnindonesia.com/nasional/20261231223954-20-1445078/banjir-di-parigi-moutong-sulteng-16-warga-hilang-satu-meninggal",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2024/06/23/banjir-kembali-landa-parigi-moutong-tiga-orang-jadi-korban-jiwa-1_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "dc3e24e9806",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T20:30:45Z",
+   "title": "Polisi: Gangguan Kamtibmas di Tangerang Kota Naik 72 Persen pada 2026",
+   "summary": "Polres Metro Tangerang Kota melaporkan peningkatan gangguan Kamtibmas 72% pada 2026, dibandingkan setahun sebelumnya. Curanmor mendominasi.",
+   "url": "https://www.cnnindonesia.com/nasional/20261231175250-12-1444998/polisi-gangguan-kamtibmas-di-tangerang-kota-naik-72-persen-pada-2026",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2022/02/02/ilustrasi-kelompok-mafia_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "7389edba2c2",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T20:00:08Z",
+   "title": "Dugaan Rumah Pompa Disabotase di Jakbar, Satpol PP Dikerahkan Jaga",
+   "summary": "Kepala Sudin SDA Jakarta Barat buka suara soal pengerahan Satpol PP jaga rumah pompa dan dugaan upaya sabotase.",
+   "url": "https://www.cnnindonesia.com/nasional/20261231195307-20-1445041/dugaan-rumah-pompa-disabotase-di-jakbar-satpol-pp-dikerahkan-jaga",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2021/02/16/rumah-pompa-kedoya-taman-ratu-2_169.jpeg?w=360&q=90"
+   ]
+  },
   {
    "id": "c7b45694a06",
    "sourceName": "CNN Indonesia",
@@ -1998,146 +2138,6 @@
    "category": "Nasional",
    "images": [
     "https://akcdn.detik.net.id/visual/2023/08/10/ilustrasi-pemerkosaankekerasan-seksual_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "359ab337251",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T12:28:01Z",
-   "title": "Satpol PP Copot Banner Iklan Film Kelas Bintang di Pancoran",
-   "summary": "Satpol PP DKI Jakarta mencopot spanduk iklan film dewasa di Pancoran. Iklan tersebut menawarkan layanan streaming dengan tarif Rp50.000 per bulan.",
-   "url": "https://www.cnnindonesia.com/nasional/20261229190641-20-1444193/satpol-pp-copot-banner-iklan-film-kelas-bintang-di-pancoran",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2024/07/02/satpol-pp-tertibkan-tenda-pengungsi-wna-di-jakarta-1_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "ebe325c9059",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T12:15:00Z",
-   "title": "Bank di Seluruh Dunia Diserang, Ini yang Harus Dilakukan Nasabah",
-   "summary": "Ancaman kejahatan siber semakin meningkat, terutama di sektor perbankan. Masyarakat diminta waspada dan memperkuat keamanan data",
-   "url": "https://www.cnbcindonesia.com/news/20261229190446-4-798218/bank-di-seluruh-dunia-diserang-ini-yang-harus-dilakukan-nasabah",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2025/11/24/ilustrasi-keamanan-cyber-1763963851795_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "9227180a567",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T12:10:00Z",
-   "title": "Impor Produk Terpal Plastik Kena Bea Masuk Tambahan Mulai 2027",
-   "summary": "Menteri Keuangan Suahasil Nazara menetapkan bea masuk tindakan pengamanan untuk impor terpal plastik dari polietilena. Tarif berlaku selama tiga tahun.",
-   "url": "https://www.cnbcindonesia.com/news/20261229164511-4-798174/impor-produk-terpal-plastik-kena-bea-masuk-tambahan-mulai-2027",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2021/03/15/ilustrasi-ekspor-impor-2_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "7137c73f245",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T11:55:10Z",
-   "title": "91 Rumah Hangus dalam Kebakaran Karet Tengsin Jakpus, 144 KK Mengungsi",
-   "summary": "Kebakaran di Karet Tengsin, Jakarta Pusat, menghanguskan 91 bangunan. 144 KK mengungsi, Pemprov DKI siapkan bantuan dan layanan kesehatan untuk korban.",
-   "url": "https://www.cnnindonesia.com/nasional/20261229182639-12-1444176/91-rumah-hangus-dalam-kebakaran-karet-tengsin-jakpus-144-kk-mengungsi",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/29/pasca-kebakaran-di-benhil-1798514538267_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "a6279b250cc",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T11:46:46Z",
-   "title": "227 ARMY Korban Penipuan Tiket BTS Sudah Lapor, Kerugian Capai Rp3,3 M",
-   "summary": "Polisi mencatat 227 korban penipuan tiket konser BTS dengan kerugian Rp3,31 miliar. Enam tersangka telah ditangkap.",
-   "url": "https://www.cnnindonesia.com/nasional/20261229183115-12-1444175/227-army-korban-penipuan-tiket-bts-sudah-lapor-kerugian-capai-rp33-m",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/27/menjaring-cuan-di-lautan-army-1798374334866_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "2129bc33837",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T11:45:00Z",
-   "title": "Kasus LPG Subsidi Dioplos ke Tabung 50 Kg Bikin Negara Rugi Rp95 Juta",
-   "summary": "Bareskrim Polri ungkap penyalahgunaan LPG bersubsidi, menetapkan 64 tersangka dan menyita ribuan tabung gas",
-   "url": "https://www.cnbcindonesia.com/news/20261229180443-4-798211/kasus-lpg-subsidi-dioplos-ke-tabung-50-kg-bikin-negara-rugi-rp95-juta",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/29/barang-bukti-ditampilkan-saat-konferensi-pers-penegakan-hukum-terkait-penyalahgunaan-bahan-bakar-minyak-bbm-dan-liquid-protell-1798534361661_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "e7dd3b3d0f4",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T11:40:49Z",
-   "title": "Video: Pemerintah Siapkan Subsidi KPR Kelas Menengah - AS Serang Kuba",
-   "summary": "Pemerintah Siapkan Subsidi KPR Kelas Menengah - AS Serang Kuba",
-   "url": "https://www.cnbcindonesia.com/news/20261229170928-8-798192/video-pemerintah-siapkan-subsidi-kpr-kelas-menengah--as-serang-kuba",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/29/pemerintah-siapkan-subsidi-kpr-kelas-menengah-as-serang-kuba-1798542321883_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "fca64d7d70c",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T11:37:30Z",
-   "title": "ICW Desak DPR Masukkan Illicit Enrichment ke Revisi UU Tipikor",
-   "summary": "Indonesian Corruption Watch mendesak DPR untuk memasukkan aturan 'illicit enrichment' dalam revisi UU Tipikor, sebagai langkah efektif pemberantasan korupsi.",
-   "url": "https://www.cnnindonesia.com/nasional/20261229171400-12-1444155/icw-desak-dpr-masukkan-illicit-enrichment-ke-revisi-uu-tipikor",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/11/19/dpr-setujui-ruu-perampasan-aset-menjadi-undang-undang-1795070083598_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "aa48372ec50",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T11:26:42Z",
-   "title": "Momen Prabowo Bagikan Mainan di Sela Kunjungan di Papua",
-   "summary": "Di sela kunjungannya di Papua pada Senin (28/12), Presiden Prabowo Subianto menyempatkan berbagi keceriaan.",
-   "url": "https://www.cnnindonesia.com/nasional/20261229180429-24-1444168/momen-prabowo-bagikan-mainan-di-sela-kunjungan-di-papua",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/29/thumbnail-video-1798542413534_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "78cfaad3e1b",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T11:25:32Z",
-   "title": "Muhaimin Dorong Revisi UU SJSN agar Prioritaskan Pemberdayaan",
-   "summary": "Menko PM Muhaimin dorong pembaruan UU SJSN untuk tingkatkan perlindungan dan pemberdayaan masyarakat, Fokus pada kemandirian ekonomi dan adaptasi sistem.",
-   "url": "https://www.cnnindonesia.com/nasional/20261229180709-25-1444171/muhaimin-dorong-revisi-uu-sjsn-agar-prioritaskan-pemberdayaan",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/29/kemenko-pm-1798541236802_169.jpeg?w=360&q=90"
    ]
   }
  ]
