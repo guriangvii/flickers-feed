@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T02:58:57Z",
+ "generatedAt": "2026-12-31T10:32:22Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,282 @@
   }
  ],
  "posts": [
+  {
+   "id": "68726452c66",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T10:30:39Z",
+   "title": "Praperadilan BYP Tersangka terkait Kasus Silva Ditolak PN Malang",
+   "summary": "Gugatan praperadilan tersangka pembiaran pembunuhan Silva Malang, BYP, ditolak hakim PN Malang. Kuasa hukum akan ajukan praperadilan di PN Surabaya.",
+   "url": "https://www.cnnindonesia.com/nasional/20261231170035-12-1444966/praperadilan-byp-tersangka-terkait-kasus-silva-ditolak-pn-malang",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/02/empat-tersangka-baru-perundungan-maut-silva-malang-digelandang-ke-polda-jatim-1796208391183_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "c2e8a96b007",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T10:29:39Z",
+   "title": "Video: Kemenpar: 3 Hari Konser BTS, Perputaran Ekonomi Tembus Rp 2,8 T",
+   "summary": "3 Hari Konser BTS, Kemenpar Sebut Perputaran Ekonomi Tembus Rp 2,8 Triliun",
+   "url": "https://www.cnbcindonesia.com/news/20261231171804-8-798919/video-kemenpar-3-hari-konser-bts-perputaran-ekonomi-tembus-rp-28-t",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/31/gaet-cuan-turis-asing-dari-konser-musik-ri-kuat-bersaing-lawan-singapura-malaysia-1798712931450_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "9479f9be192",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T10:28:30Z",
+   "title": "Pertamina Pastikan Pasokan Energi Andal dan Siap Salurkan Bioetanol",
+   "summary": "Pertamina memastikan pasokan energi nasional aman selama Nataru 2026/2027. Fokus pada distribusi BBM dan pengembangan bioetanol untuk ketahanan energi.",
+   "url": "https://www.cnbcindonesia.com/news/20261231172205-4-798918/pertamina-pastikan-pasokan-energi-andal-siap-salurkan-bioetanol",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/31/pertamina-1798712853224_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "f1b027e4e30",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T10:25:56Z",
+   "title": "Kilang LPG Cilamaya yang Terbakar Bukan Aset Pertamina, Ini Pemiliknya",
+   "summary": "Kilang LPG Cilamaya yang terbakar merupakan aset milik PT Energi Nusantara Perkasa (ENP) yang baru diresmikan pada Oktober 2026",
+   "url": "https://www.cnbcindonesia.com/news/20261231142054-4-798833/kilang-lpg-cilamaya-yang-terbakar-bukan-aset-pertamina-ini-pemiliknya",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/07/27/ilustrasi-ledakan-bom-1785134757201_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "468431d1c66",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T10:25:32Z",
+   "title": "Video: Outlook 2027: Yield Obligasi Terancam Tetap Tinggi Lebih Lama",
+   "summary": "Outlook 2027: Yield Obligasi Terancam Tetap Tinggi Lebih Lama",
+   "url": "https://www.cnbcindonesia.com/news/20261231151519-8-798853/video-outlook-2027-yield-obligasi-terancam-tetap-tinggi-lebih-lama",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/31/outlook-2027-yield-obligasi-terancam-tetap-tinggi-lebih-lama-1798712378881_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "98b1cf248a6",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T10:20:19Z",
+   "title": "FOTO: Dampak Banjir Sarolangun, Digerus Luapan Sungai Batang Asai",
+   "summary": "Rumah-rumah di tepi Sungai Batang Asai, Dusun Pelayang, Desa Pasar Pelawan, Sarolangun, Jambi, rusak berat dan terancam roboh akibat abrasi saat banjir.",
+   "url": "https://www.cnnindonesia.com/nasional/20261231162644-22-1444937/foto-dampak-banjir-sarolangun-digerus-luapan-sungai-batang-asai",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/31/dampak-banjir-sarolangun-digerus-sungai-batang-asai-1798708990586_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "e17024295f6",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T10:17:59Z",
+   "title": "Geliat Sore di Bundaran HI Sambut Malam Tahun Baru 2027",
+   "summary": "Bundaran HI bersiap menjadi pusat perayaan malam Tahun Baru 2027 dengan beragam pertunjukan.",
+   "url": "https://www.cnnindonesia.com/nasional/20261231170457-24-1444968/geliat-sore-di-bundaran-hi-sambut-malam-tahun-baru-2027",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/31/thumbnail-video-1798711764409_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "fef919eec89",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T10:12:43Z",
+   "title": "Banjir di Parigi Moutong: 9 Orang Hilang, 8 Jembatan Putus",
+   "summary": "Banjir menerjang Kabupaten Parigi Moutong, Sulteng, menyebabkan satu orang meninggal dan sembilan hilang. Delapan jembatan terputus, desa terisolir.",
+   "url": "https://www.cnnindonesia.com/nasional/20261231165623-20-1444962/banjir-di-parigi-moutong-9-orang-hilang-8-jembatan-putus",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2024/06/23/banjir-kembali-landa-parigi-moutong-tiga-orang-jadi-korban-jiwa_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "e71bf77b4c6",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T10:11:28Z",
+   "title": "Video:Jakarta Siap Sambut 2027, 7 Titik Rekayasa Lalu Lintas Disiapkan",
+   "summary": "Jakarta Siap Sambut 2027, 7 Titik Perayaan dan Rekayasa Lalu Lintas Disiapkan",
+   "url": "https://www.cnbcindonesia.com/news/20261231170513-8-798915/videojakarta-siap-sambut-2027-7-titik-rekayasa-lalu-lintas-disiapkan",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/31/jakarta-siap-sambut-2027-7-titik-perayaan-dan-rekayasa-lalu-lintas-disiapkan-1798711762022_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "9dee56a8e22",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T10:11:02Z",
+   "title": "Video: OJK Perluas Ruang Perbankan Untuk Menawarkan Produk Investasi",
+   "summary": "OJK Perluas Ruang Perbankan Untuk Menawarkan Produk Investasi Terstruktur",
+   "url": "https://www.cnbcindonesia.com/news/20261231132442-8-798798/video-ojk-perluas-ruang-perbankan-untuk-menawarkan-produk-investasi",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/31/ojk-perluas-ruang-perbankan-untuk-menawarkan-produk-investasi-terstruktur-1798705763570_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "3b466b056b8",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T10:10:33Z",
+   "title": "Pemerintah Lanjutkan Magang Nasional di 2027, Target 150.000 Lulusan",
+   "summary": "Pemerintah melanjutkan Program Magang Nasional hingga 2027, menargetkan 150.000 peserta. Program ini jembatani lulusan perguruan tinggi ke dunia kerja.",
+   "url": "https://www.cnbcindonesia.com/news/20261231160133-4-798877/pemerintah-lanjutkan-magang-nasional-di-2027-target-150000-lulusan",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/31/menko-perekonomian-airlangga-hartarto-1798706666654_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "58ab430e97a",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T10:10:00Z",
+   "title": "BAZNAS Entaskan 302 Ribu Mustahik dari Kemiskinan",
+   "summary": "BAZNAS RI berhasil mengentaskan 302 ribu mustahik dari kemiskinan pada 2025, Indonesia tercatat sebagai negara paling dermawan, dengan 82% penduduk menyumbang.",
+   "url": "https://www.cnnindonesia.com/nasional/20261231165955-25-1444963/baznas-entaskan-302-ribu-mustahik-dari-kemiskinan",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/31/bnr-baznas-des-pck-13423-6-1798709728570_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "fa2fd658d1a",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T10:07:24Z",
+   "title": "Polisi: Perputaran Uang Bandar Narkoba Ledi di Sumsel Capai Rp2,6 T",
+   "summary": "Jaringan narkoba Ledi di Air Itam dengan perputaran uang Rp2,6 triliun membuat 31 tersangka ditangkap, termasuk anggota polisi.",
+   "url": "https://www.cnnindonesia.com/nasional/20261231165939-12-1444964/polisi-perputaran-uang-bandar-narkoba-ledi-di-sumsel-capai-rp26-t",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/31/polri-boyong-31-tersangka-jaringan-narkoba-ledi-ke-jakarta-1798679606397_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "e531b14ca7d",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T10:05:11Z",
+   "title": "Masyarakat Mulai Padati Bundaran HI Rayakan Tahun Baru 2027",
+   "summary": "Masyarakat memadati Bundaran HI, Jakarta untuk merayakan Tahun Baru 2027. Puncak perayaan akan diisi musisi dan pertunjukan spektakuler.",
+   "url": "https://www.cnnindonesia.com/nasional/20261231164057-20-1444948/masyarakat-mulai-padati-bundaran-hi-rayakan-tahun-baru-2027",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/31/suasana-di-bundaran-hi-jelang-malam-pergantian-tahun-baru-2027-1798709519382_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "852a4e3f0f9",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T10:05:00Z",
+   "title": "Bus Wisata Terguling dan Jatuh ke Lereng Gunung, 23 Orang Tewas",
+   "summary": "Kecelakaan bus wisata di Turki menewaskan 23 orang dan melukai 25 lainnya. Bus terguling di jalan licin saat perjalanan menuju Georgia.",
+   "url": "https://www.cnbcindonesia.com/news/20261231132719-4-798801/bus-wisata-terguling-jatuh-ke-lereng-gunung-23-orang-tewas",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2025/12/15/belasan-siswa-sma-yang-sedang-merayakan-kelulusan-mereka-tewas-ketika-bus-yang-mereka-naiki-jatuh-ke-jurang-di-barat-laut-kolo-1765802491535_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "17de7467499",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T09:52:53Z",
+   "title": "Kaleidoskop 2026: BGN Benahi Pengawasan hingga Kemitraan Program MBG",
+   "summary": "BGN perbaiki program Makan Bergizi Gratis dengan fokus pada pengawasan dan kemitraan untuk meningkatkan keamanan pangan dan kesehatan penerima manfaat.",
+   "url": "https://www.cnnindonesia.com/nasional/20261231163053-25-1444944/kaleidoskop-2026-bgn-benahi-pengawasan-hingga-kemitraan-program-mbg",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/10/29/bgn-temukan-rekening-ganda-sppg-berisi-rp414-miliar-1793255325008_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "9d6fcc5f11e",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T07:07:02Z",
+   "title": "Trump tanda tangani undang-undang yang larang mobil buatan China masuk ke pasar AS",
+   "summary": "Aturan ini menjadi salah satu kebijakan paling signifikan di industri otomotif yang pernah diambil Washington dalam beberapa dekade. Selain itu, langkah ini membuka peluang bagi Departemen Perdagangan AS untuk memperpanjang larangan…",
+   "url": "https://www.bbc.com/indonesia/articles/cqy00x8e11n9o?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg"
+   ]
+  },
+  {
+   "id": "6411a99aaed",
+   "sourceName": "Tempo",
+   "username": "tempodotco",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T05:55:03Z",
+   "title": "Elnusa Petrofin Realisasikan 1.019 Program CSR",
+   "summary": "Elnusa Petrofin merealisasikan 1.019 kegiatan CSR sepanjang 2026 melalui program sosial, pendidikan, kesehatan, dan lingkungan.",
+   "url": "https://nasional.tempo.co/read/2126673/elnusa-petrofin-realisasikan-1-019-program-csr",
+   "category": "Nasional",
+   "images": []
+  },
+  {
+   "id": "46f9e99c007",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T05:54:50Z",
+   "title": "Anak 11 tahun jadi pemimpin tertinggi umat Buddha Mongolia, mengapa membuat China marah?",
+   "summary": "Dalai Lama, pemimpin spiritual umat Buddha Tibet, telah secara terbuka mengakui anak tersebut sebagai penerus terbaru dalam garis reinkarnasi Bogd pada 2023.",
+   "url": "https://www.bbc.com/indonesia/articles/c6899y4l1xn0o?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg"
+   ]
+  },
+  {
+   "id": "287ce4f4f22",
+   "sourceName": "Tempo",
+   "username": "tempodotco",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T05:54:22Z",
+   "title": "Bea Cukai Malang Amankan 5.276 Batang Rokok Ilegal",
+   "summary": "Bea Cukai Malang bersama Pemkab Malang mengamankan 5.276 batang rokok ilegal dari sejumlah toko di Kecamatan Pakis dan Tumpang.",
+   "url": "https://nasional.tempo.co/read/2126672/bea-cukai-malang-amankan-5-276-batang-rokok-ilegal",
+   "category": "Nasional",
+   "images": []
+  },
   {
    "id": "51c4685525b",
    "sourceName": "CNBC Indonesia",
@@ -1862,286 +2138,6 @@
    "category": "Nasional",
    "images": [
     "https://akcdn.detik.net.id/visual/2026/12/28/tarif-transjakarta-disesuaikan-setelah-22-tahun-bertahan-1798448373577_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "6392785a733",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T02:37:25Z",
-   "title": "Kepanikan di Pabrik Sarden Cikarang Usai 96 Karyawan Mual dan Pusing",
-   "summary": "Polres Metro Bekasi mengusut kasus dugaan keracunan gas yang menimpa 96 karyawan pabrik sarden PT Pahala Bahari Nusantara di Cikarang.",
-   "url": "https://www.cnnindonesia.com/nasional/20261229092801-20-1443923/96-karyawan-pabrik-sarden-di-cikarang-diduga-keracunan-gas-saat-kerja",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/09/24/tenaga-medis-lakukan-penanganan-diduga-keracunan-massal-1790213963042_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "47ed558be95",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T02:18:03Z",
-   "title": "Sidang Keempat Kasus Silva, Jaksa Hadirkan 2 Saksi dan 3 Ahli",
-   "summary": "Sidang keempat kasus dugaan pembunuhan berencana siswi SMAN 7 Malang, Silva Nur Intania Putri (17) kembali digelar di PN Surabaya, Selasa (29/12).",
-   "url": "https://www.cnnindonesia.com/nasional/20261229091111-12-1443917/sidang-keempat-kasus-silva-jaksa-hadirkan-2-saksi-dan-3-ahli",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/18/sidang-perdana-4-terdakwa-pembunuh-silva-digelar-22-desember-2026-di-surabaya-1797582453235_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "45834565157",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T01:57:07Z",
-   "title": "'Sangat mengerikan, saya merasa seperti berada dalam film' – Kesaksian warga Kuba yang menyaksikan serangan AS di Havana",
-   "summary": "Banyak warga Kuba terkejut dan sulit memercayai apa yang terjadi, menurut José Carlos Cueto, koresponden BBC News Mundo di Kuba.",
-   "url": "https://www.bbc.com/indonesia/articles/cq7889dg49x3o?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/09c0/live/cc10a810-02b0-11f2-842d-97e6dbca8917.jpg"
-   ]
-  },
-  {
-   "id": "6066ec35de3",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T00:40:20Z",
-   "title": "Konser BTS di Jakarta jadi 'kemenangan' Army dan peluang bagi pelaku usaha – 'Ini bukan rapor kesehatan ekonomi, warga berusaha keras sendiri'",
-   "summary": "Di balik proyeksi perputaran uang dari konser BTS yang disampaikan pemerintah pusat dan daerah, ada para ARMY yang sejak Juni berebut tiket serta memesan akomodasi, transportasi, dan berbagai kebutuhan lainnya.",
-   "url": "https://www.bbc.com/indonesia/articles/cqdjjdkrwlxeo?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8347/live/412d14e0-0305-11f2-83aa-1be806eb3ef7.jpg"
-   ]
-  },
-  {
-   "id": "13805984d31",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T22:33:44Z",
-   "title": "Pengumuman Baru dari Iran, Aktivitas Nuklir Makin Garang",
-   "summary": "Kepala AEOI Iran, Mohammad Eslami, menegaskan bahwa aktivitas nuklir Iran terus meningkat meski diserang AS.",
-   "url": "https://www.cnbcindonesia.com/news/20261228171235-4-797853/pengumuman-baru-dari-iran-aktivitas-nuklir-makin-garang",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/05/06/iran-us-israel-war-1778032030504_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "6ffea83e9e7",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T22:00:00Z",
-   "title": "Momen Menegangkan AS Bombardir Kuba, Perang Baru Pecah di Amerika",
-   "summary": "Perang baru pecah di dunia. Amerika Serikat (AS) dilaporkan meluncurkan serangan udara ke Kuba.",
-   "url": "https://www.cnbcindonesia.com/news/20261228164021-7-797828/momen-menegangkan-as-bombardir-kuba-perang-baru-pecah-di-amerika",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/28/sebuah-citra-dari-pesawat-nirawak-drone-yang-menurut-presiden-as-donald-trump-memperlihatkan-kendaraan-bawah-air-nirawak-serta-1798448933872_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "46b9b2cb40d",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T21:00:26Z",
-   "title": "Kuasa Hukum Keluarga Silva Ungkap Kesaksian Korban Perundungan CAN",
-   "summary": "Enam saksi korban perundungan hadir di sidang kasus kematian siswi SMAN 7 Malang, Silva. Mereka mengalami trauma dan ketakutan bertemu terdakwa.",
-   "url": "https://www.cnnindonesia.com/nasional/20261228225226-12-1443874/kuasa-hukum-keluarga-silva-ungkap-kesaksian-korban-perundungan-can",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/23/sidang-lanjutan-kasus-perundungan-dan-pembunuhan-silva-1798014429001_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "01d9913ad0f",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T19:00:26Z",
-   "title": "Kubu Febrie Klaim Temuan Emas 74 Kg di Rumah Sentul Didramatisasi",
-   "summary": "Tim kuasa hukum mantan Jampidsus Febrie Adriansyah menyebut temuan emas 74 kg didramatisasi untuk menargetkan kliennya dalam kasus pemerasan dan TPPU.",
-   "url": "https://www.cnnindonesia.com/nasional/20261228223726-12-1443872/kubu-febrie-klaim-temuan-emas-74-kg-di-rumah-sentul-didramatisasi",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/10/07/sidang-dakwaan-mantan-jampidsus-kejagung-1791375511978_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "b3e51e4f851",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T17:00:39Z",
-   "title": "70 Polisi di Riau Dipecat Sepanjang 2026, Mayoritas Kasus Narkoba",
-   "summary": "Polda Riau menjatuhkan sanksi PTDH kepada 70 personel terkait pelanggaran narkotika. Kapolda Arman menegaskan komitmen bersih-bersih institusi kepolisian.",
-   "url": "https://www.cnnindonesia.com/nasional/20261228220818-12-1443868/70-polisi-di-riau-dipecat-sepanjang-2026-mayoritas-kasus-narkoba",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/11/10/ilustrasi-polisi-1794309378280_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "6f57fa881f9",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T15:44:29Z",
-   "title": "Raffi Ahmad Ungkap Alasan Hadiri Sidang Tertutup Kasus Silva",
-   "summary": "Raffi Ahmad hadir di sidang kasus pembunuhan Silva sebagai Utusan Khusus Presiden dan ayah. Ia menegaskan dukungan moral tanpa intervensi hukum.",
-   "url": "https://www.cnnindonesia.com/nasional/20261228200102-12-1443844/raffi-ahmad-ungkap-alasan-hadiri-sidang-tertutup-kasus-silva",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/28/kawal-sidang-silva-di-pn-surabaya-raffi-ahmad-tegaskan-tak-intervensi-hukum-1798427907776_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "4c145e74e7a",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T15:10:00Z",
-   "title": "11 Update AS Bom Kuba: Respons Rusia dan Komunis Dunia ke Dolar Perkasa",
-   "summary": "Presiden Trump meluncurkan serangan udara presisi ke Kuba, menghancurkan fasilitas militer. Berikut 11 updatenya dirangkum CNBC Indonesia, Senin (28/12/2026).",
-   "url": "https://www.cnbcindonesia.com/news/20261228170618-4-797846/11-update-as-bom-kuba-respons-rusia-komunis-dunia-ke-dolar-perkasa",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/28/sebuah-citra-dari-pesawat-nirawak-drone-yang-menurut-presiden-as-donald-trump-memperlihatkan-kendaraan-bawah-air-nirawak-serta-1798448933872_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "927f3338d1b",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T15:00:00Z",
-   "title": "Eks Menteri Resmi Ditahan, Korupsi Rp782 M dari Saham",
-   "summary": "Mantan Menteri Turki, Fatma Betul Sayan Kaya, ditahan terkait dugaan pelanggaran pasar modal. Ia diduga meraup keuntungan besar sebelum krisis keuangan.",
-   "url": "https://www.cnbcindonesia.com/news/20261228113003-4-797662/eks-menteri-resmi-ditahan-korupsi-rp782-m-dari-saham",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/09/30/files-turkey-politics-economy-fraud-investigation-1790762350834_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "c122c11e733",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T14:52:08Z",
-   "title": "Diduga Tertahan Antrean, Sopir Truk Meninggal di Pelabuhan BBJ Banten",
-   "summary": "Seorang sopir truk, Rudi Herman Harahap (59), meninggal di Pelabuhan BBJ akibat kelelahan setelah antre 4 hari untuk disebrangkan ke Lampung.",
-   "url": "https://www.cnnindonesia.com/nasional/20261228214112-20-1443860/diduga-tertahan-antrean-sopir-truk-meninggal-di-pelabuhan-bbj-banten",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/05/22/antrean-kendaraan-angkutan-barang-di-pelabuhan-ketapang-1779433723852_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "a95f52da908",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T14:50:00Z",
-   "title": "2 Tetangga RI Panas, Filipina Klaim Sabah Malaysia",
-   "summary": "Hubungan Malaysia dan Filipina memanas setelah klaim teritorial Manila atas Sabah. Malaysia menegaskan kedaulatan Sabah tidak dapat dinegosiasikan.",
-   "url": "https://www.cnbcindonesia.com/news/20261228171022-4-797850/2-tetangga-ri-panas-filipina-klaim-sabah-malaysia",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2025/05/26/perdana-menteri-malaysia-anwar-ibrahim-berdiri-di-samping-presiden-filipina-ferdinand-marcos-jr-sebelum-sidang-pleno-ktt-ke-46-1748223836446_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "6e9841ae99e",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T14:45:00Z",
-   "title": "Hangus! Penampakan Api Melalap Gudang Rongsok di Karet Tengsin",
-   "summary": "Kebakaran dilaporkan mulai terjadi sejak sekitar pukul 17.00 WIB. Bangunan yang terbakar diketahui merupakan tempat penyimpanan barang bekas.",
-   "url": "https://www.cnbcindonesia.com/news/20261228202446-7-797897/hangus-penampakan-api-melalap-gudang-rongsok-di-karet-tengsin",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/28/kebakaran-melanda-kawasan-permukiman-di-jalan-karet-pasar-baru-barat-4-karet-tengsin-tanah-abang-jakarta-pusat-senin-28122026--1798464215531_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "ea058042cbc",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T14:40:00Z",
-   "title": "Harta Karun Emas 1,3 Juta Ons Ditemukan, Ini Lokasinya",
-   "summary": "Endeavour Mining temukan 1,3 juta ons cadangan emas baru.",
-   "url": "https://www.cnbcindonesia.com/news/20261228171127-4-797851/harta-karun-emas-13-juta-ons-ditemukan-ini-lokasinya",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2024/11/29/ilustrasi-tambang-emas-istimewa_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "d38f28bfe45",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T14:35:47Z",
-   "title": "Prabowo Bantah Paham Ekonomi Ini: Sampai Kiamat Nggak Akan Kejadian!",
-   "summary": "Presiden Prabowo Subianto membantah sederet paham ekonomi yang dipercaya sebagian tokoh hingga saat ini, seperti trickle-down economics.",
-   "url": "https://www.cnbcindonesia.com/news/20261228193046-4-797894/prabowo-bantah-paham-ekonomi-ini-sampai-kiamat-nggak-akan-kejadian",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/16/presiden-republik-indonesia-prabowo-subianto-menghadiri-sesi-kerja-kedua-atau-working-session-kedua-dalam-rangkaian-hari-kedua-1797395045526_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "0a3fc9d0945",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T14:15:40Z",
-   "title": "Prabowo Akui 2 Tahun Komunikasi Pemerintah Kurang: Sedang Bekerja",
-   "summary": "Prabowo mengakui komunikasi pemerintah kurang selama dua tahun terakhir, karena fokus pada kerja dan investasi.",
-   "url": "https://www.cnnindonesia.com/nasional/20261228202245-32-1443849/prabowo-akui-2-tahun-komunikasi-pemerintah-kurang-sedang-bekerja",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/28/presiden-prabowo-resmikan-rumah-sakit-umum-pusat-jayapura-1798445904679_169.png?w=360&q=90"
-   ]
-  },
-  {
-   "id": "280ce5bdfc4",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T13:55:27Z",
-   "title": "PN Surabaya Tegaskan Sidang Kasus Silva Tetap Tertutup Proporsional",
-   "summary": "PN Surabaya menegaskan persidangan kasus pembunuhan berencana siswi SMAN 7 Malang tetap tertutup, meski ada kehadiran tokoh publik.",
-   "url": "https://www.cnnindonesia.com/nasional/20261228204201-12-1443858/pn-surabaya-tegaskan-sidang-kasus-silva-tetap-tertutup-proporsional",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/28/hotman-nyaris-pingsan-diadang-30-50-orang-berpakaian-hitam-di-sidang-silva-1798447518036_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "e331c0f7c7e",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T13:21:41Z",
-   "title": "2 Hakim Cuti, Sidang Dakwaan Eks Bupati Gowa Husniah Ditunda 7 Januari",
-   "summary": "Sidang perdana mantan Bupati Gowa Sitti Husniah Talenrang ditunda hingga 7 Januari 2027. Ia didakwa korupsi dan pencucian uang terkait perizinan.",
-   "url": "https://www.cnnindonesia.com/nasional/20261228190028-12-1443815/2-hakim-cuti-sidang-dakwaan-eks-bupati-gowa-husniah-ditunda-7-januari",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/09/eks-bupati-gowa-sitti-husniah-dilimpahkan-ke-jaksa-kasus-perizinan-1796792353742_169.png?w=360&q=90"
    ]
   }
  ]
