@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T22:29:17Z",
+ "generatedAt": "2026-12-31T02:58:57Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,256 @@
   }
  ],
  "posts": [
+  {
+   "id": "51c4685525b",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T02:51:40Z",
+   "title": "Krisis Makin Parah, 790 Restoran Bangkrut sepanjang 2026",
+   "summary": "Industri restoran AS menghadapi lonjakan kebangkrutan, dengan 790 pengajuan hingga Desember 2026.",
+   "url": "https://www.cnbcindonesia.com/news/20261231094658-4-798675/krisis-makin-parah-790-restoran-bangkrut-sepanjang-2026",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2020/06/23/ilustrasi-restoran-kfc-cnbc-indonesiaandrean-kristianto-4_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "68b5c7538ae",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T02:51:39Z",
+   "title": "Trenggalek Gempa M6,8, Terasa Sampai Blitar dan Cilacap",
+   "summary": "BMKG melaporkan gempa bumi berkekuatan M6,8 mengguncang wilayah Trenggalek, Jawa Timur dengan tingkat kedalaman 10 Km.",
+   "url": "https://www.cnbcindonesia.com/news/20261231094937-4-798676/trenggalek-gempa-m68-terasa-sampai-blitar-cilacap",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2019/06/03/ba678b64-298c-430a-a93f-c42e9b35252f_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "a03aed55d22",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T02:46:47Z",
+   "title": "Gempa M 6,8 Trenggalek Bergetar Kuat hingga Bali",
+   "summary": "Gempa bumi berkekuatan Magnitudo 6,8 yang mengguncang wilayah Trenggalek dilaporkan getarannya terasa cukup kuat di wilayah Bali pagi ini.",
+   "url": "https://www.cnnindonesia.com/nasional/20261231093957-20-1444732/gempa-m-68-trenggalek-bergetar-kuat-hingga-bali",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2019/11/16/6b71c58c-8a52-45c7-9e56-a1feb8e24c6a_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "0d3fbf7307a",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T02:45:49Z",
+   "title": "Video: Serangan Udara Saudi Tewaskan 12 Orang di Yaman",
+   "summary": "Serangan Udara Saudi Tewaskan 12 Orang di Yaman",
+   "url": "https://www.cnbcindonesia.com/news/20261231085215-8-798638/video-serangan-udara-saudi-tewaskan-12-orang-di-yaman",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/31/serangan-udara-saudi-tewaskan-12-orang-di-yaman-1798684183746_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "57fd316dfcc",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T02:45:00Z",
+   "title": "Target Swasembada 2-3 Tahun Lagi, Produksi Bawang Putih RI Baru Segini",
+   "summary": "Pemerintah menghadapi tantangan dalam mencapai swasembada bawang putih 2-3 tahun lagi. Produksi 2026 baru segini.",
+   "url": "https://www.cnbcindonesia.com/news/20261231091504-4-798660/target-swasembada-2-3-tahun-lagi-produksi-bawang-putih-ri-baru-segini",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/03/infografisprabowo-mau-ri-swasembada-bawang-putih-segini-produksi-sejak-soehartoaristya-rahadian-1796277262738_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "1fec5825e93",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T02:40:01Z",
+   "title": "Bahlil Resmi Sepakati RUEN 2026-2035, Ini Isi Lengkapnya",
+   "summary": "Isi lengkap RUEN 2026-2035 yang disepakati Menteri ESDM Bahlil Lahadalia",
+   "url": "https://www.cnbcindonesia.com/news/20261231092039-4-798661/bahlil-resmi-sepakati-ruen-2026-2035-ini-isi-lengkapnya",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/09/menteri-esdm-dalam-peresmian-pabrik-baterai-kendaraan-listrik-dan-peletakan-batu-pertama-smelter-hpal-karawang-jawa-barat-rabu-1796793014051_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "d7c67915d0f",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T02:31:14Z",
+   "title": "Gempa Magnitudo 6,8 Guncang Trenggalek Jatim",
+   "summary": "Gempa bumi berkekuatan magnitudo 6,8 mengguncang wilayah Trenggalek, Jawa Timur, Kamis (31/12).",
+   "url": "https://www.cnnindonesia.com/nasional/20261231092812-20-1444727/gempa-magnitudo-68-guncang-trenggalek-jatim",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2018/12/27/4156b510-efbd-410f-808a-8b5cef04b9fd_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "f63f8894ef0",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T02:30:00Z",
+   "title": "Video: Jelang Tahun Baru, Rusia-Ukraina \"Jual-Beli\" Serangan Mematikan",
+   "summary": "Jelang Tahun Baru, Rusia-Ukraina \"Jual-Beli\" Serangan Mematikan",
+   "url": "https://www.cnbcindonesia.com/news/20261231085148-8-798637/video-jelang-tahun-baru-rusia-ukraina-jual-beli-serangan-mematikan",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/31/jelang-tahun-baru-rusia-ukraina-jual-beli-serangan-mematikan-1798684106723_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "05c7e024664",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T02:25:00Z",
+   "title": "Pemerintah Punya Utang DBH Rp113 T ke Pemda, Terbesar ke DKI Jakarta",
+   "summary": "Pemerintah Pusat menetapkan kurang bayar DBH ke daerah Rp113,97 triliun hingga 2025, dengan DKI Jakarta sebagai penerima terbesar.",
+   "url": "https://www.cnbcindonesia.com/news/20261231090106-4-798651/pemerintah-punya-utang-dbh-rp113-t-ke-pemda-terbesar-ke-dki-jakarta",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2024/05/17/pemprov-dki_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "d3e33b405e1",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T02:23:44Z",
+   "title": "Syahganda Penuhi Nazar Gunduli Kepala Usai Gibran Mundur Wapres",
+   "summary": "Kepala Bakom RI, Syahganda Nainggolan, menggunduli rambutnya sebagai nazar setelah Gibran Rakabuming mundur dari jabatan wakil presiden.",
+   "url": "https://www.cnnindonesia.com/nasional/20261231091147-20-1444714/tunaikan-nazar-gibran-mundur-kepala-bakom-syahganda-gunduli-rambutnya",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/31/syahganda-digunduli-1798680723143_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "efa960d122c",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T02:20:00Z",
+   "title": "Bos Ritel Sebut Beras Premium Jadi Barang Gaib, Begini Faktanya",
+   "summary": "Bos ritel modern menyebut beras premium bak barang gaib. Bagaimana kondisi sebenarnya di lapangan? Ini jawabannya.",
+   "url": "https://www.cnbcindonesia.com/news/20261231084830-4-798627/bos-ritel-sebut-beras-premium-jadi-barang-gaib-begini-faktanya",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/31/penjuala-beras-di-gerai-mininarket-alfamart-dan-indomaret-di-kawasan-kalibata-jakarta-selatan-pada-rabu-30122026-1798681685292_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "fe7fa0cdd7b",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T01:59:20Z",
+   "title": "Indonesia di Bayang-bayang Bencana Sepanjang 2026",
+   "summary": "BNPB mencatat 2.758 bencana alam di Indonesia sepanjang 2026, dengan kebakaran hutan sebagai yang terbanyak. 6,8 juta jiwa terdampak, 471 meninggal.",
+   "url": "https://www.cnnindonesia.com/nasional/20261230142803-20-1444492/indonesia-di-bayang-bayang-bencana-sepanjang-2026",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/10/19/asap-karhutla-palangka-raya-1792386939952_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "938cc7218ac",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T01:43:18Z",
+   "title": "Kilas balik perang Ukraina tahun 2026 – Mengapa situasi berubah di luar dugaan dan apa yang akan terjadi tahun depan?",
+   "summary": "Menjelang lima tahun perang, pergerakan maju pasukan Rusia di Ukraina semakin melambat. Namun, serangan terhadap infrastruktur ekonomi dan transportasi justru semakin meningkat, dengan dampak yang sangat parah bagi warga sipil.",
+   "url": "https://www.bbc.com/indonesia/articles/c8wyy774g060o?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/190a/live/68381840-0478-11f2-922a-7dfd0ce134df.jpg"
+   ]
+  },
+  {
+   "id": "abc8af79d1b",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T01:42:42Z",
+   "title": "Penampakan Ledi dan Rombongan Kasus Narkoba Diboyong ke Jakarta",
+   "summary": "Polri membawa 31 tersangka kasus peredaran narkoba jaringan Ledi dari Sumatra Selatan dan Aceh pada Rabu (30/12).",
+   "url": "https://www.cnnindonesia.com/nasional/20261231081116-16-1444691/penampakan-ledi-dan-rombongan-kasus-narkoba-diboyong-ke-jakarta",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/31/polri-boyong-31-tersangka-jaringan-narkoba-ledi-ke-jakarta-1798679606397_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "ebe08b40863",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T01:28:57Z",
+   "title": "Puncak Drama Politik Gibran dan Relasi Prabowo-Jokowi",
+   "summary": "Pergantian wakil presiden dari Gibran ke Amran diyakini menandai perubahan politik signifikan, terutama terkait relasi politik Presiden Prabowo dan Joko Widodo.",
+   "url": "https://www.cnnindonesia.com/nasional/20261229185912-32-1444194/puncak-drama-politik-gibran-dan-relasi-prabowo-jokowi",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/11/gibran-rakabuming-raka-hadiri-pelantikan-wapres-1796984387605_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "882770fe240",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T01:23:17Z",
+   "title": "Daftar Titik Lokasi Parkir Perayaan Tahun Baru di Sepanjang Sudirman",
+   "summary": "Pemprov DKI Jakarta menyediakan 22 lokasi parkir di sepanjang koridor Harmoni-Semanggi bagi masyarakat yang ingin merayakan malam tahun baru, Kamis (31/12).",
+   "url": "https://www.cnnindonesia.com/nasional/20261231074237-20-1444688/daftar-titik-lokasi-parkir-perayaan-tahun-baru-di-sepanjang-sudirman",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2020/09/09/rencana-kenaikan-pajak-parkir-sebesar-30-persen-5_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "13e4d0a08a9",
+   "sourceName": "Tempo",
+   "username": "tempodotco",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T01:20:33Z",
+   "title": "Prajogo Pangestu Rampungkan Pembelian Saham PT Chandra Asri Pacific Tbk",
+   "summary": "Prajogo Pangestu merampungkan pembelian 12,97 miliar saham Chandra Asri senilai US$900 juta dari anak usaha Thai Oil.",
+   "url": "https://nasional.tempo.co/read/2126653/prajogo-pangestu-rampungkan-pembelian-saham-pt-chandra-asri-pacific-tbk",
+   "category": "Nasional",
+   "images": []
+  },
+  {
+   "id": "a02adb4a324",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2026-12-31T01:01:17Z",
+   "title": "LDII Tolak Ajakan Demo ke MUI: Jangan Terpancing",
+   "summary": "DPP LDII menegaskan tidak pernah menginisiasi maupun merencanakan aksi demonstrasi ke Majelis Ulama Indonesia (MUI).",
+   "url": "https://www.cnnindonesia.com/nasional/20261231071523-20-1444683/ldii-tolak-ajakan-demo-ke-mui-jangan-terpancing",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/29/lembaga-dakwah-islam-indonesia-ldii-sulawesi-selatan-tanggapi-pernyataan-kelakar-ketua-umum-pkb-abdul-muhaimin-iskandar-alias--1798530302057_169.jpeg?w=360&q=90"
+   ]
+  },
   {
    "id": "8a6cef2f413",
    "sourceName": "CNN Indonesia",
@@ -1892,258 +2142,6 @@
    "category": "Nasional",
    "images": [
     "https://akcdn.detik.net.id/visual/2026/12/09/eks-bupati-gowa-sitti-husniah-dilimpahkan-ke-jaksa-kasus-perizinan-1796792353742_169.png?w=360&q=90"
-   ]
-  },
-  {
-   "id": "6b4bfd23ae1",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T12:10:10Z",
-   "title": "BAZNAS RI Borong Tiga Penghargaan Indonesia Fundraising Award 2026",
-   "summary": "Capaian ini membuktikan konsistensi BAZNAS RI dalam terobosan layanan penghimpunan digital, yang menegaskan efektivitas kerja kolektif SDM secara profesional.",
-   "url": "https://www.cnnindonesia.com/nasional/20261228184928-25-1443811/baznas-ri-borong-tiga-penghargaan-indonesia-fundraising-award-2026",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/28/baznas-ri-1798458785118_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "527eba2e3ed",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T12:10:08Z",
-   "title": "Heboh Pegawai CNGR Mogok Kerja di Morowali, Manajemen Buka Suara",
-   "summary": "Pegawai CNGR mogok kerja di pabrik morowali, manajemen buka suara",
-   "url": "https://www.cnbcindonesia.com/news/20261228164714-4-797838/heboh-pegawai-cngr-mogok-kerja-di-morowali-manajemen-buka-suara",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/21/sejumlah-massa-federasi-serikat-pekerja-industri-merdeka-fspim-melakukan-aksi-mogok-kerja-di-pt-cngr-kawasan-imip-morowali-1797859510909_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "b5dabebd5bf",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T12:07:12Z",
-   "title": "Jadi Ahli di Sidang Febrie, Yunus Husein Bicara Pembuktian Aset TPPU",
-   "summary": "Yunus Husein, mantan Kepala PPATK, menjelaskan bahwa pihak yang mengklaim kepemilikan aset harus membuktikan klaim tersebut dalam sidang TPPU.",
-   "url": "https://www.cnnindonesia.com/nasional/20261228184323-12-1443809/jadi-ahli-di-sidang-febrie-yunus-husein-bicara-pembuktian-aset-tppu",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/21/sidang-eks-jampidsus-saksi-ungkap-proses-geledah-hingga-temukan-koper-berisi-emas-1797859374316_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "fdf64e7a000",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T12:03:01Z",
-   "title": "BAZNAS Salurkan Amanah 100 Ribu Liter Air Bersih untuk Palestina",
-   "summary": "BAZNAS RI salurkan 100.000 liter air bersih ke pengungsian di Gaza, Bantuan ini untuk memenuhi kebutuhan dasar warga Palestina di tengah krisis kemanusiaan.",
-   "url": "https://www.cnnindonesia.com/nasional/20261228183452-25-1443808/baznas-salurkan-amanah-100-ribu-liter-air-bersih-untuk-palestina",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/28/baznas-1798457555214_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "f30136d291d",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T11:57:26Z",
-   "title": "Uang Hasil Penipuan Tiket BTS Dipakai untuk DP Rumah hingga Beli NFT",
-   "summary": "Polisi ungkap penipuan tiket konser BTS, melibatkan empat pelaku dengan total kerugian Rp2,3 miliar. Uang korban digunakan untuk kebutuhan pribadi dan NFT.",
-   "url": "https://www.cnnindonesia.com/nasional/20261228175737-12-1443794/uang-hasil-penipuan-tiket-bts-dipakai-untuk-dp-rumah-hingga-beli-nft",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/27/menjaring-cuan-di-lautan-army-1798372396739_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "5bda16c5210",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T11:56:13Z",
-   "title": "AS lancarkan serangan ke Kuba – Apa yang diketahui sejauh ini?",
-   "summary": "Presiden AS, Donald Trump mengklaim \"serangan presisi\" itu telah menghancurkan fasilitas militer dan galangan kapal angkatan laut di Pelabuhan Havana.",
-   "url": "https://www.bbc.com/indonesia/articles/c689973z1dd5o?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b4d9/live/9465fea0-029d-11f2-857b-116d6e26972c.png"
-   ]
-  },
-  {
-   "id": "d5d4c0bc448",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T11:55:40Z",
-   "title": "Produksi Gas RI Mulai Melejit di 2028, Sumbernya Dari Sini!",
-   "summary": "Dewan Energi Nasional (DEN) memproyeksikan produksi gas bumi nasional mulai meningkat pada 2028",
-   "url": "https://www.cnbcindonesia.com/news/20261228180439-4-797867/produksi-gas-ri-mulai-melejit-di-2028-sumbernya-dari-sini",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2023/12/22/mubadala-energy-perusahaan-energi-asal-uni-emirat-arab-mengumumkan-temuan-gas-besar-di-south-andaman-utara-sumatera-ri-1_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "79386a7a2e0",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T11:50:44Z",
-   "title": "Diadang 50 Massa Ormas di Sidang Silva, Hotman Mengaku Nyaris Ambruk",
-   "summary": "Pengacara Hotman Paris diadang massa saat sidang kasus pembunuhan Silva Nur Intania Putri. Ia curiga ada pihak yang membayar kerumunan tersebut.",
-   "url": "https://www.cnnindonesia.com/nasional/20261228183431-12-1443807/diadang-50-massa-ormas-di-sidang-silva-hotman-mengaku-nyaris-ambruk",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/28/hotman-nyaris-pingsan-diadang-30-50-orang-berpakaian-hitam-di-sidang-silva-1798447517962_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "ff702763ceb",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T11:50:35Z",
-   "title": "Prabowo Bakal Kumpulkan Semua Bupati-Gubernur Januari 2027",
-   "summary": "Presiden Prabowo Subianto mau mengumpulkan seluruh kepala daerah, mulai dari bupati hingga gubernur pada awal 2027.",
-   "url": "https://www.cnbcindonesia.com/news/20261228173335-4-797858/prabowo-bakal-kumpulkan-semua-bupati-gubernur-januari-2027",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/28/presiden-prabowo-saat-menghadiri-peresmian-rumah-sakit-umum-pusat-jayapura-provinsi-papua-28-desember-2026-youtubesekretariat--1798447847136_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "c2a59302151",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T11:45:26Z",
-   "title": "Prabowo: Keracunan MBG Sangat Berkurang, Saya Gak Tahu Kenapa Itu?",
-   "summary": "Presiden Prabowo Subianto mengklaim kasus keracunan pada Program Makan Bergizi Gratis (MBG) sudah banyak berkurang.",
-   "url": "https://www.cnbcindonesia.com/news/20261228175926-4-797866/prabowo-keracunan-mbg-sangat-berkurang-saya-gak-tahu-kenapa-itu",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/15/presiden-indonesia-prabowo-subianto-menghadiri-sesi-pleno-pada-konferensi-tingkat-tinggi-ktt-pemimpin-g20-di-klub-golf-trump-n-1797305365017_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "21c48f8f401",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T11:40:50Z",
-   "title": "Kebakaran Hebat di Permukiman Karet Tengsin Jakpus",
-   "summary": "Kebakaran melanda permukiman di Jalan Karet Pasar Baru Barat, Jakarta Pusat.",
-   "url": "https://www.cnnindonesia.com/nasional/20261228182545-20-1443802/kebakaran-hebat-di-permukiman-karet-tengsin-jakpus",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2024/03/30/ilustrasi-ledakan-3_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "757329a029b",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T11:34:36Z",
-   "title": "Pramono Buka Suara soal Kenaikan Tarif Transjakarta",
-   "summary": "Gubernur Pramono Anung mengaku memantau respons masyarakat terkait kenaikan tarif transportasi publik termasuk Transjakarta yang mulai berlaku 2 Januari 2027.",
-   "url": "https://www.cnnindonesia.com/nasional/20261228182518-20-1443805/pramono-buka-suara-soal-kenaikan-tarif-transjakarta",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/28/menteri-perhubungan-ri-dudy-purwagandhi-kiri-dan-gubernur-dki-jakarta-pramono-anung-1798434673639_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "6910deb4ec1",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T11:33:14Z",
-   "title": "Zero ODOL, Mendagri Minta Pemda Perkuat Regulasi dan Penegakan Hukum",
-   "summary": "Mendagri Tito Karnavian minta Pemda dukung kebijakan Zero ODOL mulai 2027. Penegakan hukum dan regulasi diperlukan untuk keselamatan dan infrastruktur.",
-   "url": "https://www.cnnindonesia.com/nasional/20261228182908-633-1443804/zero-odol-mendagri-minta-pemda-perkuat-regulasi-penegakan-hukum",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/28/kemendagri-1798454435315_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "7dbf03d6ac6",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T11:25:38Z",
-   "title": "Video: Menkop Bicara Soal Operasi 32 Ribu Kopdes- Target Keuntungannya",
-   "summary": "Menkop Bicara Soal Operasional Kopdes Merah Putih - Target Keuntungannya",
-   "url": "https://www.cnbcindonesia.com/news/20261228131535-8-797729/video-menkop-bicara-soal-operasi-32-ribu-kopdes-target-keuntungannya",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/28/menkop-bicara-soal-operasional-32-ribu-kopdes-merah-putih-target-keuntungannya-1798443230469_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "687d653ff4a",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T11:25:36Z",
-   "title": "Buka Ribuan KNMP dan KDMP di 2027, Prabowo: Semua Desa akan Hidup!",
-   "summary": "Presiden Prabowo Subianto juga akan membuka ribuan Kampung Nelayan Merah Putih dan Koperasi Desa Merah Putih.",
-   "url": "https://www.cnbcindonesia.com/news/20261228174934-4-797864/buka-ribuan-knmp-kdmp-di-2027-prabowo-semua-desa-akan-hidup",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/23/presiden-ri-prabowo-subianto-dalam-akad-massal-71000-unit-kpr-rumah-subsidi-dan-kur-perumahan-1-triliun-rupiah-4265-umkm-tangk-1798006215080_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "0c389ff7053",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T11:20:00Z",
-   "title": "Jangan Lengah! Bawa Barang Ini ke Pesawat Bisa Berujung Maut, Waspada!",
-   "summary": "Insiden kebakaran powerbank di pesawat mengingatkan penumpang untuk waspada terhadap perangkat elektronik berbaterai. Simak tips aman saat terbang!",
-   "url": "https://www.cnbcindonesia.com/news/20261228172433-4-797857/jangan-lengah-bawa-barang-ini-ke-pesawat-bisa-berujung-maut-waspada",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/28/fptp-kolase-powerbank-dan-rokok-elektrik-cnbc-indonesia-1798453870719_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "3660b3f7f7b",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T11:15:58Z",
-   "title": "Pemerintah Percepat Implementasi Zero ODOL Mulai 2027",
-   "summary": "Pemerintah Percepat Implementasi Zero ODOL Mulai 2027",
-   "url": "https://www.cnbcindonesia.com/news/20261228165643-8-797844/pemerintah-percepat-implementasi-zero-odol-mulai-2027",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/28/pemerintah-percepat-implementasi-zero-odol-mulai-2027-1798453868251_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "c3c7e52201b",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-28T10:22:17Z",
-   "title": "Warga sipil tersangka penyadapan ilegal Presiden Prabowo ajukan praperadilan – Siapa Nur Eko dan apa sangkaan atas dirinya?",
-   "summary": "Tersangka warga sipil dalam kasus dugaan penyadapan ilegal terhadap Presiden Prabowo Subianto, Nur Eko Suhardana, dilaporkan telah mengajukan permohonan praperadilan ke Pengadilan Negeri (PN) Jakarta Selatan. Nur Eko mempersoalkan…",
-   "url": "https://www.bbc.com/indonesia/articles/cmx22p1kr02zo?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a762/live/f43191f0-02a7-11f2-842d-97e6dbca8917.jpg"
    ]
   }
  ]
