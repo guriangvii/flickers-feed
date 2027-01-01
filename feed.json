@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T12:41:45Z",
+ "generatedAt": "2027-01-01T20:34:18Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,104 @@
   }
  ],
  "posts": [
+  {
+   "id": "53d8adad16d",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T15:35:42Z",
+   "title": "Pencarian Korban Banjir Parigi Dihentikan Sementara Imbas Cuaca Buruk",
+   "summary": "Tim SAR menghentikan pencarian 14 korban hilang akibat banjir bandang di Parigi Moutong karena cuaca buruk. Pencarian dilanjutkan pada hari ketiga.",
+   "url": "https://www.cnnindonesia.com/nasional/20270101220242-20-1445317/pencarian-korban-banjir-parigi-dihentikan-sementara-imbas-cuaca-buruk",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/08/30/banjir-bandang-parigi-moutong-1788101168045_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "7e052450544",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T15:00:00Z",
+   "title": "Hong Kong Tiba-Tiba Lumpuh, Sekolah Tutup dan Bisnis Disetop",
+   "summary": "Hong Kong mengalami kelumpuhan akibat hujan deras yang memicu banjir parah. Sekolah ditutup dan evakuasi dilakukan menjelang Festival Perahu Naga.",
+   "url": "https://www.cnbcindonesia.com/news/20261231190344-4-798944/hong-kong-tiba-tiba-lumpuh-sekolah-tutup-bisnis-disetop",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/10/hong-kong-china-politics-court-1796876154541_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "5a30775a61e",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T14:10:34Z",
+   "title": "Rutan Surabaya Bantah Beri Nasi Basi ke Terdakwa Kasus Silva",
+   "summary": "Rutan Perempuan Kelas IIA Surabaya membantah memberikan nasi basi ke Terdakwa anak kasus dugaan pembunuhan berencana Silva Nur Intania Putri.",
+   "url": "https://www.cnnindonesia.com/nasional/20270101202218-12-1445295/rutan-surabaya-bantah-beri-nasi-basi-ke-terdakwa-kasus-silva",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/30/idh-terdakwa-kembali-ke-pn-surabaya-usai-dilarikan-ke-rs-karena-muntah-darah-1798622526191_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "e849258805d",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T14:00:02Z",
+   "title": "Profil Thareq Habibie! Punya Bisnis Kelas Dunia, Aktif di Pendidikan",
+   "summary": "Kabar duka datang dari keluarga Presiden ke-3 Republik Indonesia BJ Habibie di penghujung tahun 2026.",
+   "url": "https://www.cnbcindonesia.com/news/20270101184302-4-799117/profil-thareq-habibie-punya-bisnis-kelas-dunia-aktif-di-pendidikan",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/31/profil-thareq-kemal-habibie-1798693788384_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "abe6e5eff5e",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T13:30:08Z",
+   "title": "Sampaikan Pesan Tahun Baru 2027, Paus Leo Beri Peringatan Ini",
+   "summary": "Paus Leo XIV memberikan \"warning\" dalam pesan tahun baru.",
+   "url": "https://www.cnbcindonesia.com/news/20270101181208-4-799115/sampaikan-pesan-tahun-baru-2027-paus-leo-beri-peringatan-ini",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/21/pope-abuse-1797846070996_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "8cb6afd23c3",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T13:10:05Z",
+   "title": "Tim Sar Masih Cari 12 Warga Korban Banjir di Parigi Moutong",
+   "summary": "Tim SAR masih mencari 12 orang yang hilang akibat banjir di Kabupaten Parigi Moutong, Sulawesi Tengah. Status darurat bencana sudah diterapkan.",
+   "url": "https://www.cnnindonesia.com/nasional/20270101194743-20-1445287/tim-sar-masih-cari-12-warga-korban-banjir-di-parigi-moutong",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2024/06/23/banjir-kembali-landa-parigi-moutong-tiga-orang-jadi-korban-jiwa-1_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "e81b3dfaaed",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T13:00:29Z",
+   "title": "Potret Dampak Banjir Bandang Parigi Moutong! 4 Tewas, 12 Hilang",
+   "summary": "Empat orang meninggal dunia dan 12 orang lainnya masih dinyatakan hilang akibat banjir bandang tersebut.",
+   "url": "https://www.cnbcindonesia.com/news/20270101175233-7-799107/potret-dampak-banjir-bandang-parigi-moutong-4-tewas-12-hilang",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2027/01/01/tim-penyelamat-membawa-kantong-jenazah-yang-berisi-jasad-korban-banjir-bandang-di-parigi-moutong-sulawesi-tengah-jumat-112027--1798799848060_169.jpeg?w=1200&q=90"
+   ]
+  },
   {
    "id": "20b75e321d5",
    "sourceName": "CNN Indonesia",
@@ -2036,104 +2134,6 @@
    "category": "Ekonomi",
    "images": [
     "https://awsimages.detik.net.id/visual/2026/12/29/warga-berdiri-di-dekat-puing-puing-bangunan-yang-hangus-terbakar-menyusul-serangan-oleh-orang-orang-bersenjata-yang-menewaskan-1798541655339_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "c446d628ca1",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T08:00:58Z",
-   "title": "Bareskrim Tetapkan 3 Tersangka Penipuan Trading Minna Padi",
-   "summary": "Bareskrim Polri dan OJK ungkap dugaan manipulasi pasar modal dan insider trading oleh PT Minna Padi Aset Manajemen, dengan kerugian mencapai Rp73,86 miliar.",
-   "url": "https://www.cnnindonesia.com/nasional/20261230144222-12-1444472/bareskrim-tetapkan-3-tersangka-penipuan-trading-minna-padi",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/11/03/kasus-penyadapan-prabowo-1793713768191_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "a8cb4bed6cd",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T07:39:32Z",
-   "title": "Sidang Praperadilan Ungkap Fahd Arafiq Berperan Urus HGB dan Muktamar NU",
-   "summary": "Sidang praperadilan mengungkap peran Fahd El Fouz dalam dugaan suap pengurusan HGB PT BSS dan Muktamar NU.",
-   "url": "https://www.cnnindonesia.com/nasional/20261230140745-12-1444449/sidang-praperadilan-ungkap-fahd-arafiq-berperan-urus-hgb-muktamar-nu",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/09/14/fahd-a-rafiq-1789392797552_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "2cc9cc44dfd",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T07:28:40Z",
-   "title": "Bali Diprediksi Diguyur Hujan saat Malam Tahun Baru",
-   "summary": "Sebagian wilayah di Bali diprediksi diguyur hujan dengan intensitas ringan dan sedang saat malam pergantian tahun.",
-   "url": "https://www.cnnindonesia.com/nasional/20261230141842-20-1444468/bali-diprediksi-diguyur-hujan-saat-malam-tahun-baru",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2021/10/27/ilustrasi-hujan_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "28239ef2cb5",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T07:16:59Z",
-   "title": "FOTO: 29 Desa di Batang Hari Jambi Terdampak Banjir Luapan Sungai",
-   "summary": "Banjir akibat luapan Sungai Batanghari dan Batang Tembesi merendam 29 desa dan kelurahan di tujuh kecamatan di Kabupaten Batang Hari, Jambi.",
-   "url": "https://www.cnnindonesia.com/nasional/20261230131947-22-1444417/foto-29-desa-di-batang-hari-jambi-terdampak-banjir-luapan-sungai",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/30/banjir-di-batang-hari-jambi-1798603634534_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "6df724e5c1f",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T07:10:39Z",
-   "title": "Pramono Bakal Larang Penggunaan Vape di Kalangan Pelajar",
-   "summary": "Gubernur DKI Jakarta Pramono Anung instruksikan Dinas Pendidikan atur penggunaan vape di kalangan pelajar. Temuan BNNP menunjukkan lonjakan konsumsi vape.",
-   "url": "https://www.cnnindonesia.com/nasional/20261230135927-20-1444444/pramono-bakal-larang-penggunaan-vape-di-kalangan-pelajar",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/04/ilustrasi-vape-1796380136766_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "e45d100242d",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T05:41:12Z",
-   "title": "Google diretas saat Natal, kode model AI tercanggihnya dicuri",
-   "summary": "Pembobolan ini menambah panjang daftar serangan siber yang dikaitkan dengan kemunculan sistem AI baru yang semakin canggih.",
-   "url": "https://www.bbc.com/indonesia/articles/cq9vvy2l417wo?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg"
-   ]
-  },
-  {
-   "id": "849269edb99",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T04:27:48Z",
-   "title": "Presiden Prabowo optimistis rupiah menguat, mengapa lembaga ekonomi memperkirakan sebaliknya?",
-   "summary": "Presiden Prabowo Subianto yakin nilai rupiah kembali menguat terhadap dolar Amerika Serikat (AS). Apa sebenarnya dasar keyakinan presiden, dan seberapa realistis ketika tekanan terhadap rupiah belum menunjukkan tanda-tanda mereda?",
-   "url": "https://www.bbc.com/indonesia/articles/ckwyydvr9302o?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5134/live/57f1fc10-03e4-11f2-9f89-25dc572b5b35.jpg"
    ]
   }
  ]
