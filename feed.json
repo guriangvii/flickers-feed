@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T23:33:06Z",
+ "generatedAt": "2027-01-01T04:00:31Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,268 @@
   }
  ],
  "posts": [
+  {
+   "id": "b9f0180421e",
+   "sourceName": "Tempo",
+   "username": "tempodotco",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T03:53:38Z",
+   "title": "Ditjen AHU Selesaikan 99,78 Persen Permohonan Layanan Sepanjang 2026",
+   "summary": "Ditjen AHU menuntaskan 18,31 juta permohonan layanan sepanjang 2026 dengan realisasi PNBP mencapai Rp1,44 triliun.",
+   "url": "https://nasional.tempo.co/read/2126710/ditjen-ahu-selesaikan-9978-persen-permohonan-layanan-sepanjang-2026",
+   "category": "Nasional",
+   "images": []
+  },
+  {
+   "id": "66b0a11b4d8",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T03:48:02Z",
+   "title": "Gempa Trenggalek: 21 Rumah di Malang Rusak, Lumajang 48 Bangunan",
+   "summary": "Gempa magnitudo 6,4 yang mengguncang Trenggalek merusak 21 rumah di Malang dan 48 bangunan di Lumajang. Tidak ada korban jiwa dilaporkan.",
+   "url": "https://www.cnnindonesia.com/nasional/20270101095748-20-1445132/gempa-trenggalek-21-rumah-di-malang-rusak-lumajang-48-bangunan",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2027/01/01/imbas-gempa-trenggalek-1798772606450_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "a8285f162fc",
+   "sourceName": "Tempo",
+   "username": "tempodotco",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T03:47:49Z",
+   "title": "PAD Pekanbaru 2026 Tembus Rp1,285 Triliun",
+   "summary": "PAD Pekanbaru mencapai Rp1,285 triliun sepanjang 2026, meningkat Rp112 miliar di tengah kebijakan keringanan pajak bagi masyarakat.",
+   "url": "https://nasional.tempo.co/read/2126709/pad-pekanbaru-2026-tembus-rp1285-triliun",
+   "category": "Nasional",
+   "images": []
+  },
+  {
+   "id": "25c775aebfb",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T03:40:01Z",
+   "title": "Antisipasi Lonjakan Kendaraan, Polisi Siapkan One Way di Puncak Bogor",
+   "summary": "Kepolisian Bogor siapkan sistem one way di Puncak untuk libur Tahun Baru 2027. Fokus pada titik rawan kepadatan kendaraan.",
+   "url": "https://www.cnbcindonesia.com/news/20270101074739-4-799020/antisipasi-lonjakan-kendaraan-polisi-siapkan-one-way-di-puncak-bogor",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/03/27/kendaraan-terjebak-kemacetan-di-simpang-gadog-kecamatan-ciawi-kabupaten-bogor-jawa-barat-jumat-2732026-1774606535063_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "bcd79c82088",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T03:30:08Z",
+   "title": "Ini Pesan Prabowo untuk Rakyat Indonesia di Tahun Baru 2027",
+   "summary": "Presiden Prabowo Subianto berharap masyarakat menyambut Tahun Baru 2027 dengan optimisme dan semangat, perbaikan di berbagai sektor.",
+   "url": "https://www.cnbcindonesia.com/news/20270101080508-4-799023/ini-pesan-prabowo-untuk-rakyat-indonesia-di-tahun-baru-2027",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/29/presiden-prabowo-resmikan-sekolah-rakyat-kampus-tual-kota-tual-29-desember-2026-1798523684991_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "ac216ba64e9",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T03:20:14Z",
+   "title": "FOTO: Gemerlap Tahun Baru 2027, Jam Gadang hingga IKN Bermandi Cahaya",
+   "summary": "Berbagai daerah di Indonesia menggelar perayaan malam Tahun Baru 2027 dengan beragam acara, termasuk pesta kembang api meriah.",
+   "url": "https://www.cnnindonesia.com/nasional/20270101092907-22-1445119/foto-gemerlap-tahun-baru-2027-jam-gadang-hingga-ikn-bermandi-cahaya",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2027/01/01/keceriaan-sambut-2027-dari-jam-gadang-hingga-ikn-bermandi-cahaya-1798770387079_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "5e967167c0a",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T03:20:00Z",
+   "title": "Potret Kemeriahan Perayaan Tahun Baru 2027 di Berbagai Belahan Dunia",
+   "summary": "Jakarta, Dubai hingga Sydney merayakan tahun baru 2027. Intip kemeriahannya!",
+   "url": "https://www.cnbcindonesia.com/news/20270101083313-7-799025/potret-kemeriahan-perayaan-tahun-baru-2027-di-berbagai-belahan-dunia",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2027/01/01/kembang-api-meledak-di-atas-sydney-opera-house-dan-sydney-harbour-bridge-dalam-pertunjukan-kembang-api-awal-pada-malam-tahun-b-1798761429979_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "1b8cf3c7f92",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T03:10:00Z",
+   "title": "BMKG Ungkap 15 Wilayah Berpotensi Diguyur Hujan Lebat 1 Januari 2027",
+   "summary": "Daftar 15 wilayah berpotensi hujan lebat di awal tahun 2027",
+   "url": "https://www.cnbcindonesia.com/news/20270101081622-4-799024/bmkg-ungkap-15-wilayah-berpotensi-diguyur-hujan-lebat-1-januari-2027",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2024/07/03/ilustrasi-hujan-cnbc-indonesiatri-susilo-4_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "e96fe8c135b",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T02:45:01Z",
+   "title": "Resmi! Ekspor Batu Bara, CPO-Ferroalloy Via DSI Berlaku 1 Januari 2027",
+   "summary": "Ekspor batu bara, CPO dan Ferroalloy resmi berlaku via DSI per hari ini 1 Januari 2027",
+   "url": "https://www.cnbcindonesia.com/news/20270101075824-4-799022/resmi-ekspor-batu-bara-cpo-ferroalloy-via-dsi-berlaku-1-januari-2027",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2023/10/25/tambang-batu-bara-asam-asam-yang-dikelola-pt-arutmin-anak-usaha-pt-bumi-resources-tbk-bumi-6_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "3ace0bb03a9",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T02:38:04Z",
+   "title": "102,4 Ton Sampah Diangkut usai Perayaan Tahun Baru 2027 di Jakarta",
+   "summary": "DLH DKI Jakarta mengumpulkan 102,4 ton sampah dari enam lokasi perayaan Tahun Baru 2027. Pembersihan melibatkan 2.350 petugas untuk kenyamanan masyarakat.",
+   "url": "https://www.cnnindonesia.com/nasional/20270101092129-20-1445116/1024-ton-sampah-diangkut-usai-perayaan-tahun-baru-2027-di-jakarta",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2027/01/01/perayaan-tahun-baru-selesai-pasukan-oranye-bersihkan-sampah-di-bundaran-hi-1798768830964_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "33212ac78ca",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T02:30:05Z",
+   "title": "Harga Resmi BBM di SPBU Pertamina, Shell dan BP per 1 Januari 2027",
+   "summary": "Daftar harga resmi harga BBM di SPBU Pertamina, Shell dan BP-AKR berlaku pada 1 Januari 2027",
+   "url": "https://www.cnbcindonesia.com/news/20270101073636-4-799021/harga-resmi-bbm-di-spbu-pertamina-shell-bp-per-1-januari-2027",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2024/06/01/foto-kolase-spbu-pertamina-shell-dan-bp-cnbc-indonesia_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "f0ffe72d162",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T02:10:30Z",
+   "title": "MUI Tegaskan Fatwa 1978 Terkait LDII Sesat Masih Berlaku",
+   "summary": "MUI menegaskan fatwa 1978 tentang Islam Jamaah masih berlaku untuk LDII.",
+   "url": "https://www.cnnindonesia.com/nasional/20261231162932-20-1444943/mui-tegaskan-fatwa-1978-terkait-ldii-sesat-masih-berlaku",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/07/25/ilustrasi-gedung-mui-1784968361783_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "27edc7ca460",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T01:40:02Z",
+   "title": "Mirip Luar Negeri, Potret Keseruan Warga Nonton Kembang Api di TMII",
+   "summary": "Ribuan pengunjung padati TMII saat perayaan Tahun Baru 2027. Hujan deras tak menyurutkan antusiasme warga menikmati konser dan pesta kembang api.",
+   "url": "https://www.cnbcindonesia.com/news/20270101010838-7-798992/mirip-luar-negeri-potret-keseruan-warga-nonton-kembang-api-di-tmii",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2027/01/01/suasana-perayaan-pergantian-tahun-di-taman-mini-indonesia-indah-tmii-jakarta-timur-jumat-01012027-1798740507271_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "2d1cef2bd9f",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T01:23:39Z",
+   "title": "Apa yang akan terjadi jika pemerintah tetap menaikkan harga BBM bersubsidi pada 2027?",
+   "summary": "Sejumlah ekonom memperingatkan jika pemerintah menaikkan harga BBM pada 2027 itu berpotensi makin menggerus daya beli masyarakat yang berujung pada meningkatnya tingkat kemiskinan. Apakah pemerintah bisa menahan kenaikan BBM?",
+   "url": "https://www.bbc.com/indonesia/articles/cwn77xe3j8dzo?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7363/live/49600de0-0524-11f2-99bc-6bc8f8b395ce.jpg"
+   ]
+  },
+  {
+   "id": "0751fdb5709",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T01:15:03Z",
+   "title": "Menkeu Suahasil Tulis Surat Buat Semua Pegawai, Ungkit APBN 2026",
+   "summary": "Menkeu RI Suahasil Nazara tulis surat buat para pegawai, ungkit soal APBN 2026",
+   "url": "https://www.cnbcindonesia.com/news/20270101065810-4-799015/menkeu-suahasil-tulis-surat-buat-semua-pegawai-ungkit-apbn-2026",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/14/menteri-keuangan-menkeu-suahasil-nazara-saat-menyampaikan-konferensi-pers-apbn-kita-edisi-desember-2026-di-kementerian-keuanga-1797217845023_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "533ae45a212",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T01:10:36Z",
+   "title": "AKP Faldo Diduga Dapat Rp5 M, Kombes Romylus Rp2,4 M dari Bad Boy",
+   "summary": "Dua anggota polisi diduga menerima uang miliaran rupiah dari bandar narkoba Muhammad Faturahman alias Bad Boy.",
+   "url": "https://www.cnnindonesia.com/nasional/20270101072123-12-1445108/akp-faldo-diduga-dapat-rp5-m-kombes-romylus-rp24-m-dari-bad-boy",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2018/07/09/ff391994-f854-4e86-8d5c-eeb8d4433042_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "6abce20c8c9",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T00:30:00Z",
+   "title": "Resolusi Pramono di 2027: Warga Jakarta Merasa Aman dan Nyaman",
+   "summary": "Gubernur DKI Jakarta Pramono Anung berharap warga Jakarta, termasuk para pendatang, merasa aman dan nyaman di ibu kota.",
+   "url": "https://www.cnnindonesia.com/nasional/20270101070823-20-1445107/resolusi-pramono-di-2027-warga-jakarta-merasa-aman-dan-nyaman",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/28/menteri-perhubungan-ri-dudy-purwagandhi-kiri-dan-gubernur-dki-jakarta-pramono-anung-1798434673639_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "37af789f62f",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T00:20:25Z",
+   "title": "FOTO: Hujan Tak Bikin Bundaran HI Sepi saat Tahun Baru 2027",
+   "summary": "Sempat diguyur hujan, perayaan pergantian tahun baru 2027 di Bundaran HI, Jakarta tetap berlangsung semarak.",
+   "url": "https://www.cnnindonesia.com/nasional/20270101015632-22-1445090/foto-hujan-tak-bikin-bundaran-hi-sepi-saat-tahun-baru-2027",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/31/suasana-malam-pergantian-tahun-di-bundaran-hi-1798736353818_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "ba7d6589ece",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T00:00:18Z",
+   "title": "Pramono Bocorkan Westlife dan Maroon 5 Bakal Ramaikan 5 Abad Jakarta",
+   "summary": "Gubernur DKI Jakarta Pramono Anung membocorkan akan ada konser Westlife dan Maroon 5 dalam rangkaian acara menyambut perayaan lima abad Jakarta pada 2027.",
+   "url": "https://www.cnnindonesia.com/nasional/20270101063748-20-1445105/pramono-bocorkan-westlife-dan-maroon-5-bakal-ramaikan-5-abad-jakarta",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/30/pramono-cerita-pengalaman-nonton-bts-1798609315485_169.jpeg?w=360&q=90"
+   ]
+  },
   {
    "id": "b11b9b94376",
    "sourceName": "CNN Indonesia",
@@ -1872,272 +2134,6 @@
    "category": "Nasional",
    "images": [
     "https://akcdn.detik.net.id/visual/2018/01/01/f028e451-a40c-4314-8978-6d6ef11738d8_169.jpg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "3d1df0cb6ed",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T18:30:23Z",
-   "title": "Polisi Batasi Kendaraan di Puncak Bogor saat Malam Tahun Baru",
-   "summary": "Polisi akan batasi kendaraan di Puncak Bogor saat malam Tahun Baru 2027 jika arus mencapai 50-60 ribu. Tidak ada sistem one way pada malam tersebut.",
-   "url": "https://www.cnnindonesia.com/nasional/20261229192526-20-1444202/polisi-batasi-kendaraan-di-puncak-bogor-saat-malam-tahun-baru",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2022/12/31/jalur-wisata-puncak-bogor-mulai-dipadati-kendaaraan-1_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "105b76fdcdb",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T17:30:02Z",
-   "title": "Menkes Dorong Registri Kasus Gigitan Ular di Indonesia",
-   "summary": "Menkes Budi Gunadi Sadikin dorong registri kasus gigitan ular dan produksi antivenom lokal. Edukasi pencegahan juga penting untuk masyarakat.",
-   "url": "https://www.cnnindonesia.com/nasional/20261229160144-20-1444112/menkes-dorong-registri-kasus-gigitan-ular-di-indonesia",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2021/09/17/ilustrasi-usir-ular-dari-rumah_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "8c27072df7e",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T17:15:31Z",
-   "title": "Polisi Ekshumasi Jenazah Siswa SDN Tajem Diduga Korban Bullying",
-   "summary": "Polresta Sleman naikkan status kasus dugaan perundungan siswa SDN Tajem ke penyidikan. Ekshumasi dilakukan untuk mengungkap penyebab kematian.",
-   "url": "https://www.cnnindonesia.com/nasional/20261229185229-12-1444189/polisi-ekshumasi-jenazah-siswa-sdn-tajem-diduga-korban-bullying",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/21/dugaan-kasus-perundungan-terhadap-siswa-kelas-1-sdn-tajem-sleman-1797845729119_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "58d6b3d2834",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T16:55:49Z",
-   "title": "Sidang Silmy Karim Ungkap Ada Setoran Rp4 Miliar Urus Izin Tinggal WNA",
-   "summary": "Saksi Rusli Pemi mengaku menyetorkan Rp3-4 miliar kepada Juniadi untuk pengurusan dokumen keimigrasian. Kasus ini melibatkan dugaan pemerasan dan gratifikasi.",
-   "url": "https://www.cnnindonesia.com/nasional/20261229194243-12-1444210/sidang-silmy-karim-ungkap-ada-setoran-rp4-miliar-urus-izin-tinggal-wna",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/10/29/sidang-perdana-silmy-karim-1793258929361_169.png?w=360&q=90"
-   ]
-  },
-  {
-   "id": "893aa54a867",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T16:45:13Z",
-   "title": "Kuasa Hukum: Kasus Motor Listrik MBG Masuk Ranah Hukum Administrasi",
-   "summary": "Kuasa hukum Andri Mulyono menilai masalah pengadaan motor listrik untuk program MBG harus diselesaikan secara administrasi, bukan pidana.",
-   "url": "https://www.cnnindonesia.com/nasional/20261229201256-12-1444231/kuasa-hukum-kasus-motor-listrik-mbg-masuk-ranah-hukum-administrasi",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/06/12/kejagung-tahan-komisaris-vendor-motor-listrik-mbg-1781269951259_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "835ddd6e540",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T15:10:00Z",
-   "title": "Porak-poranda, Kondisi Terkini Bangunan Kuba Usai Dibombardir AS",
-   "summary": "Serangan udara AS hancurkan fasilitas militer di Pelabuhan Havana, Kuba. Citra satelit memperlihatkan bangunan runtuh dan puing berserakan.",
-   "url": "https://www.cnbcindonesia.com/news/20261229153507-7-798145/porak-poranda-kondisi-terkini-bangunan-kuba-usai-dibombardir-as",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/29/aparat-militer-dan-personel-terkait-memeriksa-puing-puing-bangunan-yang-rusak-di-sebuah-galangan-kapal-militer-setelah-preside-1798533295708_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "27bd9554952",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T15:00:00Z",
-   "title": "\"Harry Potter\" Dijatuhi Hukuman 34 Tahun Penjara di Thailand",
-   "summary": "Aktivis yang dikenal sebagai \"Harry Potter\", dijatuhi hukuman penjara total 34 tahun karena menghina monarki. Ini jadi sorotan internasional",
-   "url": "https://www.cnbcindonesia.com/news/20261229170951-4-798193/harry-potter-dijatuhi-hukuman-34-tahun-penjara-di-thailand",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/11/02/arnon-nampa-aktivis-pro-demokrasi-thailand-1793598903330_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "3a9e5397726",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T14:50:00Z",
-   "title": "Pengusaha Miliarder Diperiksa Kejaksaan, Terseret Penipuan Rp 1 T",
-   "summary": "Kejaksaan perintahkan penyidikan terhadap miliarder Michael Kim terkait penjualan obligasi Homeplus.",
-   "url": "https://www.cnbcindonesia.com/news/20261229163302-4-798168/pengusaha-miliarder-diperiksa-kejaksaan-terseret-penipuan-rp-1-t",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/29/pengusaha-miliarder-asal-amerika-michael-byungju-kim-1798538810283_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "7ee70582dab",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T14:40:00Z",
-   "title": "Ternyata Ada Dendam Kesumat Trump ke Kuba: Aset AS Rp 378 T Dirampas!",
-   "summary": "Serangan udara AS ke Kuba pada 28 Desember 2026 mengungkit kembali ketegangan sejarah. Artikel ini membahas nasionalisasi aset AS",
-   "url": "https://www.cnbcindonesia.com/news/20261229130009-4-798059/ternyata-ada-dendam-kesumat-trump-ke-kuba-aset-as-rp-378-t-dirampas",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/29/wisata-kuba-cayo-santa-maria-1798537307359_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "4c857b66ad4",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T14:35:12Z",
-   "title": "Polri Selidiki Kasus Kuota Impor Bawang Putih: 163 Kontainer Ditahan",
-   "summary": "Bareskrim Polri selidiki dugaan pelanggaran kuota impor bawang putih. Temukan 163 kontainer melebihi kuota di tiga pelabuhan.",
-   "url": "https://www.cnbcindonesia.com/news/20261229212512-4-798240/polri-selidiki-kasus-kuota-impor-bawang-putih-163-kontainer-ditahan",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/29/bareskrim-polri-menyelidiki-dugaan-pelanggaran-ketentuan-kuota-impor-bawang-putih-yang-masuk-ke-indonesia-melalui-tiga-pelabuh-1798554825788_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "7083313ba08",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T14:30:00Z",
-   "title": "Jreng! Putin Ngaku Salah dan Minta Maaf, Ada Apa?",
-   "summary": "Presiden Putin mengakui kesalahan Rusia atas insiden rudal yang memasuki Finlandia. Dia meminta maaf dan menjelaskan gangguan teknis sebagai penyebabnya.",
-   "url": "https://www.cnbcindonesia.com/news/20261229142138-4-798120/jreng-putin-ngaku-salah-minta-maaf-ada-apa",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/10/21/russia-china-1792596346478_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "73557d423e6",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T14:10:00Z",
-   "title": "Siap-Siap! Kapasitas Pembangkit RI Bakal Naik 2,5 Kali Lipat di 2030",
-   "summary": "Kapasitas pembangkit listrik Indonesia akan mengalami peningkatan hingga 2,5 kali lipat",
-   "url": "https://www.cnbcindonesia.com/news/20261229164400-4-798172/siap-siap-kapasitas-pembangkit-ri-bakal-naik-25-kali-lipat-di-2030",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/18/pembangkit-listrik-tenaga-gas-dan-uap-pltgu-tanjung-uncang-batam-1797596133148_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "f2b101bb20c",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T14:00:00Z",
-   "title": "Saat Seskab Teddy Membantah Isu Indonesia akan Chaos",
-   "summary": "Sekretaris Kabinet Teddy Indra Wijaya menegaskan RI tetap stabil dan terkendali, meski ada isu chaos. Daya beli masyarakat terjaga dan perekonomian positif.",
-   "url": "https://www.cnbcindonesia.com/news/20261229113855-4-798035/saat-seskab-teddy-membantah-isu-indonesia-akan-chaos",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/03/25/seskab-teddy-indra-wijaya-mengikuti-rapat-koordinasi-lintas-kl-yang-dipimpin-oleh-menko-perekonomian-airlangga-hartarto-secara-1774399784456_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "3a03a84a1f8",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T12:54:32Z",
-   "title": "FOTO: Bundaran HI Bersiap Sambut Malam Tahun Baru 2027",
-   "summary": "Bundaran HI bersiap menjadi pusat perayaan malam Tahun Baru 2027 dengan pertunjukan 2.027 drone, video mapping, kembang api, dan panggung hiburan.",
-   "url": "https://www.cnnindonesia.com/nasional/20261229184854-22-1444178/foto-bundaran-hi-bersiap-sambut-malam-tahun-baru-2027",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/29/persiapan-panggung-pergantian-tahun-1798544869872_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "c46a371f874",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T12:40:02Z",
-   "title": "Video: AS Tutup Wilayah Udara Kuba Pascaserangan Militer",
-   "summary": "AS Tutup Wilayah Udara Kuba Pascaserangan Militer",
-   "url": "https://www.cnbcindonesia.com/news/20261229183656-8-798217/video-as-tutup-wilayah-udara-kuba-pascaserangan-militer",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/29/as-kuba-1798547565776_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "2722f1b70a9",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T12:40:02Z",
-   "title": "Video: China Kecam Undang-Undang Pengendalian Ekspor AS",
-   "summary": "China Kecam Undang-Undang Pengendalian Ekspor AS",
-   "url": "https://www.cnbcindonesia.com/news/20261229183423-8-798216/video-china-kecam-undang-undang-pengendalian-ekspor-as",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/29/china-amerika-1798547502390_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "5d706205bb7",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T12:40:00Z",
-   "title": "Panas! Trump Sebut Taiwan Bagian dari China",
-   "summary": "Presiden Trump memicu kontroversi dengan menyebut Taiwan bagian dari China. Pernyataan ini bertentangan dengan kebijakan AS",
-   "url": "https://www.cnbcindonesia.com/news/20261228170909-4-797849/panas-trump-sebut-taiwan-bagian-dari-china",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2025/07/10/bendera-taiwan-i-hwa-cheng-afp-1752112994972_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "41acd98dab5",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T12:37:03Z",
-   "title": "Video: Marak Serangan Siber, OJK Perkuat Pengawasan Digital 24 Jam",
-   "summary": "Marak Serangan Siber, OJK Perkuat Pengawasan Keamanan Keuangan Digital 24 Jam",
-   "url": "https://www.cnbcindonesia.com/news/20261229183207-8-798215/video-marak-serangan-siber-ojk-perkuat-pengawasan-digital-24-jam",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/29/ojk-1798547437204_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "04e397af182",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-29T12:33:07Z",
-   "title": "Polisi Dalami Mahasiswa UNS Diduga Pelaku Kekerasan Verbal Seks Anak",
-   "summary": "Kasus dugaan kekerasan verbal seks anak oleh diduga mahasiswa UNS viral. Pihak UNS dan polisi mendalami, sementara terduga pelaku mundur dari kampus.",
-   "url": "https://www.cnnindonesia.com/nasional/20261229185727-20-1444191/polisi-dalami-mahasiswa-uns-diduga-pelaku-kekerasan-verbal-seks-anak",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2023/08/10/ilustrasi-pemerkosaankekerasan-seksual_169.jpeg?w=360&q=90"
    ]
   }
  ]
