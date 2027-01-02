@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T20:34:18Z",
+ "generatedAt": "2027-01-02T01:38:26Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,104 @@
   }
  ],
  "posts": [
+  {
+   "id": "debbaad5ea2",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T01:19:07Z",
+   "title": "Breaking! AS Serang Iran, Rudal Seliweran di Timteng: UEA-Yordania",
+   "summary": "Serangan gabungan AS dan Israel ke Iran pada 2 Januari 2027 memicu ketegangan di Timur Tengah. UEA dan Yordania melaporkan ancaman rudal.",
+   "url": "https://www.cnbcindonesia.com/news/20270102081736-4-799153/breaking-as-serang-iran-rudal-seliweran-di-timteng-uea-yordania",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2027/01/02/amerika-serikat-dan-israel-melancarkan-serangan-terbaru-ke-iran-sabtu-212027-dini-hari-1798848940536_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "84dcd8188b6",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T00:25:59Z",
+   "title": "Tarif Baru TransJakarta Mulai Berlaku Hari Ini, Simak Rinciannya",
+   "summary": "Tarif baru TransJakarta mulai berlaku hari ini, Sabtu (2/1). Pemprov DKI Jakarta menetapkan ongkos perjalanan reguler menjadi Rp5 ribu, naik dari Rp3.500.",
+   "url": "https://www.cnnindonesia.com/nasional/20270102070059-20-1445340/tarif-baru-transjakarta-mulai-berlaku-hari-ini-simak-rinciannya",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/28/tarif-transjakarta-disesuaikan-setelah-22-tahun-bertahan-1798448373435_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "c930bfee408",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T00:20:00Z",
+   "title": "Perang Iran Meledak Lagi! Trump \"Kesetanan\"-Krisis Baru di Depan Mata",
+   "summary": "AS dan Israel melancarkan serangan besar-besaran ke Iran, menandai eskalasi konflik setelah kebuntuan perundingan nuklir.",
+   "url": "https://www.cnbcindonesia.com/news/20270102070533-4-799142/perang-iran-meledak-lagi-trump-kesetanan-krisis-baru-di-depan-mata",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2027/01/02/iran-crisisusa-1798848737668_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "a63081e8dbe",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T23:40:00Z",
+   "title": "Menteri Pendidikan Mundur Gegara Lakukan Penggalangan Dana",
+   "summary": "Menteri Pendidikan Jepang Yoshihiro Seki mengundurkan diri akibat kontroversi penggalangan dana politik. Ini adalah kehilangan kedua bagi kabinet Takaichi.",
+   "url": "https://www.cnbcindonesia.com/news/20270102062809-4-799133/menteri-pendidikan-mundur-gegara-lakukan-penggalangan-dana",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/28/japan-politicsminister-1798432715571_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "361dc4c36e6",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T23:21:58Z",
+   "title": "Breaking News! AS-Israel Bombardir Iran Lagi, Ledakan di Mana-Mana",
+   "summary": "Amerika Serikat dan Israel melancarkan serangan udara ke Iran, dengan ledakan terdengar di Teheran dan Isfahan. Iran berjanji akan membalas serangan ini.",
+   "url": "https://www.cnbcindonesia.com/news/20270102061729-4-799132/breaking-news-as-israel-bombardir-iran-lagi-ledakan-di-mana-mana",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/05/08/iran-crisis-1778204235209_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "c8ed900d483",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T23:00:00Z",
+   "title": "Potret Bus Pariwisata Tergelincir-Jatuh dari Tebing 50 Meter, 23 Tewas",
+   "summary": "Insiden tersebut menyebabkan setidaknya 23 orang tewas dan 26 penumpang lainnya terluka.",
+   "url": "https://www.cnbcindonesia.com/news/20270101195550-7-799119/potret-bus-pariwisata-tergelincir-jatuh-dari-tebing-50-meter-23-tewas",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2027/01/01/kondisi-bus-pariwisata-setelah-mengalami-kecelakaan-dan-terjun-ke-jurang-di-provinsi-erzurum-turki-bagian-timur-kamis-3112026--1798808145619_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "e00b85b5698",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-01T22:57:35Z",
+   "title": "Basarnas Ralat Jumlah Korban Banjir Parigi Moutong: 4 Tewas, 14 Hilang",
+   "summary": "Basarnas Palu meralat jumlah korban banjir di Desa Bobalo dan Pebounang, Parigi Moutong, menjadi 4 orang. Operasi SAR melibatkan berbagai unsur dalam pencarian.",
+   "url": "https://www.cnnindonesia.com/nasional/20270102055122-20-1445327/basarnas-ralat-jumlah-korban-banjir-parigi-moutong-4-tewas-14-hilang",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2024/06/23/banjir-kembali-landa-parigi-moutong-tiga-orang-jadi-korban-jiwa_169.jpeg?w=360&q=90"
+   ]
+  },
   {
    "id": "53d8adad16d",
    "sourceName": "CNN Indonesia",
@@ -2036,104 +2134,6 @@
    "category": "Ekonomi",
    "images": [
     "https://awsimages.detik.net.id/visual/2026/12/30/pemerintah-cairkan-dana-insentif-fiskal-rp700-m-untuk-139-pemda-1798616013184_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "6771b628d85",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T08:15:01Z",
-   "title": "Bahlil Ungkap Subsidi Energi 2026 Bisa Tembus Rp 900 Triliun",
-   "summary": "Menko Hilirisasi dan Energi Bahlil Lahadalia ungkap subsidi energi tahun 2026 bisa tembus Rp900 triliun",
-   "url": "https://www.cnbcindonesia.com/news/20261230150521-4-798481/bahlil-ungkap-subsidi-energi-2026-bisa-tembus-rp-900-triliun",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/10/29/menteri-koordinator-bidang-hilirisasi-dan-transisi-sekaligus-menteri-energi-dan-sumber-daya-mineral-esdm-bahlil-lahadalia-mera-1793270154361_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "7373273c080",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T08:13:10Z",
-   "title": "Pemerintah Paparkan Capaian:Dari Desa Mandiri hingga Informasi Publik",
-   "summary": "Kementerian Desa mencatat 23.409 desa mandiri pada 2026. Kemkomdigi perkuat informasi publik hingga tingkat desa untuk jangkauan lebih luas.",
-   "url": "https://www.cnbcindonesia.com/news/20261230150753-4-798482/pemerintah-paparkan-capaiandari-desa-mandiri-hingga-informasi-publik",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/30/dok-kementerian-dalam-negeri-1798618305553_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "12514e23708",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T08:10:37Z",
-   "title": "Video: Investasi Rp9.800 T Mandek, Ini Penjelasan Wapres Amran",
-   "summary": "Wapres Amran Buka Suara soal Penyebab Investasi Rp9.800 Triliun yang Mandek",
-   "url": "https://www.cnbcindonesia.com/news/20261230132528-8-798419/video-investasi-rp9800-t-mandek-ini-penjelasan-wapres-amran",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/30/investasi-rp9800-t-mandek-ini-penjelasan-wapres-amran-1798615972719_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "f7138e8aeb9",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T08:10:15Z",
-   "title": "Ada Temuan! 40 Ribu Penerima Bansos Punya Tabungan di Atas Rp100 Juta",
-   "summary": "Kemensos temukan 40 ribu penerima bansos memiliki simpanan di atas Rp100 juta. Pembaruan data penting untuk memastikan bantuan tepat sasaran.",
-   "url": "https://www.cnbcindonesia.com/news/20261230131915-4-798415/ada-temuan-40-ribu-penerima-bansos-punya-tabungan-di-atas-rp100-juta",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/07/28/menteri-sosial-saifullah-yusuf-saat-ditemui-di-kantor-kemenko-bidang-pangan-jakarta-selasa-2872026-cnbc-indonesiamartyasari-ri-1785224452189_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "25c4b53f40c",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T08:07:40Z",
-   "title": "Bareskrim Tetapkan 18 Tersangka Manipulasi Pasar Modal DSSA",
-   "summary": "Bareskrim Polri dan OJK ungkap dugaan manipulasi pasar saham DSSA, menetapkan 18 tersangka. Ada tiga tersangka masih buron.",
-   "url": "https://www.cnnindonesia.com/nasional/20261230131811-12-1444414/bareskrim-tetapkan-18-tersangka-manipulasi-pasar-modal-dssa",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2019/11/21/fb4c5490-560b-42d4-a449-cfa249598129_169.mpo?w=360&q=90"
-   ]
-  },
-  {
-   "id": "b83c084af84",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T08:06:41Z",
-   "title": "Prabowo Panggil Menlu ke Istana Bahas Situasi Global Terkini",
-   "summary": "Presiden Prabowo memanggil Menlu Arrmanatha untuk membahas situasi global terkini.",
-   "url": "https://www.cnbcindonesia.com/news/20261230150337-4-798478/prabowo-panggil-menlu-ke-istana-bahas-situasi-global-terkini",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/10/01/arrmanatha-nasir-didampingi-istri-usai-dilantik-presiden-prabowo-subianto-sebagai-menteri-luar-negeri-di-istana-negara-jakarta-1790845875357_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "3fe6421d4bc",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T08:05:00Z",
-   "title": "Kelompok Bersenjata Tembak-Bakar Desa, 18 Tewas dan 30 Wanita Diculik",
-   "summary": "Serangan kelompok bersenjata terjadi di Zamfara, Nigeria, menewaskan sedikitnya 18 orang dan menculik 30 perempuan sebelum dibebaskan militer.",
-   "url": "https://www.cnbcindonesia.com/news/20261229175531-7-798205/kelompok-bersenjata-tembak-bakar-desa-18-tewas-30-wanita-diculik",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/29/warga-berdiri-di-dekat-puing-puing-bangunan-yang-hangus-terbakar-menyusul-serangan-oleh-orang-orang-bersenjata-yang-menewaskan-1798541655339_169.jpeg?w=1200&q=90"
    ]
   }
  ]
