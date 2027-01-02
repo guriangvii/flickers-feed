@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T08:30:08Z",
+ "generatedAt": "2027-01-02T15:49:27Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,244 @@
   }
  ],
  "posts": [
+  {
+   "id": "231cc5fab97",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T14:38:01Z",
+   "title": "Pemerintah Bahas Kelanjutan BSU 2027, Ini Bocoran Airlangga",
+   "summary": "Pemerintah masih membahas kelanjutan Bantuan Subsidi Upah (BSU) untuk Januari 2027",
+   "url": "https://www.cnbcindonesia.com/news/20270102173155-4-799222/pemerintah-bahas-kelanjutan-bsu-2027-ini-bocoran-airlangga",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/29/menteri-koordinator-bidang-perekonomian-airlangga-hartarto-1798525246499_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "0bf09c6a2f2",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T14:30:09Z",
+   "title": "RI Dikepung 14 Titik Megathrust, Waspada Gempa M9,2 dan Tsunami",
+   "summary": "Indonesia dikelilingi 14 segmen megathrust berpotensi gempa hingga magnitudo 9,2. Waspadai risiko gempa dan tsunami di wilayah rawan.",
+   "url": "https://www.cnbcindonesia.com/news/20270102164609-4-799216/ri-dikepung-14-titik-megathrust-waspada-gempa-m92-tsunami",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/09/26/zona-megathrust-instagram-bmkg-1790403944586_169.png?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "f42ed47fcf0",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T14:05:10Z",
+   "title": "Tiga Pendaki Ilegal Gunung Semeru Dikabarkan Hilang Kontak",
+   "summary": "Tiga orang pendaki ilegal dikabarkan hilang kontak di kawasan Gunung Semeru. Informasi ini menyebar luas di media sosial.",
+   "url": "https://www.cnnindonesia.com/nasional/20270102201827-20-1445534/tiga-pendaki-ilegal-gunung-semeru-dikabarkan-hilang-kontak",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/11/07/guguran-awan-panas-gunung-semeru-1794032702760_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "0d1f968ff52",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T13:38:42Z",
+   "title": "BI Pasang Proyeksi Rupiah Rp17.800 - Rp18.200, Ini Tantangan 2027",
+   "summary": "Rupiah diperkirakan akan berada di Rp17.800-Rp18.000 per dolar AS sepanjang 2027. Bank Indonesia mengidentifikasi tantangan ekonomi",
+   "url": "https://www.cnbcindonesia.com/news/20270102190541-4-799235/bi-pasang-proyeksi-rupiah-rp17800--rp18200-ini-tantangan-2027",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2022/11/07/ilustrasi-dolar-dan-rupiah-4_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "9695c6fbe24",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T13:24:48Z",
+   "title": "RI Kecam Serangan AS-Israel ke Iran, Ini Pernyataan Lengkap Kemlu",
+   "summary": "Pemerintah Indonesia mengecam serangan AS dan Israel ke Iran, menilai pelanggaran hukum internasional yang dapat memperburuk stabilitas.",
+   "url": "https://www.cnbcindonesia.com/news/20270102202217-4-799237/ri-kecam-serangan-as-israel-ke-iran-ini-pernyataan-lengkap-kemlu",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2027/01/02/iran-crisisusa-1798848737668_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "c7542151e22",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T13:15:39Z",
+   "title": "Hujan Deras, Longsor Menerpa Tanah Datar Sumbar Saat Tahun Baru 2027",
+   "summary": "Curah hujan tinggi pada akhir 2026 memicu tanah longsor di Kabupaten Tanah Datar, Sumatra Barat, pada Jumat (1/1).",
+   "url": "https://www.cnnindonesia.com/nasional/20270102163708-24-1445496/hujan-deras-longsor-menerpa-tanah-datar-sumbar-saat-tahun-baru-2027",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2027/01/02/hujan-deras-picu-longsor-di-sumatra-barat-saat-tahun-baru-1798882762551_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "1e2c2ae5bc0",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T13:10:40Z",
+   "title": "Geger Sungai Kini Jadi Hamparan Pasir, Muncul Pulau-Tumbuh Rumput",
+   "summary": "Gambar udara memperlihatkan hamparan pasir yang muncul di permukaan Sungai Vistula. Berita foto ini menjadi salah satu yang terpopuler di 2026.",
+   "url": "https://www.cnbcindonesia.com/news/20261231193455-7-798956/geger-sungai-kini-jadi-hamparan-pasir-muncul-pulau-tumbuh-rumput",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/08/05/tampilan-dari-drone-memperlihatkan-gosong-pasir-yang-muncul-di-permukaan-sungai-vistula-dekat-jozefowdi-pinggiran-warsawa-pola-1785897303805_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "5de14929200",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T13:08:00Z",
+   "title": "Pencarian 14 Korban Banjir di Parimo Nihil, Operasi SAR Dilanjut Besok",
+   "summary": "Pencarian 14 korban banjir di Parigi Moutong hari ini nihil. Operasi SAR akan dilanjutkan pada Minggu, 3 Januari besok.",
+   "url": "https://www.cnnindonesia.com/nasional/20270102185648-20-1445521/pencarian-14-korban-banjir-di-parimo-nihil-operasi-sar-dilanjut-besok",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2027/01/02/banjir-parigi-moutong-1798869695279_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "528cbaa9e14",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T12:57:40Z",
+   "title": "Media Israel Klaim Mojtaba Khamenei Tewas",
+   "summary": "Pemimpin Tertinggi Iran, Mojtaba Khamenei, dilaporkan tewas dalam serangan AS-Israel. Namun, Iran membantah kabar tersebut. Simak perkembangan selanjutnya.",
+   "url": "https://www.cnbcindonesia.com/news/20270102195458-4-799236/media-israel-klaim-mojtaba-khamenei-tewas",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/03/13/pemimpin-tertinggi-iran-yang-baru-mojtaba-khamenei-putra-kedua-dari-mendiang-pemimpin-tertinggi-iran-ayatollah-ali-khamenei-me-1773404344321_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "6b21c4bba98",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T12:50:08Z",
+   "title": "Polisi Kerahkan 2 Anjing K9 Cari Korban Hilang Banjir Parigi Moutong",
+   "summary": "Dua anjing K9 diterjunkan untuk membantu tim SAR gabungan mencari 14 korban hilang akibat banjir di Kabupaten Parigi Moutong, Sulawesi Tengah.",
+   "url": "https://www.cnnindonesia.com/nasional/20270102181207-20-1445519/polisi-kerahkan-2-anjing-k9-cari-korban-hilang-banjir-parigi-moutong",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2027/01/02/banjir-parigi-moutong-1798855370439_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "669f41586ec",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T12:30:08Z",
+   "title": "2 Remaja Meninggal Terseret Arus saat Memancing di Bendungan Labandu",
+   "summary": "Dua remaja diduga terpeleset dan terseret arus saat memancing di Sungai Bendungan Labandu, Kabupaten Barru, Sulawesi Selatan, ditemukan dalam kondisi meninggal.",
+   "url": "https://www.cnnindonesia.com/nasional/20270102173435-20-1445513/2-remaja-meninggal-terseret-arus-saat-memancing-di-bendungan-labandu",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2018/08/24/ca0b6319-3d8e-4930-997e-f25dd1479c26_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "11187ecc060",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T12:15:15Z",
+   "title": "Pencari Kerja Bisa Naik MRT-LRT Gratis, Ini Caranya",
+   "summary": "Pemprov DKI Jakarta memperluas fasilitas transportasi umum gratis untuk 21 golongan mulai 1 Januari 2027, termasuk pencari kerja dan korban bencana.",
+   "url": "https://www.cnbcindonesia.com/news/20270102125015-4-799185/pencari-kerja-bisa-naik-mrt-lrt-gratis-ini-caranya",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/06/22/calon-penumpang-saat-menaiki-ke-menaiki-kereta-mrt-moda-raya-terpadu-di-stasiun-mrt-blok-m-jakarta-senin-2262026-1782120108499_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "5c87ba6aaf5",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T11:45:01Z",
+   "title": "Detik-detik Pesawat JetBlue Tergelincir di Florida",
+   "summary": "Sebuah pesawat JetBlue tergelincir saat mendarat di Bandara Internasional Fort Lauderdale-Hollywood, Florida, Amerika Serikat.",
+   "url": "https://www.cnbcindonesia.com/news/20270102152827-7-799203/detik-detik-pesawat-jetblue-tergelincir-di-florida",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2027/01/02/sebuah-pesawat-jetblue-tergelincir-saat-mendarat-di-bandara-internasional-fort-lauderdale-hollywood-florida-amerika-serikat-as-1798878476648_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "1da7dcb57d9",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T11:15:19Z",
+   "title": "FOTO: 14 Warga Hilang saat Banjir Bandang Menyapu Parigi Moutong",
+   "summary": "Tim SAR gabungan terus melakukan pencarian terhadap 14 warga korban banjir di Kabupaten Parigi Moutong, Sulawesi Tengah. Lokasi pencarian sudah dipetakan.",
+   "url": "https://www.cnnindonesia.com/nasional/20270102164802-22-1445497/foto-14-warga-hilang-saat-banjir-bandang-menyapu-parigi-moutong",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2027/01/02/14-warga-hilang-saat-banjir-bandang-menyapu-parigi-moutong-1798883255407_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "0575ef88ec8",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T10:30:43Z",
+   "title": "FOTO: 17 Ribu Kendaraan Serbu Puncak, Polisi Terapkan One Way",
+   "summary": "Satlantas Polres Bogor memberlakukan one way dan contraflow secara situasional pada Sabtu (2/1) untuk mengurai kepadatan Jalur Puncak pada libur Tahun Baru.",
+   "url": "https://www.cnnindonesia.com/nasional/20270102155318-22-1445482/foto-17-ribu-kendaraan-serbu-puncak-polisi-terapkan-one-way",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2027/01/02/17-ribu-kendaraan-serbu-puncak-polisi-terapkan-one-way-1798879978803_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "e1feed4d3b5",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T10:05:25Z",
+   "title": "Habiburokhman: Tuntutan 20 Tahun Penjara di Kasus Silva Sudah Tepat",
+   "summary": "Habiburokhman berujar tuntutan 20 tahun bui terhadap empat Terdakwa anak kasus dugaan pembunuhan berencana Silva Nur Intania Putri sesuai pedoman pemidanaan.",
+   "url": "https://www.cnnindonesia.com/nasional/20270102161336-12-1445491/habiburokhman-tuntutan-20-tahun-penjara-di-kasus-silva-sudah-tepat",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/08/26/rekening-aktivis-pati-kembali-diaktifkan-1787735755340_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "5d941f552f3",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T08:36:13Z",
+   "title": "Punya teman atau keluarga yang bikin stres? Ternyata bisa bikin cepat tua",
+   "summary": "Hubungan toksik dengan seseorang, dapat mempercepat usia biologis Anda hingga 5,7 bulan. Lalu, bagaimana menghadapinya?",
+   "url": "https://www.bbc.com/indonesia/articles/cme8826ep8g3o?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a32c/live/e3982760-050d-11f2-b462-6bbda1ac84cb.png"
+   ]
+  },
   {
    "id": "51a3cdcba7a",
    "sourceName": "CNN Indonesia",
@@ -1898,242 +2136,6 @@
    "category": "Nasional",
    "images": [
     "https://akcdn.detik.net.id/visual/2026/12/31/polri-boyong-31-tersangka-jaringan-narkoba-ledi-ke-jakarta-1798679606397_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "ebe08b40863",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-31T01:28:57Z",
-   "title": "Puncak Drama Politik Gibran dan Relasi Prabowo-Jokowi",
-   "summary": "Pergantian wakil presiden dari Gibran ke Amran diyakini menandai perubahan politik signifikan, terutama terkait relasi politik Presiden Prabowo dan Joko Widodo.",
-   "url": "https://www.cnnindonesia.com/nasional/20261229185912-32-1444194/puncak-drama-politik-gibran-dan-relasi-prabowo-jokowi",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/11/gibran-rakabuming-raka-hadiri-pelantikan-wapres-1796984387605_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "882770fe240",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-31T01:23:17Z",
-   "title": "Daftar Titik Lokasi Parkir Perayaan Tahun Baru di Sepanjang Sudirman",
-   "summary": "Pemprov DKI Jakarta menyediakan 22 lokasi parkir di sepanjang koridor Harmoni-Semanggi bagi masyarakat yang ingin merayakan malam tahun baru, Kamis (31/12).",
-   "url": "https://www.cnnindonesia.com/nasional/20261231074237-20-1444688/daftar-titik-lokasi-parkir-perayaan-tahun-baru-di-sepanjang-sudirman",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2020/09/09/rencana-kenaikan-pajak-parkir-sebesar-30-persen-5_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "13e4d0a08a9",
-   "sourceName": "Tempo",
-   "username": "tempodotco",
-   "platform": "Web",
-   "publishedAt": "2026-12-31T01:20:33Z",
-   "title": "Prajogo Pangestu Rampungkan Pembelian Saham PT Chandra Asri Pacific Tbk",
-   "summary": "Prajogo Pangestu merampungkan pembelian 12,97 miliar saham Chandra Asri senilai US$900 juta dari anak usaha Thai Oil.",
-   "url": "https://nasional.tempo.co/read/2126653/prajogo-pangestu-rampungkan-pembelian-saham-pt-chandra-asri-pacific-tbk",
-   "category": "Nasional",
-   "images": []
-  },
-  {
-   "id": "a02adb4a324",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-31T01:01:17Z",
-   "title": "LDII Tolak Ajakan Demo ke MUI: Jangan Terpancing",
-   "summary": "DPP LDII menegaskan tidak pernah menginisiasi maupun merencanakan aksi demonstrasi ke Majelis Ulama Indonesia (MUI).",
-   "url": "https://www.cnnindonesia.com/nasional/20261231071523-20-1444683/ldii-tolak-ajakan-demo-ke-mui-jangan-terpancing",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/29/lembaga-dakwah-islam-indonesia-ldii-sulawesi-selatan-tanggapi-pernyataan-kelakar-ketua-umum-pkb-abdul-muhaimin-iskandar-alias--1798530302057_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "8a6cef2f413",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T22:15:47Z",
-   "title": "Polisi: Kasus Manipulasi Saham Ganggu IHSG hingga Kepercayaan Investor",
-   "summary": "Kabareskrim Polri Komjen Asep Safrudin ungkap kasus manipulasi pasar modal berdampak signifikan pada IHSG dan kepercayaan investor di Indonesia.",
-   "url": "https://www.cnnindonesia.com/nasional/20261230175037-12-1444571/polisi-kasus-manipulasi-saham-ganggu-ihsg-hingga-kepercayaan-investor",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/30/beber-bukti-bukti-kasus-insider-trading-dan-penipuan-reksa-dana-1798623352705_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "0df8395a3c4",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T22:00:00Z",
-   "title": "Bandara Geger! Pesawat Diancam 6 Bom, Polisi Turun Tangan",
-   "summary": "Ancaman bom picu respons darurat di Bandara LaGuardia, AS. Pesawat Frontier Airlines diperiksa, tetapi petugas tidak menemukan bahan peledak.",
-   "url": "https://www.cnbcindonesia.com/news/20261230202626-7-798574/bandara-geger-pesawat-diancam-6-bom-polisi-turun-tangan",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/30/ancaman-bom-di-dalam-pesawat-frontier-airlines-rute-detroit-menuju-new-york-city-memicu-respons-darurat-di-bandara-laguardia-n-1798636996192_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "4ee7e06ba4d",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T21:15:03Z",
-   "title": "Car Free Night Digelar saat Malam Tahun Baru 2027 di Makassar",
-   "summary": "Kota Makassar akan menerapkan car free night saat malam Tahun Baru 2027. Penutupan jalan dilakukan untuk merayakan dengan aman dan nyaman.",
-   "url": "https://www.cnnindonesia.com/nasional/20261230234503-20-1444665/car-free-night-digelar-saat-malam-tahun-baru-2027-di-makassar",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2015/01/01/3b6c5c9d-9be6-4b37-bbd5-270a1a5817ea_169.jpg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "e9cceb9ec01",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T20:45:17Z",
-   "title": "PDIP: Pembentukan Pansel KPU-Bawaslu Berpotensi Digugat ke PTUN",
-   "summary": "Deddy Yevry Sitorus menilai pembentukan Pansel KPU dan Bawaslu berpotensi digugat ke PTUN karena melewati tenggat waktu.",
-   "url": "https://www.cnnindonesia.com/nasional/20261230200602-32-1444640/pdip-pembentukan-pansel-kpu-bawaslu-berpotensi-digugat-ke-ptun",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2025/12/20/ketua-bidang-pemenangan-pemilu-eksekutif-dpp-pdip-deddy-yevri-hanteru-sitorus-1766221519534_169.png?w=360&q=90"
-   ]
-  },
-  {
-   "id": "30d04e59d53",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T20:20:58Z",
-   "title": "Pecatan TNI Sekap dan Rampok Mahasiswi di Makassar Ditangkap",
-   "summary": "Seorang mahasiswi di Makassar menjadi korban perampokan kekerasan oleh mantan anggota TNI.",
-   "url": "https://www.cnnindonesia.com/nasional/20261230193536-12-1444629/pecatan-tni-sekap-dan-rampok-mahasiswi-di-makassar-ditangkap",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2015/07/24/0676200f-0af8-4c87-a754-bff6467e55d7_169.jpg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "fdce3ca31f3",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T20:15:39Z",
-   "title": "Komisi III Ragu Steven Tembak Diri di Rumah Enji, Desak Autopsi Ulang",
-   "summary": "Anggota DPR Soedeson Tandra mendesak autopsi ulang kasus kematian Steven Stefanus. Keluarga curiga ada kejanggalan dalam penyelidikan.",
-   "url": "https://www.cnnindonesia.com/nasional/20261230204255-12-1444655/komisi-iii-ragu-steven-tembak-diri-di-rumah-enji-desak-autopsi-ulang",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/21/kasus-tewasnya-bos-showroom-di-rumah-enji-1797828882390_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "e0a71fc5c52",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T19:30:55Z",
-   "title": "289 Titik Keramaian Malam Tahun Baru 2027 di Bali",
-   "summary": "Polda Bali memetakan 289 titik konsentrasi massa untuk pengamanan Tahun Baru 2027. 3.763 personel disiapkan untuk menjaga keamanan dan ketertiban.",
-   "url": "https://www.cnnindonesia.com/nasional/20261230202842-20-1444648/289-titik-keramaian-malam-tahun-baru-2027-di-bali",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/01/01/perayaan-tahun-baru-2026-di-bali-1767235372890_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "111d5c96959",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T18:30:44Z",
-   "title": "1,8 Juta Kendaraan Keluar Jakarta Selama Periode Libur Natal 2026",
-   "summary": "Sebanyak 1,8 juta kendaraan keluar dari Jakarta hingga H+2 Natal 2026. Puncak arus terjadi pada 23 dan 27 Desember, dengan waktu tempuh lebih singkat.",
-   "url": "https://www.cnnindonesia.com/nasional/20261230132401-20-1444423/18-juta-kendaraan-keluar-jakarta-selama-periode-libur-natal-2026",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/24/korlantas-berlakukan-contraflow-di-tol-jakarta-cikampek-1798098046639_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "98a4feec971",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T18:00:44Z",
-   "title": "Penyelundupan Burung, Kucing Ras dan Palem Digagalkan di Gilimanuk",
-   "summary": "Petugas Karantina Bali menggagalkan penyelundupan burung, kucing, hingga palem saat menggelar Operasi Patuh Karantina di Pelabuhan Gilimanuk Kabupaten Jembrana.",
-   "url": "https://www.cnnindonesia.com/nasional/20261230125051-20-1444391/penyelundupan-burung-kucing-ras-dan-palem-digagalkan-di-gilimanuk",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/30/tanpa-dokumen-penyelundupan-burung-kucing-ras-dan-palem-digagalkan-di-gilimanuk-1798610074758_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "1b5085e5668",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T16:15:07Z",
-   "title": "3 Warga Batam Cabut Permohonan Suntik Mati, Perkara Disetop",
-   "summary": "PN Batam mengabulkan pencabutan permohonan suntik mati oleh tiga warga. Hakim menyatakan perkara selesai dan dapat diakses secara digital.",
-   "url": "https://www.cnnindonesia.com/nasional/20261230225456-12-1444663/3-warga-batam-cabut-permohonan-suntik-mati-perkara-disetop",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/30/tiga-warga-aceh-cabut-permohonan-suntik-mati-23-warga-lainnya-malah-kembali-ajukan-1798597377434_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "3325048920f",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T15:15:10Z",
-   "title": "Satgas PKH Amankan 14 WN China di Tambang Emas Ilegal Nabire",
-   "summary": "Satgas PKH bersama Kodam XXIX menindak aktivitas pertambangan ilegal di Nabire, mengamankan 14 WNA China dan alat berat.",
-   "url": "https://www.cnnindonesia.com/nasional/20261230165704-12-1444547/satgas-pkh-amankan-14-wn-china-di-tambang-emas-ilegal-nabire",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/10/23/satgas-pkh-tertibkan-tambang-emas-ilegal-275-hektare-di-papua-tengah-1792716980106_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "4ec7f76d5a9",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T15:00:00Z",
-   "title": "5 Pejabat Termasuk Wamen Ditangkap Kejaksaan, Korupsi Kuota Tuna",
-   "summary": "Lima pejabat termasuk wakil menteri, ditangkap terkait skandal alokasi kuota tuna.",
-   "url": "https://www.cnbcindonesia.com/news/20261230164041-4-798520/5-pejabat-termasuk-wamen-ditangkap-kejaksaan-korupsi-kuota-tuna",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/07/21/kejaksaan-agung-libya-1784599647481_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "8b9e29b3dd0",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T14:50:00Z",
-   "title": "Saat Kim Jong Un Jalan Santai di Rapat Kabinet, Orang Tepuk Tangan",
-   "summary": "Kim Jong Un kecam serangan AS terhadap Kuba sebagai tindakan barbar, tetapi mengaku masih memiliki hubungan personal yang baik dengan Donald Trump.",
-   "url": "https://www.cnbcindonesia.com/news/20261230153516-7-798494/saat-kim-jong-un-jalan-santai-di-rapat-kabinet-orang-tepuk-tangan",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/30/pemimpin-korea-utara-kim-jong-un-tiba-untuk-menyampaikan-pidato-pada-sesi-kedua-majelis-rakyat-tertinggi-ke-15-di-gedung-majel-1798619695669_169.jpeg?w=1200&q=90"
    ]
   }
  ]
