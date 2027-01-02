@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T01:38:26Z",
+ "generatedAt": "2027-01-02T08:30:08Z",
  "note": "Feed Flickers. Diperbarui otomatis dari RSS sumber berita; tautan asli disertakan, hak cipta milik sumber.",
  "accounts": [
   {
@@ -46,6 +46,272 @@
   }
  ],
  "posts": [
+  {
+   "id": "51a3cdcba7a",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T08:15:05Z",
+   "title": "Sopir Angkot Diduga Microsleep, Kecelakaan di Jaktim Renggut Korban",
+   "summary": "Kantuk sesaat atau microsleep yang dialami sopir angkot di Cipayung, Jakarta Timur, menyebabkan kecelakaan. Satu orang meninggal dunia.",
+   "url": "https://www.cnnindonesia.com/nasional/20270102141644-20-1445466/sopir-angkot-diduga-microsleep-kecelakaan-di-jaktim-renggut-korban",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2025/01/12/ilustrasi-kecelakaan-lalu-lintas_169.png?w=360&q=90"
+   ]
+  },
+  {
+   "id": "9cbdb20ade7",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T08:11:28Z",
+   "title": "AS dan Israel serang Iran, pemimpin tertinggi Iran dilaporkan jadi sasaran – Apa yang diketahui sejauh ini?",
+   "summary": "Media Iran melaporkan sejauh ini sedikitnya delapan orang tewas dan puluhan lainnya luka menyusul serangan udara AS-Israel pada Sabtu dini hari (02/01) waktu Teheran.",
+   "url": "https://www.bbc.com/indonesia/articles/cw4ggkp3nr22o?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2249/live/811583e0-0683-11f2-a8b9-5b0bac4d155f.png"
+   ]
+  },
+  {
+   "id": "de6c7a473c9",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T07:45:00Z",
+   "title": "Krisis Listrik di Negeri Kaya Minyak, Pasrah Menunggu Bantuan Asing",
+   "summary": "Venezuela, meski kaya minyak, menghadapi krisis listrik parah dengan pemadaman hingga 12 jam. Kapal pembangkit asing hanya atasi 10% defisit.",
+   "url": "https://www.cnbcindonesia.com/news/20270102132638-4-799190/krisis-listrik-di-negeri-kaya-minyak-pasrah-menunggu-bantuan-asing",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2025/11/20/cuba-energyvenezuela-mexico-1763618500928_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "7e1fe269d02",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T07:37:29Z",
+   "title": "Iran Murka, AS - Israel Lakukan Penyerangan Jelang Pertemuan 6 Negara",
+   "summary": "Ketegangan meningkat di Timur Tengah setelah AS dan Israel menyerang Iran. Iran mengecam serangan yang merusak upaya diplomasi.",
+   "url": "https://www.cnbcindonesia.com/news/20270102141456-4-799196/iran-murka-as--israel-lakukan-penyerangan-jelang-pertemuan-6-negara",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2027/01/02/amerika-serikat-dan-israel-melancarkan-serangan-terbaru-ke-iran-sabtu-212027-dini-hari-1798848940203_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "b546351c736",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T07:25:20Z",
+   "title": "Pelaku Utama Pembunuhan 2 Pria di Cilincing Ditangkap",
+   "summary": "Polisi menangkap pelaku utama kasus pembunuhan dua pria di Cilincing, Jakarta Utara. Tak ada perlawanan dalam proses penangkapan tersebut.",
+   "url": "https://www.cnnindonesia.com/nasional/20270102134742-12-1445450/pelaku-utama-pembunuhan-2-pria-di-cilincing-ditangkap",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2018/08/31/2ae3c978-4069-41f9-a855-734e9ce558c1_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "2400d77beb2",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T07:15:00Z",
+   "title": "Bagaimana Nasib Mojtaba Khamenei Usai Lokasinya Diserang AS-Israel?",
+   "summary": "Mojtaba Khamenei, pemimpin tertinggi Iran, hilang setelah serangan AS dan Israel. Trump memperkirakan peluang kematiannya 50-70%. Apa yang terjadi selanjutnya?",
+   "url": "https://www.cnbcindonesia.com/news/20270102133356-4-799191/bagaimana-nasib-mojtaba-khamenei-usai-lokasinya-diserang-as-israel",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/03/13/pemimpin-tertinggi-iran-yang-baru-mojtaba-khamenei-putra-kedua-dari-mendiang-pemimpin-tertinggi-iran-ayatollah-ali-khamenei-me-1773404418002_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "532bf9c3eed",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T06:45:00Z",
+   "title": "Sudah Dimakzulkan, Anak Eks Presiden Ngotot Dirinya Masih Wapres",
+   "summary": "Polemik pemakzulan Wakil Presiden Filipina, Sara Duterte, berlanjut. Meski resmi dicopot, Sara tetap mengklaim statusnya sebagai wakil presiden yang sah.",
+   "url": "https://www.cnbcindonesia.com/news/20270102125408-4-799186/sudah-dimakzulkan-anak-eks-presiden-ngotot-dirinya-masih-wapres",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/12/04/philippines-politics-1796359424082_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "3a5d22dec25",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T06:40:00Z",
+   "title": "Tim SAR Petakan Lokasi Pencarian 14 Korban Banjir Parigi Moutong",
+   "summary": "Tim SAR gabungan membagi personel ke dalam beberapa kelompok dan memperluas area pencarian 14 warga korban banjir di Kabupaten Parigi Moutong, Sulawesi Tengah.",
+   "url": "https://www.cnnindonesia.com/nasional/20270102124534-20-1445443/tim-sar-petakan-lokasi-pencarian-14-korban-banjir-parigi-moutong",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2027/01/02/banjir-parigi-moutong-1798855370266_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "20e92aa4b90",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T06:38:14Z",
+   "title": "Amran Ingatkan RI Jangan Jadi 'Negara Poco-poco' yang Jalan di Tempat",
+   "summary": "Wakil Presiden RI, Andi Amran Sulaiman, mengingatkan pentingnya kolaborasi dan kerja sama seluruh elemen bangsa untuk mendorong kemajuan Indonesia.",
+   "url": "https://www.cnnindonesia.com/nasional/20270102130313-20-1445446/amran-ingatkan-ri-jangan-jadi-negara-poco-poco-yang-jalan-di-tempat",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/30/wapres-pimpin-rapat-soal-investasi-bumn-1798598817680_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "80df6468ec8",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T06:25:12Z",
+   "title": "Tim SAR Lanjutkan Pencarian Korban Hilang Akibat Banjir Parigi Moutong",
+   "summary": "Tim SAR gabungan kembali melanjutkan pencarian korban hilang akibat banjir bandang di Parigi Moutong. Penyaluran logistik juga menjadi prioritas.",
+   "url": "https://www.cnnindonesia.com/nasional/20270102121244-20-1445429/tim-sar-lanjutkan-pencarian-korban-hilang-akibat-banjir-parigi-moutong",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2027/01/02/banjir-parigi-moutong-1798855370439_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "b5fe5f0c704",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T06:21:03Z",
+   "title": "Negara-negara paling bahagia di dunia pada 2026 – Apa yang bisa kita pelajari dari mereka?",
+   "summary": "Negara-negara Nordik memang sudah lama mendominasi daftar negara paling bahagia di dunia. Tetapi, pemeringkatan pada 2026 menghadirkan sebuah kejutan. Untuk pertama kalinya dalam 14 tahun sejarah laporan tersebut, sebuah negara Amerika…",
+   "url": "https://www.bbc.com/indonesia/articles/c6j99e7nw14no?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dfb3/live/5f8c5490-0671-11f2-92ea-d95def03222a.jpg"
+   ]
+  },
+  {
+   "id": "c7e47eb88e0",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T06:15:00Z",
+   "title": "Iran Serang Balik Israel, Warga Tel Aviv Berlarian Cari Tempat Aman",
+   "summary": "Warga Israel berlarian menuju tempat perlindungan bom dan area parkir bawah tanah setelah sirene peringatan serangan udara berbunyi.",
+   "url": "https://www.cnbcindonesia.com/news/20270102104708-7-799169/iran-serang-balik-israel-warga-tel-aviv-berlarian-cari-tempat-aman",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2027/01/02/warga-tel-aviv-israel-berlarian-menuju-tempat-perlindungan-bom-dan-area-parkir-bawah-tanah-setelah-sirene-peringatan-serangan--1798861363923_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "c0998ac36b1",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T06:00:00Z",
+   "title": "JKN KRIS A-B-C Resmi Berlaku, Segini Iuran Terbaru BPJS Kesehatan",
+   "summary": "Perubahan JKN 2027: Kelas rawat inap baru, iuran tetap sama. BPJS Kesehatan pastikan perlindungan peserta dan kualitas layanan meningkat.",
+   "url": "https://www.cnbcindonesia.com/news/20270102115051-4-799181/jkn-kris-a-b-c-resmi-berlaku-segini-iuran-terbaru-bpjs-kesehatan",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2025/08/29/bpjs-kesehatan-1756471745868_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "746c32e4785",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T05:46:10Z",
+   "title": "Melihat Penerapan Hari Pertama Tarif Baru Transjakarta Rp5 Ribu",
+   "summary": "Untuk Transjakarta (BRT dan Non-BRT), tarif maksimal Rp5.000 untuk durasi 3 jam, sudah mencakup perpindahan antar-BRT, Non-BRT, dan Mikrotrans.",
+   "url": "https://www.cnnindonesia.com/nasional/20270102115132-20-1445428/melihat-penerapan-hari-pertama-tarif-baru-transjakarta-rp5-ribu",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2027/01/02/tarif-transjakarta-rp5000-warga-antre-kartu-gratis-di-tosari-1798865387396_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "a1e05ee9aae",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T05:38:06Z",
+   "title": "Pembelaan Pengacara CAN dkk soal Penyebab Kematian Silva",
+   "summary": "Kuasa hukum terdakwa kasus pembunuhan siswi SMAN 7 Malang, Silva, mengklaim bahwa penganiayaan bukan penyebab utama kematian.",
+   "url": "https://www.cnnindonesia.com/nasional/20270102120838-12-1445427/pembelaan-pengacara-can-dkk-soal-penyebab-kematian-silva",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2027/01/02/pengacara-can-dkk-klaim-penganiayaan-bukan-penyebab-kematian-silva-1798863977410_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "fff175e5215",
+   "sourceName": "CNN Indonesia",
+   "username": "cnnindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T05:22:00Z",
+   "title": "Amran Bakal 3 Hari di Papua, Fokus Percepatan Ekonomi dan Kesejahteraan",
+   "summary": "Wapres Andi Amran Sulaiman akan kunjungi Papua untuk fokus pada kesejahteraan masyarakat. Pemerintah alokasikan Rp5 triliun untuk pembangunan pertanian di sana.",
+   "url": "https://www.cnnindonesia.com/nasional/20270102112002-20-1445404/amran-bakal-3-hari-di-papua-fokus-percepatan-ekonomi-kesejahteraan",
+   "category": "Nasional",
+   "images": [
+    "https://akcdn.detik.net.id/visual/2026/12/28/pemerintah-siapkan-anggaran-bangun-10-pabrik-sagu-di-papua-1798430904169_169.jpeg?w=360&q=90"
+   ]
+  },
+  {
+   "id": "57fe44edb33",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T05:20:00Z",
+   "title": "AS-Israel Serang Iran, Bandara dan Penerbangan di Timteng Kacau Balau",
+   "summary": "Serangan AS dan Israel terhadap Iran mengganggu penerbangan di Timur Tengah. Banyak bandara melaporkan penundaan dan pembatalan penerbangan.",
+   "url": "https://www.cnbcindonesia.com/news/20270102112620-4-799178/as-israel-serang-iran-bandara-dan-penerbangan-di-timteng-kacau-balau",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2027/01/02/iran-crisisusa-1798848737668_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "69f05c32463",
+   "sourceName": "CNBC Indonesia",
+   "username": "cnbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T04:30:00Z",
+   "title": "Trump Sebut Mojtaba Khamenei Kemungkinan Tewas dalam Serangan ke Iran",
+   "summary": "Presiden Trump mengungkap serangan terbaru AS terhadap Iran mungkin menyasar Pemimpin Tertinggi Mojtaba Khamenei. Nasib mereka belum pasti.",
+   "url": "https://www.cnbcindonesia.com/news/20270102105155-4-799167/trump-sebut-mojtaba-khamenei-kemungkinan-tewas-dalam-serangan-ke-iran",
+   "category": "Ekonomi",
+   "images": [
+    "https://awsimages.detik.net.id/visual/2026/09/29/iran-crisis-1790676917737_169.jpeg?w=1200&q=90"
+   ]
+  },
+  {
+   "id": "d062b98a848",
+   "sourceName": "BBC News Indonesia",
+   "username": "bbcindonesia",
+   "platform": "Web",
+   "publishedAt": "2027-01-02T01:52:31Z",
+   "title": "Rusia-Ukraina bertukar tawanan saat gencatan senjata Tahun Baru - 'Mereka mulai mengebom lagi ketika berakhir, tidak tahu kapan akan membaik'",
+   "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
+   "url": "https://www.bbc.com/indonesia/articles/ck4ggr40vn7eo?at_medium=RSS&at_campaign=rss",
+   "category": "Global",
+   "images": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/af0c/live/cb834460-064e-11f2-83aa-1be806eb3ef7.png"
+   ]
+  },
   {
    "id": "debbaad5ea2",
    "sourceName": "CNBC Indonesia",
@@ -1868,272 +2134,6 @@
    "category": "Ekonomi",
    "images": [
     "https://awsimages.detik.net.id/visual/2026/12/30/pemimpin-korea-utara-kim-jong-un-tiba-untuk-menyampaikan-pidato-pada-sesi-kedua-majelis-rakyat-tertinggi-ke-15-di-gedung-majel-1798619695669_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "682ef2711d3",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T14:46:02Z",
-   "title": "Puncak Malam Tahun Baru di Bundaran HI, Jalan Sudirman-Thamrin Ditutup",
-   "summary": "Pemprov DKI Jakarta akan tutup Jalan Sudirman-MH Thamrin untuk perayaan Tahun Baru 2027. Acara pusat di Bundaran HI dan Monas dengan berbagai hiburan.",
-   "url": "https://www.cnnindonesia.com/nasional/20261230133442-20-1444435/puncak-malam-tahun-baru-di-bundaran-hi-jalan-sudirman-thamrin-ditutup",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/01/01/puncak-perayaan-tahun-baru-2026-di-bundaran-hi-1767244127093_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "a18561a125d",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T14:44:05Z",
-   "title": "Mendagri Tito Tegaskan Percepatan Pemulihan Bencana Sumatera pada 2027",
-   "summary": "Mendagri Tito Karnavian menekankan percepatan rehabilitasi pascabencana di Sumatera 2027, fokus pada infrastruktur, hunian, dan pemulihan ekonomi masyarakat.",
-   "url": "https://www.cnnindonesia.com/nasional/20261230205433-25-1444656/mendagri-tito-tegaskan-percepatan-pemulihan-bencana-sumatera-pada-2027",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/30/compliment-kemendagri-43-1798636559888_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "c3344d0d4a8",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T14:40:00Z",
-   "title": "Utang Warga Tetangga Dekat RI Tembus Rp8.900 Triliun",
-   "summary": "Utang rumah tangga Thailand mencapai 16,46 triliun baht, meski rasio terhadap PDB turun menjadi 84,1%.",
-   "url": "https://www.cnbcindonesia.com/news/20261230160850-4-798512/utang-warga-tetangga-dekat-ri-tembus-rp8900-triliun",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/10/02/penumpang-di-bandara-suvarnabhumi-bangkok-harus-menunggu-hingga-delapan-jam-untuk-mengambil-bagasi-setelah-banjir-menghambat-l-1790912122590_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "a41ad5fc190",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T14:39:41Z",
-   "title": "Layanan Administrasi Kependudukan Pulih 100% di Seluruh Indonesia",
-   "summary": "Layanan administrasi kependudukan di Indonesia telah pulih setelah serangan ransomware. Masyarakat dapat kembali mengurus dokumen di Dinas Dukcapil.",
-   "url": "https://www.cnbcindonesia.com/news/20261230213601-4-798588/layanan-administrasi-kependudukan-pulih-100-di-seluruh-indonesia",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2025/06/17/pelayanan-mobil-keliling-adminstrasi-kependudukan-di-stadion-pakansari-cibinong-bogor-jawa-barat-selasa-1762025-cnbc-indonesia-1750146553545_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "e1c0663da80",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T14:30:15Z",
-   "title": "Seragam Gratis dan Beasiswa Program Munafri Menjangkau Siswa di Pulau",
-   "summary": "Pemkot Makassar perluas program seragam sekolah gratis ke wilayah kepulauan, mendukung pendidikan inklusif bagi siswa SD dan SMP.",
-   "url": "https://www.cnnindonesia.com/nasional/20261230203511-25-1444650/seragam-gratis-dan-beasiswa-program-munafri-menjangkau-siswa-di-pulau",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/30/pemkot-makassar-1798637353556_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "22a72ba8528",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T14:30:00Z",
-   "title": "Drama Pemakzulan Lanjut, Eks Wapres Ngotot \"Saya Masih Wapres\"",
-   "summary": "Mantan Wapres Filipina, Sara Duterte, tetap klaim sebagai wakil presiden meski telah dimakzulkan. Ia pilih jalur hukum untuk gugat hasil pemakzulan.",
-   "url": "https://www.cnbcindonesia.com/news/20261230151824-4-798497/drama-pemakzulan-lanjut-eks-wapres-ngotot-saya-masih-wapres",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/10/13/philippines-politics-1791883377344_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "7de1d8ff1d4",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T14:28:15Z",
-   "title": "Sidang pembunuhan siswa SMAN 7 Malang Silva hadirkan saksi kunci – 'Tunggu, hentikan, hentikan [jangan aniaya saya]'",
-   "summary": "Sidang lanjutan kasus kematian siswa SMAN 7 Malang, Silva Nur Intania Putri, di Pengadilan Negeri (PN) Surabaya, Rabu (30/12/2026), menghadirkan seorang saksi yang mengaku menyaksikan kasus penganiayaan yang berujung kematian tersebut.",
-   "url": "https://www.bbc.com/indonesia/articles/cqrmmjmg4wxzo?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5fbe/live/09160600-045b-11f2-b858-7d969661e661.jpg"
-   ]
-  },
-  {
-   "id": "45be04f659c",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T14:21:04Z",
-   "title": "Wamendagri: Papua Sudah Terkendali, Kini Fokus Rehabilitasi",
-   "summary": "Wakil Menteri Dalam Negeri Ribka Haluk menyatakan keamanan di Papua sudah terkendali usai tragedi kerusuhan awal Desember.",
-   "url": "https://www.cnnindonesia.com/nasional/20261230194850-20-1444632/wamendagri-papua-sudah-terkendali-kini-fokus-rehabilitasi",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/09/pengungsi-kerusuhan-wamena-tembus-14855-jiwa-1796799323064_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "cfd55aab5f3",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T14:10:15Z",
-   "title": "Pengadilan Pajak Pindah ke MA, Tim Transisi Dibentuk hingga Akhir 2026",
-   "summary": "Pemerintah bentuk Tim Transisi untuk pengalihan pembinaan Pengadilan Pajak dari Kemenkeu ke MA hingga 31 Desember 2026, memastikan layanan tetap berjalan.",
-   "url": "https://www.cnbcindonesia.com/news/20261230175313-4-798550/pengadilan-pajak-pindah-ke-ma-tim-transisi-dibentuk-hingga-akhir-2026",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2024/06/14/gedung-mahkamah-agung-cnbc-indonesiafaisal-rahman-2_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "9873527ea71",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T14:06:12Z",
-   "title": "Dikabarkan Muntah Darah, Terdakwa Kasus Silva Dinyatakan Normal-Sehat",
-   "summary": "Terdakwa IDH yang sempat dikabarkan sakit, dinyatakan sehat setelah pemeriksaan di RS Bhayangkara Polda Jatim.",
-   "url": "https://www.cnnindonesia.com/nasional/20261230203314-12-1444649/dikabarkan-muntah-darah-terdakwa-kasus-silva-dinyatakan-normal-sehat",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/30/sidang-lanjutan-kasus-perundungan-silva-1798636895097_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "fa32758ee1d",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T13:59:59Z",
-   "title": "Kemenkeu Batasi Biaya Tambang 50%, Perusahaan Wajib Setor PNBP Lebih",
-   "summary": "Pemerintah terbitkan PMK 95/2026 untuk optimalkan PNBP dari sektor pertambangan. Aturan baru batasi biaya produksi hingga 50% dari pendapatan usaha.",
-   "url": "https://www.cnbcindonesia.com/news/20261230205330-4-798580/kemenkeu-batasi-biaya-tambang-50-perusahaan-wajib-setor-pnbp-lebih",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2022/01/19/gedung-kementerian-keuangan-cnbc-indonesiaandrean-kristianto_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "f9a8137dd6a",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T13:50:30Z",
-   "title": "Mirip Narkoba, Jaringan Rokok Ilegal Jakarta Pakai Sistem Sel Terputus",
-   "summary": "Bea Cukai Jakarta ungkap pola distribusi rokok ilegal yang sulit dilacak, mirip jaringan narkotika.",
-   "url": "https://www.cnbcindonesia.com/news/20261230164339-4-798522/mirip-narkoba-jaringan-rokok-ilegal-jakarta-pakai-sistem-sel-terputus",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/15/konferensi-pers-pemusnahan-barang-yang-menjadi-milik-negara-bmmn-dan-barang-dikuasai-negara-bdn-hasil-penindakan-di-bidang-cuk-1797313617410_169.jpeg?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "4d5a906ad20",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T13:46:22Z",
-   "title": "BM PAN Laporkan Akun Medsos Pelintir Pidato Zulhas soal Petani Gelap",
-   "summary": "Barisan Muda PAN melaporkan akun medsos yang diduga pelintir pidato Ketum PAN yang juga Menko Pangan Zulkifli Hasan tentang petani.",
-   "url": "https://www.cnnindonesia.com/nasional/20261230195631-12-1444635/bm-pan-laporkan-akun-medsos-pelintir-pidato-zulhas-soal-petani-gelap",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/09/18/hut-ke-28-pan-1789737865734_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "4f82426601c",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T11:26:58Z",
-   "title": "Bunga bangkai raksasa di Bandung mekar kelima kalinya dalam hampir dua dekade",
-   "summary": "Bunga yang mengeluarkan aroma khas ini mulai mekar pada Selasa (29/12) pukul 18.00 WIB dan mekar sempurna pada Rabu (30/12) sekitar pukul 04.00 WIB.",
-   "url": "https://www.bbc.com/indonesia/articles/crlyy8kkzzx9o?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/701b/live/8ec122b0-0430-11f2-83aa-1be806eb3ef7.jpg"
-   ]
-  },
-  {
-   "id": "2f3d22f68dd",
-   "sourceName": "BBC News Indonesia",
-   "username": "bbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T09:28:55Z",
-   "title": "Bagaimana awal mula permusuhan panjang antara AS dan Kuba?",
-   "summary": "Hubungan Washington dan Havana berada di titik genting setelah AS melancarkan \"serangan presisi\" pada 28 Desember 2026. Perseteruan kedua negara telah berlangsung selama lebih dari 60 tahun.",
-   "url": "https://www.bbc.com/indonesia/articles/c8wyydp5y00wo?at_medium=RSS&at_campaign=rss",
-   "category": "Global",
-   "images": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5a15/live/dd561510-1cc4-11f1-a77f-65f2fdb37c23.jpg"
-   ]
-  },
-  {
-   "id": "be556b253b5",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T08:41:02Z",
-   "title": "Warga DKI Diminta Naik Transum Malam Tahun Baru: Rp1 Sampai Jam 2 Pagi",
-   "summary": "Warga Jakarta diminta gunakan transportasi publik dengan tarif Rp1 di Malam Tahun Baru 2027. Jam operasional diperpanjang hingga 02.00 WIB.",
-   "url": "https://www.cnnindonesia.com/nasional/20261230153617-20-1444499/warga-dki-diminta-naik-transum-malam-tahun-baru-rp1-sampai-jam-2-pagi",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/01/01/puncak-perayaan-tahun-baru-2026-di-bundaran-hi-1767242243490_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "2ad73d27419",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T08:40:54Z",
-   "title": "Video: OJK: Gangguan Siber di Perbankan Berdampak ke Ekonomi RI",
-   "summary": "OJK: Segala Gangguan di Perbankan, Termasuk Gangguan Siber, Bisa Berdampak Besar ke Perekonomian RI",
-   "url": "https://www.cnbcindonesia.com/news/20261230132709-8-798421/video-ojk-gangguan-siber-di-perbankan-berdampak-ke-ekonomi-ri",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/30/ojk-gangguan-siber-di-perbankan-berdampak-ke-ekonomi-ri-1798616927631_169.png?w=1200&q=90"
-   ]
-  },
-  {
-   "id": "27e1d608b06",
-   "sourceName": "CNN Indonesia",
-   "username": "cnnindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T08:27:33Z",
-   "title": "FOTO: Wilayah RW Kumuh di Jakarta Turun 52,6 Persen pada 2026",
-   "summary": "BPS mencatat jumlah rukun warga (RW) yang masuk kategori kawasan kumuh di Jakarta turun 52,6% menjadi 211 RW pada 2026.",
-   "url": "https://www.cnnindonesia.com/nasional/20261230134931-22-1444434/foto-wilayah-rw-kumuh-di-jakarta-turun-526-persen-pada-2026",
-   "category": "Nasional",
-   "images": [
-    "https://akcdn.detik.net.id/visual/2026/12/30/jumlah-rukun-warga-masih-kumuh-di-jakarta-turun-1798612957201_169.jpeg?w=360&q=90"
-   ]
-  },
-  {
-   "id": "4ba2f653752",
-   "sourceName": "CNBC Indonesia",
-   "username": "cnbcindonesia",
-   "platform": "Web",
-   "publishedAt": "2026-12-30T08:20:13Z",
-   "title": "Video: Pemerintah Cairkan Dana Insentif Fiskal Rp700 M untuk 139 Pemda",
-   "summary": "Pemerintah Cairkan Dana Insentif Fiskal Rp700 Miliar untuk 139 Pemda",
-   "url": "https://www.cnbcindonesia.com/news/20261230132641-8-798420/video-pemerintah-cairkan-dana-insentif-fiskal-rp700-m-untuk-139-pemda",
-   "category": "Ekonomi",
-   "images": [
-    "https://awsimages.detik.net.id/visual/2026/12/30/pemerintah-cairkan-dana-insentif-fiskal-rp700-m-untuk-139-pemda-1798616013184_169.png?w=1200&q=90"
    ]
   }
  ]
